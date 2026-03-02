@@ -1,0 +1,2441 @@
+WEBVTT
+
+00:42.140 --> 00:42.200
+Thank you.
+
+01:21.300 --> 01:24.100
+Micro Focus, creators of visual
+
+01:24.100 --> 01:25.960
+programming tools for software
+
+01:25.960 --> 01:28.880
+development, is pleased to provide major
+
+01:28.880 --> 01:32.160
+funding. for the Computer Chronicles, the
+
+01:32.160 --> 01:34.440
+story of this continuing evolution.
+
+01:43.780 --> 01:45.820
+Welcome to the Computer Chronicles. I'm
+
+01:45.820 --> 01:47.940
+Stuart Chaffee, and this is Gary Kildall.
+
+01:48.200 --> 01:50.560
+Our subject today is the fifth generation,
+
+01:50.840 --> 01:52.760
+the computers of the future. These are
+
+01:52.760 --> 01:54.800
+sometimes known as expert systems, or
+
+01:54.800 --> 01:55.960
+computers dealing with artificial
+
+01:55.960 --> 01:58.000
+intelligence. They're sometimes called
+
+01:58.000 --> 02:00.420
+KIPS, K-I-P-S, Knowledge Information
+
+02:00.420 --> 02:03.240
+Processing Systems, or sometimes for short
+
+02:03.240 --> 02:05.820
+just Knowledge Based Systems. And our
+
+02:05.820 --> 02:07.600
+guest today will be Edward Feigenbaum.
+
+02:07.820 --> 02:09.240
+He's one of the founding fathers of the
+
+02:09.240 --> 02:11.400
+field of artificial intelligence and today
+
+02:11.400 --> 02:13.220
+one of the world's leading experts in that
+
+02:13.220 --> 02:16.820
+field. Gary, Feigenbaum calls it the fifth
+
+02:16.820 --> 02:19.280
+generation. Is this just one more
+
+02:19.280 --> 02:21.340
+technological advance or does the fifth
+
+02:21.340 --> 02:23.600
+generation really represent a kind of
+
+02:23.600 --> 02:25.580
+quantum leap into a different kind of
+
+02:25.580 --> 02:27.320
+computing? Well, it certainly does
+
+02:27.320 --> 02:29.360
+represent a quantum leap. The major
+
+02:29.360 --> 02:31.660
+evolutionary changes in hardware over the
+
+02:31.660 --> 02:34.040
+last 40 years in computers, they've been
+
+02:34.040 --> 02:36.820
+referred to as generations. But the fifth
+
+02:36.820 --> 02:38.560
+generation is really a Japanese slogan
+
+02:38.560 --> 02:41.000
+that underlies their effort at a 10-year
+
+02:41.000 --> 02:44.120
+national program to produce what's been
+
+02:44.120 --> 02:45.000
+called the Knowledge Information
+
+02:45.000 --> 02:47.960
+Processing Systems or KIPS. At the heart
+
+02:47.960 --> 02:51.080
+of these KIPS systems are knowledge-based
+
+02:51.080 --> 02:52.740
+systems, knowledge-based software. and
+
+02:52.740 --> 02:54.600
+that's a technology that's really grown up
+
+02:54.600 --> 02:56.420
+in our own country's field of artificial
+
+02:56.420 --> 02:58.260
+intelligence. Today we're going to be
+
+02:58.260 --> 03:00.820
+looking at the knowledge-based systems or
+
+03:00.820 --> 03:03.140
+expert systems and also take a look at
+
+03:03.140 --> 03:05.120
+what threat the fifth generation poses to
+
+03:05.120 --> 03:08.600
+the U.S. computer industry. We have a
+
+03:08.600 --> 03:11.760
+short segment here that shows the use of
+
+03:11.760 --> 03:13.620
+computers in today's society. This is an
+
+03:13.620 --> 03:16.720
+example of actually robotics, and we'll
+
+03:16.720 --> 03:18.460
+see more advanced applications as our
+
+03:18.460 --> 03:21.720
+session goes further today. there. This
+
+03:21.720 --> 03:24.720
+computer tape librarian is a robot. It
+
+03:24.720 --> 03:26.740
+responds to commands from departments all
+
+03:26.740 --> 03:29.220
+over Stanford University, loading and
+
+03:29.220 --> 03:31.440
+unloading tape reels, storing them in
+
+03:31.440 --> 03:34.260
+precise slots on a shelf. It performs what
+
+03:34.260 --> 03:36.600
+would be a dreary and repetitive task for
+
+03:36.600 --> 03:39.000
+a human being. It is computer controlled,
+
+03:39.100 --> 03:41.500
+and it follows instructions, but it does
+
+03:41.500 --> 03:44.660
+not make decisions. The robot can't advise
+
+03:44.660 --> 03:46.720
+the operator, for example, on the best way
+
+03:46.720 --> 03:49.280
+to store his tapes or what to do if one is
+
+03:49.280 --> 03:52.060
+misplaced or damaged. It performs a simple
+
+03:52.060 --> 03:55.720
+task the same way every time. But suppose
+
+03:55.720 --> 03:58.120
+the machine could give advice that instead
+
+03:58.120 --> 04:00.240
+of just processing data or answering a
+
+04:00.240 --> 04:03.020
+command, it had enough knowledge stored to
+
+04:03.020 --> 04:06.100
+manipulate facts and make a decision. This
+
+04:06.100 --> 04:08.080
+new kind of computer, one that can
+
+04:08.080 --> 04:10.020
+intelligently use the information stored
+
+04:10.020 --> 04:12.800
+inside it, is now being developed. Often
+
+04:12.800 --> 04:15.080
+referred to as the fifth generation, it is
+
+04:15.080 --> 04:16.500
+the next step in making the machine
+
+04:16.500 --> 04:19.120
+approach and perhaps even duplicate the
+
+04:19.120 --> 04:22.420
+way a human being thinks. A hint of what
+
+04:22.420 --> 04:25.120
+we may soon have exists today in what is
+
+04:25.120 --> 04:27.960
+called an expert system. It requires two
+
+04:27.960 --> 04:30.100
+kinds of knowledge. First, documented
+
+04:30.100 --> 04:33.380
+facts, and second, heuristic knowledge, or
+
+04:33.380 --> 04:35.120
+the same kind of ability that a human
+
+04:35.120 --> 04:37.540
+expert needs to make a good judgment based
+
+04:37.540 --> 04:40.840
+on experience and practice. Building this
+
+04:40.840 --> 04:43.200
+almost intangible talent into a computer's
+
+04:43.200 --> 04:45.340
+memory is called knowledge engineering,
+
+04:45.340 --> 04:47.940
+And the country that first masters that
+
+04:47.940 --> 04:50.240
+technique will be in a unique global
+
+04:50.240 --> 04:52.660
+position. The race to achieve that
+
+04:52.660 --> 04:54.420
+position has already begun.
+
+05:02.520 --> 05:04.920
+Our guest today is Edward Feigenbaum,
+
+05:05.100 --> 05:06.840
+professor of computer science at Stanford
+
+05:06.840 --> 05:08.620
+University and author of the book, The
+
+05:08.620 --> 05:11.240
+Fifth Generation. Also joining us is Herb
+
+05:11.240 --> 05:13.560
+Lechner from SRI International. Herb
+
+05:13.560 --> 05:15.540
+appears frequently on this program to lend
+
+05:15.540 --> 05:18.960
+his expertise to the subject. Gary? Well,
+
+05:19.000 --> 05:20.540
+I think it's a real honor to have Ed here
+
+05:20.540 --> 05:22.340
+today to talk about expert systems. If
+
+05:22.340 --> 05:23.860
+there's ever an expert in expert systems,
+
+05:23.940 --> 05:26.040
+he's got to be sitting here today. It's, I
+
+05:26.040 --> 05:28.160
+think, a very exciting topic for me,
+
+05:28.200 --> 05:29.940
+especially since it's probably one of the
+
+05:29.940 --> 05:33.060
+most promising new software areas that
+
+05:33.060 --> 05:34.760
+we're seeing coming up over the horizon.
+
+05:34.840 --> 05:36.300
+Artificial intelligence seems to be one of
+
+05:36.300 --> 05:37.240
+those areas that's kind of a moving
+
+05:37.240 --> 05:39.380
+target, things that 10 years ago were
+
+05:39.380 --> 05:41.820
+topics of discussion, AI tend to become
+
+05:41.820 --> 05:44.340
+practical applications. And I think
+
+05:44.340 --> 05:46.220
+knowledge-based systems tend to be in that
+
+05:46.220 --> 05:47.920
+category right now. Could you give us an
+
+05:47.920 --> 05:49.600
+idea of basically what knowledge-based
+
+05:49.600 --> 05:51.060
+systems, expert systems are all about?
+
+05:55.240 --> 05:57.620
+The computers, as you know, are general
+
+05:57.620 --> 06:00.480
+symbol processing devices capable of
+
+06:00.480 --> 06:03.260
+manipulating any kinds of symbols, of
+
+06:03.260 --> 06:05.000
+which numbers constitute one important
+
+06:05.000 --> 06:06.560
+class. class, but computers are much more
+
+06:06.560 --> 06:10.220
+general than that. We've known about the
+
+06:10.220 --> 06:12.840
+generality of computation since at least
+
+06:12.840 --> 06:16.100
+the time of Turing in the 1930s, and
+
+06:16.100 --> 06:17.660
+actually I've tracked it back to
+
+06:17.660 --> 06:21.380
+intuitions that Babbage had that were
+
+06:21.380 --> 06:24.240
+reported by Ada Lovelace, after whom the
+
+06:24.240 --> 06:26.440
+Ada programming language is named. In
+
+06:26.440 --> 06:29.680
+1842, Ada Lovelace wrote that the
+
+06:29.680 --> 06:32.180
+analytical engine of Babbage's constituted
+
+06:32.180 --> 06:36.060
+the link between the mechanical world and
+
+06:36.060 --> 06:38.240
+the world of the most abstract concepts.
+
+06:38.840 --> 06:42.180
+That currently in the modern terminology
+
+06:42.180 --> 06:43.860
+is called the physical symbol system
+
+06:43.860 --> 06:46.060
+hypothesis and is the basis for artificial
+
+06:46.060 --> 06:48.660
+intelligence work. In artificial
+
+06:48.660 --> 06:52.540
+intelligence as a science, we talk about
+
+06:52.540 --> 06:54.700
+the use of computers to process symbolic
+
+06:54.700 --> 06:57.760
+knowledge using logical inference methods,
+
+06:57.900 --> 07:01.160
+symbolic inference methods. In other
+
+07:01.160 --> 07:04.540
+words, we're talking about inference and
+
+07:04.540 --> 07:06.680
+not calculation in the traditional sense.
+
+07:06.840 --> 07:08.460
+We're talking about knowledge and not
+
+07:08.460 --> 07:11.940
+numbers in the traditional sense. When we
+
+07:11.940 --> 07:14.780
+talk about knowledge, we mean not only the
+
+07:14.780 --> 07:16.700
+factual knowledge of a field which is
+
+07:16.700 --> 07:20.060
+available in the open literature, it's
+
+07:20.060 --> 07:21.560
+published in textbooks, it's commonly
+
+07:21.560 --> 07:23.560
+agreed upon by experts in the field, it's
+
+07:23.560 --> 07:25.680
+delivered in lectures, but we're also
+
+07:25.680 --> 07:27.460
+talking about a much more subtle kind of
+
+07:27.460 --> 07:28.840
+knowledge which we call the heuristic
+
+07:28.840 --> 07:30.980
+knowledge of a field, the experiential
+
+07:30.980 --> 07:33.200
+knowledge, the non rigorous knowledge.
+
+07:33.820 --> 07:35.720
+George Polly of a great Stanford
+
+07:35.720 --> 07:38.760
+mathematician in popularizing this in this
+
+07:38.760 --> 07:41.740
+50s called heuristic reasoning the art of
+
+07:41.740 --> 07:43.660
+good guessing and we'd like to invest
+
+07:43.660 --> 07:45.460
+computers with the art of good guessing.
+
+07:46.180 --> 07:49.140
+The people who do that for practical
+
+07:49.140 --> 07:51.140
+applications are called knowledge
+
+07:51.140 --> 07:54.880
+engineers. They build and test and revised
+
+07:54.880 --> 07:57.660
+programs, and these programs are called
+
+07:57.660 --> 08:00.300
+expert systems or knowledge systems.
+
+08:01.300 --> 08:03.820
+Usually the goal of the expert system
+
+08:03.820 --> 08:07.020
+designer is to design a program whose
+
+08:07.020 --> 08:10.880
+behavior will match the behavior or exceed
+
+08:10.880 --> 08:15.020
+the quality of behavior of human
+
+08:15.020 --> 08:17.660
+professionals, experts in a field. Those
+
+08:17.660 --> 08:19.340
+are the programs which we normally call
+
+08:19.340 --> 08:24.220
+expert systems. The expert systems work
+
+08:24.220 --> 08:28.380
+has been going on since about 1965, the
+
+08:28.380 --> 08:30.220
+beginning of the second decade of
+
+08:30.220 --> 08:33.580
+artificial intelligence research in this
+
+08:33.580 --> 08:35.660
+country. At the time that the expert
+
+08:35.660 --> 08:38.220
+systems work developed, the artificial
+
+08:38.220 --> 08:40.740
+intelligence field was focusing on the
+
+08:40.740 --> 08:43.900
+concept of generality as signifying
+
+08:43.900 --> 08:45.280
+intelligence. intelligence, not
+
+08:45.280 --> 08:47.460
+performance but generality, the ability of
+
+08:47.460 --> 08:49.920
+a program to shift its attention from one
+
+08:49.920 --> 08:51.980
+area to the other easily and solve
+
+08:51.980 --> 08:54.720
+problems. The expert systems people
+
+08:54.720 --> 08:58.120
+initially at Stanford and then later at
+
+08:58.120 --> 09:00.560
+other places took the other approach that
+
+09:00.560 --> 09:03.200
+if you wanted to create programs which
+
+09:03.200 --> 09:07.020
+were very intelligent, which performed at
+
+09:07.020 --> 09:08.620
+the level of human experts, you had to
+
+09:08.620 --> 09:11.140
+encode a great deal of knowledge about a
+
+09:11.140 --> 09:15.960
+field. The key result of 17 or 18 years of
+
+09:15.960 --> 09:18.660
+work in this area now is simply that.
+
+09:20.580 --> 09:25.540
+Knowledge is power. The primary source of
+
+09:25.540 --> 09:28.140
+power in expert systems is the knowledge
+
+09:28.140 --> 09:30.380
+that they contain. And of only secondary
+
+09:30.380 --> 09:33.100
+importance is the inference procedure that
+
+09:33.100 --> 09:35.380
+they use for drawing out the lines of
+
+09:35.380 --> 09:38.740
+reasoning. This turns out to be true of
+
+09:38.740 --> 09:41.140
+all areas of artificial intelligence, not
+
+09:41.140 --> 09:45.700
+just expert systems. And in fact, you can
+
+09:45.700 --> 09:47.440
+see it in the work that goes on in
+
+09:47.440 --> 09:49.800
+understanding natural language, where a
+
+09:49.800 --> 09:51.400
+great deal of world knowledge needs to be
+
+09:51.400 --> 09:55.320
+present for the programs to disambiguate
+
+09:55.320 --> 09:57.020
+natural language utterances. We see it
+
+09:57.020 --> 10:00.660
+also in the AI vision programs, image
+
+10:00.660 --> 10:02.760
+understanding. It's very difficult to
+
+10:02.760 --> 10:05.460
+understand a picture unless you know
+
+10:05.460 --> 10:08.340
+something about the world represented in
+
+10:08.340 --> 10:10.020
+that picture. What a river looks like,
+
+10:10.020 --> 10:11.560
+what a railroad looks like, what a city
+
+10:11.560 --> 10:15.300
+looks like, what a cloud looks like. All
+
+10:15.300 --> 10:17.160
+of this focus on knowledge has really led
+
+10:17.160 --> 10:19.300
+to what is called the shift to a knowledge
+
+10:19.300 --> 10:22.360
+-based paradigm in AI. And that's probably
+
+10:22.360 --> 10:24.240
+the single biggest event that's happened
+
+10:24.240 --> 10:26.940
+in the second and third decades of AI
+
+10:26.940 --> 10:29.420
+work. So the context around the problem is
+
+10:29.420 --> 10:31.060
+really the important, or is a very
+
+10:31.060 --> 10:33.860
+important part of that solution. It's very
+
+10:33.860 --> 10:37.440
+difficult to understand problems, to
+
+10:37.440 --> 10:39.900
+achieve goals, to understand utterances
+
+10:39.900 --> 10:41.960
+and signals, unless you have a great deal
+
+10:41.960 --> 10:44.440
+of knowledge. If we take expert systems in
+
+10:44.440 --> 10:47.400
+particular, is it fair to say that this is
+
+10:47.400 --> 10:48.580
+something now that's moving from the
+
+10:48.580 --> 10:50.440
+university environment into industry, that
+
+10:50.440 --> 10:52.840
+it's becoming industrially acceptable now
+
+10:52.840 --> 10:55.660
+to use expert systems? Do you have any
+
+10:55.660 --> 10:56.900
+comments on that? Well, that's what all
+
+10:56.900 --> 10:59.880
+the excitement is about. We see a kind of
+
+10:59.880 --> 11:03.240
+frenetic pace going on, newspaper articles
+
+11:03.240 --> 11:06.340
+and TV shows and all that on the subject
+
+11:06.340 --> 11:08.760
+of artificial intelligence. It's caused by
+
+11:08.760 --> 11:11.480
+that transition. We're beginning to see
+
+11:11.480 --> 11:13.860
+the industrialization of AI. We're
+
+11:13.860 --> 11:16.460
+beginning to see the kind of transition
+
+11:16.460 --> 11:19.380
+that took place in the late 40s and early
+
+11:19.380 --> 11:21.900
+50s from laboratory to industry and
+
+11:21.900 --> 11:24.460
+computing in general. Mr. Ed, what are
+
+11:24.460 --> 11:27.340
+some of the applications that have seen
+
+11:27.340 --> 11:29.800
+the light of day utilizing these knowledge
+
+11:29.800 --> 11:31.520
+base and artificial intelligence
+
+11:31.520 --> 11:34.740
+techniques? Mr. By now there are hundreds
+
+11:34.740 --> 11:36.760
+of them, so I can just skim the surface.
+
+11:37.760 --> 11:39.920
+The granddaddy of all these applications
+
+11:39.920 --> 11:43.660
+was started in 1965 at Stanford by
+
+11:43.660 --> 11:46.720
+Professor Lederberg in the medical school
+
+11:46.720 --> 11:48.860
+and Professor Jurassi in chemistry and
+
+11:48.860 --> 11:52.360
+myself. That was an application to
+
+11:52.360 --> 11:55.580
+chemical analysis, where data from
+
+11:55.580 --> 11:58.120
+physical instruments were analyzed in
+
+11:58.120 --> 12:00.480
+terms of chemical structures that may have
+
+12:00.480 --> 12:04.260
+given rise to that data. A program called
+
+12:04.260 --> 12:06.660
+the Dendrol Program. So there have been
+
+12:06.660 --> 12:09.740
+several follow-up applications in the area
+
+12:09.740 --> 12:14.120
+of programs to interpret instrument data
+
+12:14.120 --> 12:14.940
+intelligently.
+
+12:17.300 --> 12:19.740
+Subsequent to that, there were numerous
+
+12:19.740 --> 12:22.940
+applications to diagnostic processes and
+
+12:22.940 --> 12:25.420
+therapeutic advising in medicine. For
+
+12:25.420 --> 12:28.580
+example, at Stanford, the MISIN program
+
+12:28.580 --> 12:33.540
+for consulting about infectious disease
+
+12:33.540 --> 12:37.200
+diagnosis and therapy. A more recent
+
+12:37.200 --> 12:39.760
+effort to advise clinicians, oncologists,
+
+12:39.880 --> 12:42.080
+about the prescription of cancer
+
+12:42.080 --> 12:44.340
+chemotherapy in the Stanford Cancer
+
+12:44.340 --> 12:48.000
+Outpatient Clinic. Programs at the
+
+12:48.000 --> 12:50.240
+University of Pittsburgh for differential
+
+12:50.240 --> 12:53.000
+diagnosis in internal medicine. In fact,
+
+12:53.000 --> 12:56.380
+that's a spectacular program that knows a
+
+12:56.380 --> 12:58.400
+couple hundred thousand things about
+
+12:59.090 --> 13:00.860
+internal medicine, knows about 500
+
+13:00.860 --> 13:03.480
+different diseases, 3500 different signs
+
+13:03.480 --> 13:05.480
+and symptoms of disease and does an
+
+13:05.480 --> 13:06.920
+extremely good job at differential
+
+13:06.920 --> 13:09.680
+diagnosis. In addition to that, industries
+
+13:09.680 --> 13:12.440
+have used expert systems for engineering
+
+13:12.440 --> 13:16.220
+purposes. The configuration of computers
+
+13:16.220 --> 13:18.080
+from customer orders or business equipment
+
+13:18.080 --> 13:21.860
+systems. The use of expert systems for
+
+13:21.860 --> 13:24.460
+assisting in the design of integrated
+
+13:24.460 --> 13:28.940
+circuits. The use of expert systems for
+
+13:28.940 --> 13:31.360
+diagnosing equipment failures. For
+
+13:31.360 --> 13:32.740
+example, computer equipment failures.
+
+13:32.740 --> 13:34.960
+players. Well, on that subject, Ed, let me
+
+13:34.960 --> 13:36.760
+interrupt a second. I think you have a
+
+13:36.760 --> 13:38.580
+program you worked on called Drilling
+
+13:38.580 --> 13:40.720
+Advisor, which helps analyze for a
+
+13:40.720 --> 13:43.020
+geologist a situation like that. We're
+
+13:43.020 --> 13:44.280
+going to take a break for just a second,
+
+13:44.360 --> 13:46.200
+but when we come back, Ed is going to walk
+
+13:46.200 --> 13:48.420
+us through this particular expert system
+
+13:48.420 --> 13:50.300
+called Drilling Advisor. That's coming up
+
+13:50.300 --> 13:50.520
+next.
+
+13:59.480 --> 14:01.740
+Ed, we want to try to demonstrate how one
+
+14:01.740 --> 14:03.820
+of these expert systems would work, and I
+
+14:03.820 --> 14:05.280
+know one of your products is something I
+
+14:05.280 --> 14:06.880
+think you call Drilling Advisor. Maybe you
+
+14:06.880 --> 14:08.720
+could give us a brief introduction to this
+
+14:08.720 --> 14:13.240
+program. Stuart, expert systems are
+
+14:13.240 --> 14:15.700
+characterized by having extremely high
+
+14:15.700 --> 14:17.200
+value added. added. In the case of the
+
+14:17.200 --> 14:20.340
+drilling advisor, the value added is in
+
+14:20.340 --> 14:22.520
+terms of capturing, replicating and
+
+14:22.520 --> 14:25.420
+distributing of expertise. The Elf
+
+14:25.420 --> 14:27.300
+-Occitane Oil Company, the French national
+
+14:27.300 --> 14:29.760
+oil company, has a problem with regard to
+
+14:29.760 --> 14:32.580
+drilling of oil wells. Drilling problems
+
+14:32.580 --> 14:35.560
+can be very expensive. Elf-Occitane has
+
+14:35.560 --> 14:37.700
+too few experts in the world in order to
+
+14:37.700 --> 14:40.040
+capture and diagnose all the problems
+
+14:40.040 --> 14:42.620
+encountered by the drilling teams. These
+
+14:42.620 --> 14:44.400
+drilling problems can can occur on the
+
+14:44.400 --> 14:46.240
+other side of the world, from France, for
+
+14:46.240 --> 14:49.080
+example. And thereafter, an expert system
+
+14:49.080 --> 14:51.220
+that can capture the expertise and sit it
+
+14:51.220 --> 14:55.720
+down there at the drill rig. The Elf
+
+14:55.720 --> 14:58.280
+-Occitane drilling advisor was done in a
+
+14:58.280 --> 15:00.000
+collaboration with a Silicon Valley
+
+15:00.000 --> 15:02.700
+venture startup firm named TechKnowledge
+
+15:02.700 --> 15:05.900
+that does knowledge engineering custom
+
+15:05.900 --> 15:07.620
+systems of the type that you'll see. OK,
+
+15:07.780 --> 15:08.960
+maybe we can roll. We have a brief
+
+15:08.960 --> 15:10.560
+demonstration now for about a minute and a
+
+15:10.560 --> 15:12.200
+half of actually how this program works.
+
+15:12.200 --> 15:15.320
+We can take a look at that right now. One
+
+15:15.320 --> 15:16.740
+Knowledge System currently under
+
+15:16.740 --> 15:18.640
+development at TechKnowledge provides
+
+15:18.640 --> 15:20.560
+advice on problems encountered while
+
+15:20.560 --> 15:23.520
+drilling oil wells. The field version of
+
+15:23.520 --> 15:25.420
+this system will aid oil well drilling
+
+15:25.420 --> 15:28.100
+crews to avoid or correct accidents that
+
+15:28.100 --> 15:31.160
+occur during the drilling process. Since
+
+15:31.160 --> 15:33.340
+an offshore oil rig may cost more than
+
+15:33.340 --> 15:36.620
+$100,000 per day to operate, time and
+
+15:36.620 --> 15:39.080
+equipment lost due to accidents can
+
+15:39.080 --> 15:41.260
+account for as much as 2% of the total
+
+15:41.260 --> 15:43.920
+cost of drilling a well. Because few
+
+15:43.920 --> 15:45.520
+individuals possess the knowledge,
+
+15:45.700 --> 15:47.880
+experience, and judgment to properly
+
+15:47.880 --> 15:50.020
+handle drilling incidents, the
+
+15:50.020 --> 15:52.320
+availability of an advisor in the form of
+
+15:52.320 --> 15:54.760
+a knowledge-based expert system is
+
+15:54.760 --> 15:56.820
+expected to reduce lost time and
+
+15:56.820 --> 15:59.180
+equipment, help train drilling crews to
+
+15:59.180 --> 16:01.640
+handle problems, and significantly reduce
+
+16:01.640 --> 16:03.460
+the cost of drilling an oil well. well.
+
+16:04.180 --> 16:06.540
+The technology drilling advisor prototype
+
+16:06.540 --> 16:09.260
+is an expert in the diagnosis of sticking
+
+16:09.260 --> 16:12.460
+problems. Sticking occurs when the surface
+
+16:12.460 --> 16:14.480
+crew is unable to move the current drill
+
+16:14.480 --> 16:18.340
+string up or down. The upper left of the
+
+16:18.340 --> 16:20.780
+screen is devoted to a typed dialogue
+
+16:20.780 --> 16:23.000
+between the user and the knowledge system.
+
+16:23.660 --> 16:26.340
+The entire right half of the screen serves
+
+16:26.340 --> 16:28.260
+in the prototype to display the internal
+
+16:28.260 --> 16:31.160
+operation of the knowledge system. This is
+
+16:31.160 --> 16:34.200
+mostly used for debugging. At the lower
+
+16:34.200 --> 16:36.380
+left of the screen, the current drilling
+
+16:36.380 --> 16:38.960
+environment is diagrammed. This includes
+
+16:38.960 --> 16:41.460
+representations of six major causes of
+
+16:41.460 --> 16:44.580
+sticking. Initiating a session with a
+
+16:44.580 --> 16:47.260
+drilling advisor, the user types the name
+
+16:47.260 --> 16:50.240
+of the well. The system then retrieves
+
+16:50.240 --> 16:52.640
+from its disk storage any information that
+
+16:52.640 --> 16:54.180
+had previously been entered about this
+
+16:54.180 --> 16:56.620
+well, including any problems encountered.
+
+16:58.120 --> 17:00.260
+After determining that this is a vertical
+
+17:00.260 --> 17:02.580
+well, the drilling advisor requests
+
+17:02.580 --> 17:04.860
+information about relevant strata and
+
+17:04.860 --> 17:05.860
+formations in the well.
+
+17:23.960 --> 17:26.960
+Using a similar format, the user informs
+
+17:26.960 --> 17:28.920
+the system that a sticking problem has
+
+17:28.920 --> 17:30.920
+occurred during an attempt to repair the
+
+17:30.920 --> 17:35.100
+drill string at 4,000 meters. The drilling
+
+17:35.100 --> 17:37.680
+advisor now focuses its attention on the
+
+17:37.680 --> 17:40.420
+immediate problem designated episode one
+
+17:40.420 --> 17:44.020
+on the screen. First, the system requests
+
+17:44.020 --> 17:46.620
+information about the drilling fluid and
+
+17:46.620 --> 17:48.300
+learns that the drill has ceased to
+
+17:48.300 --> 17:51.900
+rotate. Okay, Ed, from that portion we saw
+
+17:51.900 --> 17:54.160
+now, how is that knowledge represented in
+
+17:54.160 --> 17:55.800
+the program and how does the program use
+
+17:55.800 --> 17:58.140
+that knowledge? The drilling advisor is
+
+17:58.140 --> 18:00.000
+what's called a rule-based system, and the
+
+18:00.000 --> 18:01.920
+knowledge is represented in the form of
+
+18:01.920 --> 18:05.780
+rules which contain two sides, an if side
+
+18:05.780 --> 18:09.580
+and a then side. The if side contains a
+
+18:09.580 --> 18:11.500
+number of conditions which I like to think
+
+18:11.500 --> 18:14.060
+of as the relevancy conditions of this
+
+18:14.060 --> 18:15.880
+piece of knowledge. If those conditions
+
+18:15.880 --> 18:18.540
+are satisfied, then that rule will be
+
+18:18.540 --> 18:20.580
+evoked from the knowledge base and built
+
+18:20.580 --> 18:22.940
+into the line of reasoning. reasoning. The
+
+18:22.940 --> 18:25.200
+then side contains the conclusion that can
+
+18:25.200 --> 18:26.900
+be drawn on the basis of the evidence
+
+18:26.900 --> 18:28.980
+that's in the if side. Now the way it's
+
+18:28.980 --> 18:32.560
+used is in a scheme called goal-directed
+
+18:32.560 --> 18:35.660
+backward chaining in which the program
+
+18:35.660 --> 18:38.420
+works backwards through the rules from a
+
+18:38.420 --> 18:40.500
+goal to be achieved to some known facts
+
+18:40.500 --> 18:42.580
+such as were being accumulated from the
+
+18:42.580 --> 18:44.560
+user at the console. Okay, we have a
+
+18:44.560 --> 18:45.800
+little bit more of the dialogue. Let's
+
+18:45.800 --> 18:47.380
+take a look at it and see how it works.
+
+18:48.200 --> 18:50.560
+Returning to the dialogue, the drilling
+
+18:50.560 --> 18:52.760
+advisor is asking the user for the free
+
+18:52.760 --> 18:55.400
+point, the point below which the drill
+
+18:55.400 --> 18:58.660
+string is not stuck. In this case, the
+
+18:58.660 --> 19:02.080
+information is unknown. The user indicates
+
+19:02.080 --> 19:05.340
+that the sandstone strata is permeable and
+
+19:05.340 --> 19:07.240
+that the specific gravity of the drilling
+
+19:07.240 --> 19:11.420
+fluid is 1.24. But when the system
+
+19:11.420 --> 19:13.760
+requests the fluid-specific gravity of the
+
+19:13.760 --> 19:15.980
+sandstone strata, the user becomes
+
+19:15.980 --> 19:19.300
+confused. While the previous questions
+
+19:19.300 --> 19:21.260
+indicated a sensible line of reasoning,
+
+19:21.560 --> 19:24.100
+the user does not understand the relevance
+
+19:24.100 --> 19:26.160
+of this question to the overall problem.
+
+19:27.020 --> 19:29.300
+Rather than answering the question, the
+
+19:29.300 --> 19:33.580
+user types, why? The drilling advisor then
+
+19:33.580 --> 19:35.540
+presents an explanation of the specific
+
+19:35.540 --> 19:38.660
+reason that the question is being asked to
+
+19:38.660 --> 19:42.360
+help determine the sticking force. This is
+
+19:42.360 --> 19:44.340
+followed by a more detailed description of
+
+19:44.340 --> 19:45.740
+the current state of the system's
+
+19:45.740 --> 19:47.440
+reasoning, reasoning, including the
+
+19:47.440 --> 19:49.220
+various factors that must be used to
+
+19:49.220 --> 19:52.580
+calculate the total sticking force. Okay,
+
+19:52.700 --> 19:55.420
+Ed, this part where the user can ask the
+
+19:55.420 --> 19:57.720
+computer why, that's, that's, how does
+
+19:57.720 --> 19:59.920
+that work? That seems pretty significant,
+
+20:00.080 --> 20:02.840
+part of an expert system. We regard these
+
+20:02.840 --> 20:06.120
+expert systems as assistance to human
+
+20:06.120 --> 20:07.740
+professionals, and we believe that they
+
+20:07.740 --> 20:09.760
+will not be used unless they can explain
+
+20:09.760 --> 20:12.700
+to the human user how they are reasoning.
+
+20:12.700 --> 20:15.180
+reasoning. So we have these explanation
+
+20:15.180 --> 20:18.760
+programs as pieces of knowledge
+
+20:18.760 --> 20:21.060
+engineering in the system that allow the
+
+20:21.060 --> 20:23.960
+system to be a transparent box. We shun
+
+20:23.960 --> 20:26.780
+black boxes. We like the user to be able
+
+20:26.780 --> 20:28.120
+to peer right through the box and
+
+20:28.120 --> 20:29.880
+understand how the system is working. Now
+
+20:29.880 --> 20:32.220
+in this particular case, the program looks
+
+20:32.220 --> 20:35.340
+back over the chain of rules that have
+
+20:35.340 --> 20:37.780
+been accumulating due to the backward
+
+20:37.780 --> 20:41.300
+chaining procedure and then spins out the
+
+20:41.300 --> 20:43.160
+rules that that have led the program down
+
+20:43.160 --> 20:46.240
+to a certain point in the consultation. As
+
+20:46.240 --> 20:48.120
+we still have some time here, I think it's
+
+20:48.120 --> 20:49.520
+worthwhile discussing for a few minutes
+
+20:49.520 --> 20:51.420
+this threat that you see in the fifth
+
+20:51.420 --> 20:54.500
+generation Japanese computer systems. Can
+
+20:54.500 --> 20:55.860
+you give us some idea of what's going on
+
+20:55.860 --> 21:01.240
+there? The Japanese government working
+
+21:01.240 --> 21:03.740
+through the Japanese technology planning
+
+21:03.740 --> 21:05.580
+agency, MITI, the Ministry of
+
+21:05.580 --> 21:07.320
+International Trade and Industry, has
+
+21:07.320 --> 21:09.100
+established a major national project,
+
+21:09.100 --> 21:13.220
+which they're funding at the level of $450
+
+21:13.220 --> 21:15.480
+million worth of government funding and an
+
+21:15.480 --> 21:17.160
+equivalent amount of industry funding over
+
+21:17.160 --> 21:19.500
+a 10-year period, aimed at producing
+
+21:19.500 --> 21:23.040
+hardware and software and applications in
+
+21:23.040 --> 21:24.900
+what they call the knowledge industry.
+
+21:25.920 --> 21:27.800
+Applications similar to the one that we've
+
+21:27.800 --> 21:29.860
+been seeing here. Packaged expertise,
+
+21:30.200 --> 21:32.620
+knowledge-based systems of all kinds. The
+
+21:32.620 --> 21:36.340
+Japanese overall strategy is a very
+
+21:36.340 --> 21:39.920
+interesting one. They lack market share in
+
+21:39.920 --> 21:41.340
+the world computer market. They'd like to
+
+21:41.340 --> 21:43.880
+have more. It's very difficult to gain
+
+21:43.880 --> 21:45.780
+market share from the world's leader, IBM.
+
+21:46.600 --> 21:48.440
+What you have to do is to gain a position
+
+21:48.440 --> 21:50.640
+in an area in which IBM has not been
+
+21:50.640 --> 21:52.100
+active, and that's artificial
+
+21:52.100 --> 21:54.900
+intelligence. So the Japanese want to get
+
+21:54.900 --> 21:57.940
+there first and fast so that they can gain
+
+21:57.940 --> 21:59.540
+a good chunk of the market before IBM
+
+21:59.540 --> 22:02.540
+wakes up. Are we ahead of the Japanese
+
+22:02.540 --> 22:04.420
+right now in expert systems? Real quickly,
+
+22:04.580 --> 22:05.800
+Ed, we have just a few seconds. Well, I
+
+22:05.800 --> 22:07.540
+think we are. We've been ahead for some
+
+22:07.540 --> 22:09.740
+time. I think with a dedicated effort on
+
+22:09.740 --> 22:11.560
+the part of the Japanese, we'd better move
+
+22:11.560 --> 22:13.420
+pretty fast if we want to stay ahead. And
+
+22:13.420 --> 22:15.220
+we are out of time, I'm sorry to say.
+
+22:15.440 --> 22:17.200
+Thank you very much for being with us, Ed
+
+22:17.200 --> 22:19.020
+Feigenbaum and Herb Lechner, and I hope
+
+22:19.020 --> 22:20.440
+you'll join us again for another edition
+
+22:20.440 --> 22:21.700
+of the Computer Chronicles.
+
+22:52.700 --> 22:58.120
+To Japan. The U.S. could lose its lead
+
+22:58.120 --> 23:00.720
+unless a national effort is mounted. Some
+
+23:00.720 --> 23:02.640
+argue that computers could go the way of
+
+23:02.640 --> 23:04.360
+other industries the U.S. once dominated,
+
+23:04.660 --> 23:06.720
+like cars. One prominent computer
+
+23:06.720 --> 23:08.820
+scientist says that if the United States
+
+23:08.820 --> 23:11.160
+loses this competition, the country could
+
+23:11.160 --> 23:13.800
+end up as the first great post-industrial
+
+23:13.800 --> 23:16.720
+agrarian society. One aspect of the
+
+23:16.720 --> 23:18.820
+international competition facing U.S.
+
+23:18.840 --> 23:21.320
+computer developers is the race to build a
+
+23:21.320 --> 23:23.240
+new generation of so-called intelligent
+
+23:23.240 --> 23:26.200
+computers. Here's a report by Russ Froese
+
+23:26.200 --> 23:28.300
+of the Canadian broadcasting corporation's
+
+23:28.300 --> 23:32.620
+program, The Journal. It's taken 40 years
+
+23:32.620 --> 23:35.040
+of computer science to give a machine the
+
+23:35.040 --> 23:37.360
+human-like judgment needed to do something
+
+23:37.360 --> 23:41.280
+as simple as light a match. One, two,
+
+23:41.660 --> 23:47.740
+three, four, five. Futurists have long
+
+23:47.740 --> 23:49.840
+thought intelligent machines would be
+
+23:49.840 --> 23:52.380
+created in the image of themselves. Of
+
+23:52.380 --> 23:55.360
+course, this 1939 exhibit of a mechanical
+
+23:55.360 --> 23:57.820
+man and his dog worked with motors and
+
+23:57.820 --> 23:59.340
+recordings. recordings, but everyone
+
+23:59.340 --> 24:01.620
+thought fantasy would soon become reality.
+
+24:06.260 --> 24:08.720
+Robot brain. That's what the movie
+
+24:08.720 --> 24:11.580
+newsreels labeled ENIAC, the world's first
+
+24:11.580 --> 24:15.400
+real computer. Completed in 1945, ENIAC's
+
+24:15.400 --> 24:18.500
+computing power came from more than 17,000
+
+24:18.500 --> 24:22.220
+vacuum tubes. By the early 60s, computer
+
+24:22.220 --> 24:24.280
+technology had advanced significantly.
+
+24:24.660 --> 24:26.900
+Tape could now be used to store vast
+
+24:26.900 --> 24:29.300
+amounts of data for the machine. It was
+
+24:29.300 --> 24:31.860
+smart, but was it intelligent? So now it's
+
+24:31.860 --> 24:33.940
+ready to play. You can make your move. In
+
+24:33.940 --> 24:36.000
+this much-publicized test of man against
+
+24:36.000 --> 24:39.020
+machine, an IBM computer matches wits with
+
+24:39.020 --> 24:41.000
+a veteran champion of checkers from New
+
+24:41.000 --> 24:42.400
+York. I just put the start button until
+
+24:42.400 --> 24:43.680
+it's a start. I mean, it never played
+
+24:43.680 --> 24:45.400
+before, and I'm playing all these years.
+
+24:45.820 --> 24:49.320
+That's right. So you want to play 11-15.
+
+24:49.560 --> 24:52.660
+Well, I push key 11 and 15 like that.
+
+24:52.720 --> 24:54.740
+There was no obvious winner in the early
+
+24:54.740 --> 24:57.100
+stages of the match. the computer played
+
+24:57.100 --> 24:59.880
+by the book using the traditional moves it
+
+24:59.880 --> 25:02.000
+had been programmed with the champion
+
+25:02.000 --> 25:04.300
+matched those moves but he was not being
+
+25:04.300 --> 25:06.780
+seriously tested still he made it sound
+
+25:06.780 --> 25:09.860
+like it was an interesting contest in
+
+25:13.940 --> 25:16.440
+the latter stages of the match however the
+
+25:16.440 --> 25:18.660
+champ was not playing by the book and the
+
+25:18.660 --> 25:20.920
+computer had no way of understanding moves
+
+25:20.920 --> 25:22.880
+that were not programmed into its memory
+
+25:22.880 --> 25:27.880
+banks. It started making mistakes. Is that
+
+25:27.880 --> 25:29.860
+a bad move? I think it's very bad. The
+
+25:29.860 --> 25:32.000
+machine will lose now. It will? I think
+
+25:32.000 --> 25:34.560
+so, yeah. It's printing, it's printing.
+
+25:34.740 --> 25:38.640
+The computer finally conceded. Experiments
+
+25:38.640 --> 25:40.660
+like this one convinced many scientists
+
+25:40.660 --> 25:42.860
+the computer would never be able to mimic
+
+25:42.860 --> 25:45.400
+the human thought process. But then came
+
+25:45.400 --> 25:47.480
+the discovery of the silicon chip.
+
+25:50.500 --> 25:53.520
+It opened the door to an explosion of new
+
+25:53.520 --> 25:55.760
+applications. The chip brought about the
+
+25:55.760 --> 25:57.780
+miniaturization of data storage and
+
+25:57.780 --> 26:00.540
+circuitry. Today, large-scale integrated
+
+26:00.540 --> 26:02.960
+circuits, a quarter the size of a human
+
+26:02.960 --> 26:05.340
+thumbnail, are the essential components in
+
+26:05.340 --> 26:07.680
+fourth-generation computers. They are able
+
+26:07.680 --> 26:10.600
+to make up to 400 million decisions every
+
+26:10.600 --> 26:13.700
+second. But scientists have hit a physical
+
+26:13.700 --> 26:15.620
+roadblock in their efforts to further
+
+26:15.620 --> 26:17.980
+advance computers. Despite their miniature
+
+26:17.980 --> 26:20.580
+size and massive storage ability, these
+
+26:20.580 --> 26:22.940
+processors compute data sequentially.
+
+26:23.620 --> 26:25.920
+Experts now have a theory they hope will
+
+26:25.920 --> 26:28.060
+provide the breakthrough. If they connect
+
+26:28.060 --> 26:30.740
+these super processors in series, add
+
+26:30.740 --> 26:32.900
+rules of human reasoning to their storage
+
+26:32.900 --> 26:35.240
+banks, and allow them to work on different
+
+26:35.240 --> 26:37.540
+aspects of the same problem at the same
+
+26:37.540 --> 26:39.640
+time, they would have the speed, the
+
+26:39.640 --> 26:41.980
+storage, and the human characteristics to
+
+26:41.980 --> 26:44.360
+create the fifth generation or thinking
+
+26:44.360 --> 26:50.660
+computer. The emergence on the scene of an
+
+26:50.660 --> 26:54.540
+artifact that can reason is truly one of
+
+26:54.540 --> 26:55.980
+the most significant events in human
+
+26:55.980 --> 26:58.140
+history. It will absolutely revolutionize
+
+26:58.140 --> 27:00.460
+the way we think about ourselves and the
+
+27:00.460 --> 27:01.840
+way we conduct our business in the world.
+
+27:02.960 --> 27:06.560
+I believe virtually every area of human
+
+27:06.560 --> 27:08.560
+life will be affected by the intelligent
+
+27:08.560 --> 27:11.660
+machine. All over the world, experts are
+
+27:11.660 --> 27:13.840
+racing to see who will be the first to
+
+27:13.840 --> 27:15.680
+develop the new hardware and software
+
+27:15.680 --> 27:18.680
+needed for these machines. For at stake is
+
+27:18.680 --> 27:20.980
+a market worth potentially billions of
+
+27:20.980 --> 27:23.000
+dollars. And the country that is focusing
+
+27:23.000 --> 27:25.060
+the most attention on fifth generation
+
+27:25.060 --> 27:28.540
+computers right now is Japan. The computer
+
+27:28.540 --> 27:31.360
+started thinking about the possibility...
+
+27:31.360 --> 27:33.040
+The Japanese are trying to perfect
+
+27:33.040 --> 27:35.680
+artificial intelligence, giving computers
+
+27:35.680 --> 27:38.720
+the ability to reason and learn. They are
+
+27:38.720 --> 27:40.480
+experimenting with programs involving
+
+27:40.480 --> 27:43.140
+knowledge, not numbers. This medical
+
+27:43.140 --> 27:45.460
+system at the University of Tokyo has been
+
+27:45.460 --> 27:47.440
+programmed to diagnose children's
+
+27:47.440 --> 27:49.980
+diseases. A doctor merely answers the
+
+27:49.980 --> 27:51.940
+computer's questions about the patient's
+
+27:51.940 --> 27:54.100
+symptoms, and the machine will look for
+
+27:54.100 --> 27:56.640
+the knowledge and logic that applies. It
+
+27:56.640 --> 27:59.000
+will go through this operation again and
+
+27:59.000 --> 28:01.920
+again until it has a diagnosis. Its
+
+28:01.920 --> 28:04.580
+creator, Dr. Hayakura, says the system has
+
+28:04.580 --> 28:06.680
+promise, but it's still a long way from
+
+28:06.680 --> 28:08.700
+perfection. If you compare it with human
+
+28:08.700 --> 28:11.640
+beings, I mean human doctors, this is
+
+28:11.640 --> 28:16.000
+still very, very immature. I don't know
+
+28:16.000 --> 28:18.800
+what is a good word. Still, the level is
+
+28:18.800 --> 28:21.080
+still low. It's very simple. Very simple.
+
+28:21.840 --> 28:24.440
+A Japanese system that uses much deeper
+
+28:24.440 --> 28:26.560
+reasoning has been developed by Hitachi.
+
+28:26.840 --> 28:28.940
+Called Athene, it's a program that can
+
+28:28.940 --> 28:31.800
+translate English to Japanese. But this is
+
+28:31.800 --> 28:34.340
+not a simple word-by-word translation. a
+
+28:34.340 --> 28:36.440
+theme can transpose entire sentences,
+
+28:36.660 --> 28:39.780
+complete with idioms. Here we have the
+
+28:39.780 --> 28:43.360
+parse tree. It does so by parsing,
+
+28:43.360 --> 28:45.200
+breaking sentences down into their
+
+28:45.200 --> 28:47.900
+component parts. It analyzes the nouns,
+
+28:48.020 --> 28:50.960
+verbs, adjectives, and modifiers. Then
+
+28:50.960 --> 28:53.500
+using reasoning logic, it teaches itself
+
+28:53.500 --> 28:55.560
+what the same meaning should be in
+
+28:55.560 --> 28:58.020
+Japanese character. It's an extremely
+
+28:58.020 --> 29:00.940
+advanced state of software. This kind of
+
+29:00.940 --> 29:03.040
+programming is relatively new to the
+
+29:03.040 --> 29:05.300
+Japanese. The Americans have the clear
+
+29:05.300 --> 29:07.560
+lead in such artificial intelligence work
+
+29:07.560 --> 29:09.800
+right now. But Japanese scientists are
+
+29:09.800 --> 29:12.200
+making major advances in the field very
+
+29:12.200 --> 29:14.600
+quickly. This is what has the Americans
+
+29:14.600 --> 29:17.500
+worried. ICOT, the Institute for New
+
+29:17.500 --> 29:20.380
+Generation Computer Technology. The people
+
+29:20.380 --> 29:22.560
+in this one room in Tokyo represent
+
+29:22.560 --> 29:24.860
+Japan's best and brightest in the computer
+
+29:24.860 --> 29:27.740
+field. Their goal, to develop in the next
+
+29:27.740 --> 29:30.160
+10 years a computer that thinks and
+
+29:30.160 --> 29:33.900
+reasons like a human being. The experts in
+
+29:33.900 --> 29:35.560
+this room do not have to think about
+
+29:35.560 --> 29:38.000
+creating products for export. Their task,
+
+29:38.240 --> 29:39.760
+clearly laid out by the Japanese
+
+29:39.760 --> 29:42.180
+government, is to revolutionize computer
+
+29:42.180 --> 29:44.780
+hardware and software, to create the
+
+29:44.780 --> 29:46.600
+essential elements of the fifth generation
+
+29:46.600 --> 29:49.200
+computer. They have been provided with
+
+29:49.200 --> 29:52.100
+$450 million to help them achieve that
+
+29:52.100 --> 29:55.300
+goal. If Japan is the first to succeed in
+
+29:55.300 --> 29:57.300
+creating the thinking machine, it could
+
+29:57.300 --> 29:59.620
+dominate the world's computer industry in
+
+29:59.620 --> 30:02.160
+the 90s. The Japanese have picked the
+
+30:02.160 --> 30:04.460
+proper target. They have an excellent
+
+30:04.460 --> 30:08.300
+strategy. They've looked for a target that
+
+30:08.300 --> 30:11.300
+the American computer industry is sluggish
+
+30:11.300 --> 30:12.880
+about,
+
+30:14.760 --> 30:17.760
+which will have high economic payoff in
+
+30:17.760 --> 30:20.800
+the 1990s. They want to move there
+
+30:20.800 --> 30:22.820
+rapidly, get out in front, and be there
+
+30:22.820 --> 30:25.060
+before anyone else. The target they've
+
+30:25.060 --> 30:28.580
+picked is knowledge systems, what they
+
+30:28.580 --> 30:31.020
+call the knowledge industry. It's a great
+
+30:31.020 --> 30:33.340
+economic insight. I believe it happens to
+
+30:33.340 --> 30:35.020
+be correct. Therefore, if the Americans
+
+30:35.020 --> 30:37.380
+don't respond to that, they'll be left
+
+30:37.380 --> 30:39.500
+with the residual data processing
+
+30:39.500 --> 30:42.660
+industry. Which raises the obvious
+
+30:42.660 --> 30:44.760
+question, what is the U.S. doing about it?
+
+30:44.840 --> 30:46.600
+Charlene Hunter-Gault has more on that.
+
+30:46.760 --> 30:49.460
+Charlene? Some thoughts on that question
+
+30:49.460 --> 30:51.540
+now from someone who has chronicled the
+
+30:51.540 --> 30:53.980
+Japanese threat in a recent book. She is
+
+30:53.980 --> 30:56.140
+Pamela McCordick, who co-authored The
+
+30:56.140 --> 30:58.500
+Fifth Generation with Professor Fagenbaum,
+
+30:58.720 --> 31:00.800
+one of the experts we just saw on the
+
+31:00.800 --> 31:03.080
+tape. Ms. McCordick, a lecturer at
+
+31:03.080 --> 31:05.200
+Columbia University, has followed the
+
+31:05.200 --> 31:07.780
+history of thinking computers for 23
+
+31:07.780 --> 31:10.260
+years. Ms. McCordick, why should the
+
+31:10.260 --> 31:12.080
+United States be concerned about the
+
+31:12.080 --> 31:14.940
+Japanese threat to take over the computer
+
+31:14.940 --> 31:18.240
+industry? We can't think of it as taking
+
+31:18.240 --> 31:20.800
+over the computer industry. That would be
+
+31:20.800 --> 31:23.320
+bad enough. Computing is an $88 billion a
+
+31:23.320 --> 31:25.740
+year industry in this country. But
+
+31:25.740 --> 31:28.420
+computing is the technology that drives
+
+31:28.420 --> 31:31.640
+all other technologies. Who has the best
+
+31:31.640 --> 31:33.940
+computers will have the best decision
+
+31:33.940 --> 31:36.620
+systems, the best design, the best
+
+31:36.620 --> 31:39.260
+manufacturing, and so on down the line.
+
+31:39.500 --> 31:40.960
+But what difference does it make who's
+
+31:40.960 --> 31:42.460
+first? I mean, aren't there enough
+
+31:42.460 --> 31:45.240
+microchips to go around? Oh, there's
+
+31:45.240 --> 31:46.840
+certainly enough microchips to go around.
+
+31:47.140 --> 31:50.760
+What matters about being first is the
+
+31:50.760 --> 31:54.280
+economic leg up one has and the defense
+
+31:54.280 --> 31:56.280
+implications, and those are very
+
+31:56.280 --> 31:58.320
+important. Can you give me a couple of
+
+31:58.320 --> 32:02.580
+specifics on that? We know with the
+
+32:02.580 --> 32:04.800
+primitive expert systems that we have now,
+
+32:05.040 --> 32:08.060
+expert systems being these thinking
+
+32:08.060 --> 32:10.460
+machines, as you saw in the film, that
+
+32:10.460 --> 32:14.180
+have expertise codified into them, We know
+
+32:14.180 --> 32:18.300
+that they can make big, big differences if
+
+32:18.300 --> 32:20.580
+they are applied in certain economic
+
+32:20.580 --> 32:23.580
+fields, such as helping to drill an oil
+
+32:23.580 --> 32:26.100
+well. Well, the company that has that is
+
+32:26.100 --> 32:27.840
+saving millions and millions of dollars
+
+32:27.840 --> 32:30.300
+over its competition, and pretty soon that
+
+32:30.300 --> 32:32.640
+gap gets very, very large. And on defense?
+
+32:33.080 --> 32:35.620
+And on defense? Defense is a little
+
+32:35.620 --> 32:38.580
+trickier matter. In defense, we simply
+
+32:38.580 --> 32:40.820
+cannot afford to let anybody else have
+
+32:40.820 --> 32:44.300
+better technology than we have. Simple as
+
+32:44.300 --> 32:46.840
+that. Simple as that. How do you think the
+
+32:46.840 --> 32:48.680
+United States is responding to that
+
+32:48.680 --> 32:50.160
+challenge? I mean, we just heard that the
+
+32:50.160 --> 32:52.600
+Japanese government has given sort of a
+
+32:52.600 --> 32:54.900
+national directive and is putting monies
+
+32:54.900 --> 32:57.100
+into it. How has the United States matched
+
+32:57.100 --> 33:00.620
+that kind of challenge? If you'd asked me
+
+33:00.620 --> 33:02.420
+that a few months ago, I would have had to
+
+33:02.420 --> 33:05.260
+be very pessimistic. I think now I can be
+
+33:05.260 --> 33:08.500
+guardedly optimistic. There are two major
+
+33:08.500 --> 33:11.220
+responses and several other responses. But
+
+33:11.220 --> 33:13.220
+the two major responses are first
+
+33:13.220 --> 33:16.660
+something called the MCC, which is the
+
+33:16.660 --> 33:21.340
+Microelectronics and Computer Corporation.
+
+33:21.800 --> 33:25.160
+It's a consortium of firms, computer
+
+33:25.160 --> 33:27.640
+firms, that have got together and decided
+
+33:27.640 --> 33:31.480
+they can do an ICOC-like venture. They
+
+33:31.480 --> 33:33.460
+have established headquarters in Austin,
+
+33:33.620 --> 33:37.620
+Texas, and they have a chief in Admiral
+
+33:37.620 --> 33:39.560
+Bobby Bobby Inman, who's former deputy
+
+33:39.560 --> 33:41.700
+director of the CIA, former head of the
+
+33:41.700 --> 33:46.240
+NSA. They are very much in the embryonic
+
+33:46.240 --> 33:48.520
+stage right now. They're hiring people.
+
+33:48.800 --> 33:50.900
+They have very ambitious plans, a $50
+
+33:50.900 --> 33:53.700
+million a year budget, and so on. Well, do
+
+33:53.700 --> 33:58.860
+you think that more needs to be done? I'm
+
+33:58.860 --> 34:02.280
+praising plans. You saw that ICOD is
+
+34:02.280 --> 34:04.460
+already at work. That's the Japanese. The
+
+34:04.460 --> 34:07.680
+Japanese. The Japanese made their plans
+
+34:07.680 --> 34:11.340
+five years ago. They put them in place two
+
+34:11.340 --> 34:13.060
+years ago. They are now going into their
+
+34:13.060 --> 34:15.580
+third year. Everything is going along
+
+34:15.580 --> 34:18.280
+right on track. They have sent out an
+
+34:18.280 --> 34:20.520
+invitation to the world to come and see
+
+34:20.520 --> 34:22.740
+their prototype computer next November
+
+34:22.740 --> 34:25.240
+1984. Well, do you think our government
+
+34:25.240 --> 34:28.780
+needs to be more involved than it is? As
+
+34:28.780 --> 34:30.640
+it happens, our government has become
+
+34:30.640 --> 34:33.240
+involved. Within the last few weeks,
+
+34:33.440 --> 34:35.460
+something called the Strategic Computing
+
+34:35.460 --> 34:37.240
+Program has been announced by the Advanced
+
+34:37.240 --> 34:39.120
+Research Projects Agency of the Department
+
+34:39.120 --> 34:41.340
+of Defense. And this is a very ambitious
+
+34:41.340 --> 34:44.360
+program to bring exactly these kinds of
+
+34:44.360 --> 34:47.120
+machines into the United States in a large
+
+34:47.120 --> 34:50.760
+-scale way. Very briefly, you've already
+
+34:50.760 --> 34:52.680
+indicated a little bit in the area of
+
+34:52.680 --> 34:54.080
+defense, but what are the real
+
+34:54.080 --> 34:57.160
+consequences of our falling behind, if we
+
+34:57.160 --> 35:02.040
+should? We have just come through, I hope
+
+35:02.040 --> 35:05.100
+we've just come through, a recession. It
+
+35:05.100 --> 35:08.720
+was very painful for all of us. If we do
+
+35:08.720 --> 35:12.900
+not keep up with the Japanese on this, we
+
+35:12.900 --> 35:15.280
+will be in a permanent recession, vis-a
+
+35:15.280 --> 35:17.180
+-vis them and vis-a-vis any other country
+
+35:17.180 --> 35:19.000
+that takes it upon themselves to do that.
+
+35:19.180 --> 35:20.420
+All right, Ms. McCurdy, thank you very
+
+35:20.420 --> 35:23.580
+much. Thank you. Jim? Again, before we go,
+
+35:23.680 --> 35:25.360
+the major stories on this post
+
+35:25.360 --> 35:27.300
+-Thanksgiving Friday night. there was some
+
+35:27.300 --> 35:29.280
+fresh, tough rhetoric from the Russians on
+
+35:29.280 --> 35:31.480
+nuclear war. The Soviet deputy ambassador
+
+35:31.480 --> 35:33.940
+to the UN saying in New York that the
+
+35:33.940 --> 35:35.920
+deployment of new U.S. missiles in Europe
+
+35:35.920 --> 35:37.900
+had tremendously increased the risk of
+
+35:37.900 --> 35:41.520
+nuclear war. If you missed it, by the way,
+
+35:41.540 --> 35:43.460
+a major court decision on copywriting
+
+35:43.460 --> 35:45.220
+software came out of the U.S. Court of
+
+35:45.220 --> 35:46.900
+Appeals in Philadelphia a few weeks ago.
+
+35:47.120 --> 35:49.540
+Apple had sued Franklin Computers for
+
+35:49.540 --> 35:52.220
+copying its operating system program. The
+
+35:52.220 --> 35:54.120
+court ruled that the program, even as
+
+35:54.120 --> 35:55.720
+etched on a silicon chip, was
+
+35:55.720 --> 35:58.080
+copyrightable and so could not be copied
+
+35:58.080 --> 36:00.100
+without compensation to its creator.
+
+36:01.520 --> 36:03.340
+What's the best-selling business program
+
+36:03.340 --> 36:06.460
+these days? Lotus 1-2-3 has jumped to the
+
+36:06.460 --> 36:08.600
+top of the software charts. In the first
+
+36:08.600 --> 36:10.380
+six months of this year, Lotus sold more
+
+36:10.380 --> 36:12.720
+than 12 million dollars worth of 1-2-3,
+
+36:12.840 --> 36:15.780
+and success breeds competition. About 30
+
+36:15.780 --> 36:17.580
+software companies have announced plans
+
+36:17.580 --> 36:19.660
+for what they say will be improved
+
+36:19.660 --> 36:23.780
+versions of 1-2-3. Finally, with computers
+
+36:23.780 --> 36:26.080
+and software multiplying like rabbits, the
+
+36:26.080 --> 36:28.540
+inevitable has happened. Some ad agencies
+
+36:28.540 --> 36:30.480
+are thinking about placing advertisements
+
+36:30.480 --> 36:33.240
+on software disks or on computer networks.
+
+36:33.740 --> 36:35.680
+The Dow Jones Information Service says it
+
+36:35.680 --> 36:37.620
+will start doing something like this. The
+
+36:37.620 --> 36:39.820
+best guess is that early ads will be text
+
+36:39.820 --> 36:42.140
+only and will promote software, computer
+
+36:42.140 --> 36:45.820
+magazines, and financial services. That's
+
+36:45.820 --> 36:47.580
+it for this week's Random Access, a
+
+36:47.580 --> 36:48.980
+capsule look at what's happening in the
+
+36:48.980 --> 36:50.540
+world of computing. computing, be sure to
+
+36:50.540 --> 36:52.140
+watch for Random Access following each
+
+36:52.140 --> 36:56.060
+edition of the Computer Chronicles. Random
+
+36:56.060 --> 36:58.540
+Access is made possible by a grant from
+
+36:58.540 --> 37:00.460
+Byte, the small systems journal,
+
+37:00.740 --> 37:02.720
+publishers of a monthly magazine on
+
+37:02.720 --> 37:05.000
+microcomputer technology and innovative
+
+37:05.000 --> 37:07.080
+projects in the world of computing.
+

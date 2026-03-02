@@ -1,0 +1,826 @@
+WEBVTT
+
+00:00:02.500 --> 00:00:13.806
+(electronic hum)
+
+00:00:13.806 --> 00:00:16.265
+[NARRATOR] This is a display
+terminal at the Stanford
+
+00:00:16.265 --> 00:00:17.616
+Artificial Intelligence Lab.
+
+00:00:18.125 --> 00:00:21.576
+It consists of an ordinary
+TV monitor made by Miratel
+
+00:00:21.966 --> 00:00:24.845
+and a special keyboard made
+for Stanford by Microswitch.
+
+00:00:25.386 --> 00:00:28.026
+The monitor is controlled
+by a Datadisk television
+
+00:00:28.026 --> 00:00:31.146
+display system, which
+provides refreshed storage
+
+00:00:31.385 --> 00:00:35.016
+and character generation for up
+to 32 video channels at a time.
+
+00:00:35.766 --> 00:00:39.516
+A video switch built at Stanford
+is used to associate any of
+
+00:00:39.516 --> 00:00:43.176
+the 32 video channels with
+each of 58 such terminals.
+
+00:00:43.806 --> 00:00:46.266
+The system allows extremely
+high transfer rates.
+
+00:00:46.535 --> 00:00:51.366
+It can rewrite a 3,360 character
+screen in 1/30 of a second.
+
+00:00:53.616 --> 00:00:57.215
+We use an extended version of
+the ASCII character set with
+
+00:00:57.215 --> 00:00:59.946
+additional graphic characters
+substituted for most of the
+
+00:00:59.946 --> 00:01:02.135
+ASCII control codes below 40.
+
+00:01:02.946 --> 00:01:05.135
+The keyboards produce
+9-bit characters.
+
+00:01:05.346 --> 00:01:09.636
+Each 7-bit ASCII code can be
+modified by either or both of
+
+00:01:09.666 --> 00:01:13.326
+two extra bits called control,
+not the same as the ASCII
+
+00:01:13.326 --> 00:01:14.706
+control, and meta.
+
+00:01:17.106 --> 00:01:19.295
+Most general purpose
+time-sharing systems
+
+00:01:19.625 --> 00:01:22.866
+which support displays
+use them only as simulated
+
+00:01:22.866 --> 00:01:25.686
+hard copy terminals,
+providing little or no
+
+00:01:25.686 --> 00:01:28.956
+power beyond that available
+to the hard copy user.
+
+00:01:30.125 --> 00:01:33.486
+This simulated hard copy
+service is adequate for
+
+00:01:33.486 --> 00:01:36.726
+many applications and is
+provided in our system
+
+00:01:36.786 --> 00:01:40.086
+as the simplest way for
+a program to use the displays.
+
+00:01:40.094 --> 00:01:42.996
+(keyboard keys clacking)
+
+00:01:42.996 --> 00:01:45.696
+Even in this simple hard
+copy simulation, though,
+
+00:01:46.416 --> 00:01:49.056
+a few frills are made possible
+by the display facility.
+
+00:01:49.866 --> 00:01:52.896
+A program can create up
+to 16 separate simulated
+
+00:01:52.896 --> 00:01:55.655
+hard copy terminals
+called pieces of paper,
+
+00:01:56.166 --> 00:01:58.716
+which can be positioned
+arbitrarily on the screen.
+
+00:02:02.706 --> 00:02:06.336
+The program uses a UUO to
+select the current piece
+
+00:02:06.336 --> 00:02:08.886
+of paper, which is used
+for echoing and output
+
+00:02:09.186 --> 00:02:10.446
+until another is selected.
+
+00:02:11.196 --> 00:02:15.216
+The hot program displays news
+stories from two news service
+
+00:02:15.216 --> 00:02:17.286
+wires connected to our PDP-10.
+
+00:02:18.186 --> 00:02:20.916
+The program simply copies
+the stories as they arrive
+
+00:02:21.246 --> 00:02:22.746
+to one of two pieces of paper.
+
+00:02:23.376 --> 00:02:25.656
+The time-sharing monitor
+automatically handles
+
+00:02:25.746 --> 00:02:27.636
+scrolling for both areas.
+
+00:02:28.176 --> 00:02:30.816
+The fast transfer
+rate of our terminals allows
+
+00:02:30.816 --> 00:02:33.606
+this scrolling technique
+to be used instead of the
+
+00:02:33.606 --> 00:02:36.426
+wraparound technique common
+with slower displays.
+
+00:02:38.466 --> 00:02:42.366
+Since programs can type faster
+than users can read, there is
+
+00:02:42.366 --> 00:02:45.726
+an escape character the user
+can type to hold the type out.
+
+00:02:46.626 --> 00:02:49.266
+When the program fills
+the output buffer, it is
+
+00:02:49.266 --> 00:02:52.202
+blocked from running until
+the user releases the hold.
+
+00:02:52.706 --> 00:02:55.476
+The word holding displayed
+near the top of the screen
+
+00:02:55.806 --> 00:02:58.236
+is another example of the
+two-dimensional display
+
+00:02:58.236 --> 00:03:01.836
+terminal providing information
+outside the flow of program
+
+00:03:02.286 --> 00:03:04.240
+output without confusion.
+
+00:03:05.346 --> 00:03:07.776
+Perhaps the most important
+special facility offered
+
+00:03:07.779 --> 00:03:10.956
+in piece of paper mode is
+the system line editor.
+
+00:03:12.576 --> 00:03:15.666
+The cursor you see at the end
+of the line can be positioned
+
+00:03:15.666 --> 00:03:16.726
+anywhere in the line.
+
+00:03:17.526 --> 00:03:19.806
+The user can search for
+a particular character,
+
+00:03:20.346 --> 00:03:23.556
+replace it with another,
+or insert new characters
+
+00:03:24.636 --> 00:03:28.626
+using the control and meta keys
+to indicate editing commands.
+
+00:03:29.586 --> 00:03:30.576
+In case of an error,
+
+00:03:32.856 --> 00:03:36.133
+the user can retrieve the last
+line typed and correct it.
+
+00:03:36.133 --> 00:03:38.226
+(keyboard typing)
+
+00:03:38.226 --> 00:03:41.166
+The line editor is an extension
+of the simple correction
+
+00:03:41.166 --> 00:03:45.206
+facility found in most systems,
+like the TOPS-10 use of rubout
+
+00:03:45.486 --> 00:03:46.922
+to delete the last character.
+
+00:03:49.086 --> 00:03:51.666
+The line editor provides a
+correction facility which is
+
+00:03:51.666 --> 00:03:53.205
+both powerful and uniform.
+
+00:03:53.826 --> 00:03:56.833
+That is, any program which
+accepts input from the terminal
+
+00:03:56.833 --> 00:04:00.246
+has this facility provided by
+the monitor without the need
+
+00:04:00.246 --> 00:04:03.516
+for programming it explicitly
+into each user program.
+
+00:04:04.386 --> 00:04:06.816
+Users have only one set
+of editing commands to
+
+00:04:06.816 --> 00:04:09.702
+learn instead of having
+to know each program's
+
+00:04:09.702 --> 00:04:11.316
+idiosyncratic conventions.
+
+00:04:12.036 --> 00:04:15.966
+Response to editing commands is
+very fast since the line editor
+
+00:04:15.966 --> 00:04:17.654
+runs at monitor interrupt level.
+
+00:04:19.536 --> 00:04:21.875
+Two special keys,
+escape and break,
+
+00:04:22.506 --> 00:04:24.396
+are used to enter
+special commands
+
+00:04:24.396 --> 00:04:26.316
+which are carried
+out immediately by
+
+00:04:26.316 --> 00:04:28.536
+the display keyboard
+scanner service routine
+
+00:04:28.776 --> 00:04:29.795
+at interrupt level.
+
+00:04:30.395 --> 00:04:32.736
+For example,
+Escape followed
+
+00:04:32.736 --> 00:04:35.346
+by a number and S
+shows the selected
+
+00:04:35.346 --> 00:04:38.616
+Datadisk channel or
+other video source.
+
+00:04:39.455 --> 00:04:41.916
+Escape S with no
+argument returns to
+
+00:04:41.916 --> 00:04:43.056
+the user's own channel.
+
+00:04:44.406 --> 00:04:48.366
+Typing Escape W starts a
+dynamic information display
+
+00:04:48.726 --> 00:04:52.212
+called the who line on the
+top two lines of the screen.
+
+00:04:52.595 --> 00:04:55.205
+The information shown is
+automatically updated by
+
+00:04:55.205 --> 00:04:57.126
+the monitor every few seconds.
+
+00:04:58.026 --> 00:05:01.476
+One line displays system-wide
+information, such as the number
+
+00:05:01.476 --> 00:05:05.256
+of jobs logged in, and the other
+shows information for a specific
+
+00:05:05.256 --> 00:05:07.236
+job, such as the job name.
+
+00:05:11.556 --> 00:05:13.356
+By giving a
+numeric argument with
+
+00:05:13.356 --> 00:05:16.866
+the Escape W command,
+the user can see the who line
+
+00:05:17.135 --> 00:05:18.635
+for a job other than his own.
+
+00:05:19.176 --> 00:05:22.145
+This display has proven very
+useful in program debugging.
+
+00:05:22.776 --> 00:05:25.265
+It shows the name of the
+queue which the job is in,
+
+00:05:25.416 --> 00:05:29.376
+run queue, IO wait, et cetera,
+the job's total run time,
+
+00:05:29.825 --> 00:05:32.885
+its incremental run time
+since the last user interaction,
+
+00:05:33.276 --> 00:05:35.346
+and the incremental number
+of disk transfers.
+
+00:05:37.787 --> 00:05:41.705
+A user whose program types no
+output for a long time can see
+
+00:05:41.705 --> 00:05:44.976
+at a glance whether the program
+is running, waiting for input,
+
+00:05:45.276 --> 00:05:46.955
+doing disk I-O, and so on.
+
+00:05:47.705 --> 00:05:51.186
+He can also monitor the quality
+of system response since the
+
+00:05:51.186 --> 00:05:54.515
+display includes the ratio
+of his run time to the time
+
+00:05:54.515 --> 00:05:55.746
+spent waiting for the system.
+
+00:05:57.488 --> 00:06:00.876
+The terminals have a graphics
+capability which is used
+
+00:06:00.876 --> 00:06:05.478
+for applications such as
+picture processing and
+
+00:06:05.478 --> 00:06:06.996
+typesetting font design.
+
+00:06:08.676 --> 00:06:11.796
+However, what we want to show
+here is the display of text.
+
+00:06:12.395 --> 00:06:15.666
+The high transfer rate is very
+useful to programs written to
+
+00:06:15.666 --> 00:06:18.726
+take full advantage of the
+system's display capability
+
+00:06:19.265 --> 00:06:21.918
+than the hard copy simulation
+we have seen so far.
+
+00:06:23.852 --> 00:06:26.976
+Our system status
+display program, Who,
+
+00:06:27.575 --> 00:06:29.616
+can provide a great
+deal of information
+
+00:06:29.945 --> 00:06:32.645
+without annoying delays
+in typing out the display.
+
+00:06:33.395 --> 00:06:36.156
+On slower terminals, there
+is a conflict between the
+
+00:06:36.156 --> 00:06:39.515
+user's desire for detailed
+information and his desire
+
+00:06:39.515 --> 00:06:40.385
+to get it over with.
+
+00:06:41.376 --> 00:06:44.585
+Status programs for such
+terminals must therefore
+
+00:06:44.585 --> 00:06:47.676
+implement a complicated
+syntax to let the user
+
+00:06:47.676 --> 00:06:49.806
+tailor their output,
+showing only the
+
+00:06:49.806 --> 00:06:51.936
+exact information
+the user wants to see.
+
+00:06:52.895 --> 00:06:55.686
+We can display the full range
+of job status information
+
+00:06:56.075 --> 00:06:57.306
+and update it dynamically.
+
+00:06:59.346 --> 00:07:02.135
+The most commonly used
+program on our system is
+
+00:07:02.156 --> 00:07:04.296
+the display text editor, E.
+
+00:07:07.205 --> 00:07:10.986
+This program combines display
+and paper modes in its use
+
+00:07:10.986 --> 00:07:12.096
+of the terminal screen.
+
+00:07:12.666 --> 00:07:15.335
+Most of the screen contains
+a window into the text of
+
+00:07:15.335 --> 00:07:18.695
+the file being edited and
+is updated in display mode.
+
+00:07:19.385 --> 00:07:21.606
+Two lines at the top
+are the who line area,
+
+00:07:21.966 --> 00:07:24.635
+and three lines at the bottom
+are used in piece of paper
+
+00:07:24.635 --> 00:07:26.736
+mode to echo user commands.
+
+00:07:27.455 --> 00:07:29.585
+Unlike TECO,
+our editor does
+
+00:07:29.585 --> 00:07:31.806
+not process a string
+of commands at once.
+
+00:07:32.376 --> 00:07:36.096
+Each character typed by the user
+has an immediate effect which
+
+00:07:36.096 --> 00:07:37.476
+can be seen in the display.
+
+00:07:40.506 --> 00:07:43.626
+The general design
+goal of E was quick and easy
+
+00:07:43.626 --> 00:07:47.585
+operation for simple editing
+tasks rather than the generality
+
+00:07:47.585 --> 00:07:49.599
+and programmability of TECO.
+
+00:07:51.846 --> 00:07:55.445
+Speed considerations led to
+the choice of random access
+
+00:07:55.659 --> 00:07:57.051
+edit-in-place operation.
+
+00:07:57.756 --> 00:08:00.395
+Small modifications to
+an existing file can be
+
+00:08:00.395 --> 00:08:03.980
+made much faster with E
+than with TECO or SOS.
+
+00:08:05.645 --> 00:08:08.736
+Files to be edited with E
+contain a special directory
+
+00:08:08.736 --> 00:08:11.645
+page, cleverly disguised
+as a comment to most of
+
+00:08:11.645 --> 00:08:12.786
+our language processors.
+
+00:08:13.506 --> 00:08:16.325
+The directory tells the editor
+the record number in the file
+
+00:08:16.626 --> 00:08:19.986
+of the beginning of each page
+of text so the user can quickly
+
+00:08:19.986 --> 00:08:24.216
+position himself at any page,
+selected either by page number
+
+00:08:24.635 --> 00:08:27.606
+or by a search of the first
+text line of each page
+
+00:08:28.085 --> 00:08:29.553
+replicated in the directory.
+
+00:08:31.356 --> 00:08:34.566
+When the user types a character
+which indicates that he wants
+
+00:08:34.566 --> 00:08:38.586
+to edit the current text line,
+E simply loads the text of
+
+00:08:38.586 --> 00:08:41.706
+that line into the same
+system line editor used
+
+00:08:41.706 --> 00:08:43.087
+for normal terminal input.
+
+00:08:43.656 --> 00:08:47.123
+The line editor cursors appear
+under that line on the screen.
+
+00:08:47.826 --> 00:08:50.826
+There are UUOs to load
+the text and to position
+
+00:08:50.826 --> 00:08:53.689
+the line editor display
+on any line of the screen.
+
+00:08:54.006 --> 00:08:56.404
+Thus, the user sees the
+line in the same place on
+
+00:08:56.404 --> 00:08:59.526
+the screen as it was before
+he started editing the line.
+
+00:09:03.786 --> 00:09:07.705
+Again, the advantages of this
+cooperation between E and the
+
+00:09:07.705 --> 00:09:12.336
+monitor's line editor are first,
+that the user need not learn a
+
+00:09:12.336 --> 00:09:15.696
+different set of commands from
+the ones used for editing
+
+00:09:15.696 --> 00:09:16.926
+normal input lines.
+
+00:09:17.496 --> 00:09:20.376
+And second, the results of the
+editing commands are seen
+
+00:09:20.376 --> 00:09:22.746
+very quickly since they
+are carried out by the
+
+00:09:22.746 --> 00:09:24.186
+monitor at interop level.
+
+00:09:25.026 --> 00:09:28.206
+The user program need not
+be scheduled or even in core
+
+00:09:28.596 --> 00:09:30.006
+while this editing is going on.
+
+00:09:30.726 --> 00:09:33.426
+This is a best of both
+worlds combination of the
+
+00:09:33.426 --> 00:09:36.876
+power of character-at-a-time
+transfers with the efficiency
+
+00:09:36.876 --> 00:09:38.466
+of line-at-a-time transfers.
+
+00:09:40.146 --> 00:09:43.477
+A recent addition to our
+program library is Dired,
+
+00:09:43.776 --> 00:09:44.885
+the directory editor.
+
+00:09:45.336 --> 00:09:48.606
+This program displays the
+contents of a user's file
+
+00:09:48.606 --> 00:09:51.696
+directory in a format
+which mimics E's text
+
+00:09:51.696 --> 00:09:54.756
+display and allows the
+user to examine, edit,
+
+00:09:55.026 --> 00:09:57.880
+or delete files with
+E-like commands.
+
+00:09:59.646 --> 00:10:02.616
+An example of how a program
+originally designed for
+
+00:10:02.616 --> 00:10:05.856
+simple hard-copy style
+terminal interaction can
+
+00:10:05.856 --> 00:10:08.851
+be improved by display
+programming is Spell,
+
+00:10:09.336 --> 00:10:10.836
+our spelling correction program.
+
+00:10:11.676 --> 00:10:13.986
+Using the
+two-dimensional screen
+
+00:10:13.986 --> 00:10:16.656
+space effectively,
+Spell can maintain some
+
+00:10:16.656 --> 00:10:19.823
+constant information in
+one area, a list of commands,
+
+00:10:20.196 --> 00:10:23.436
+and dynamically display variable
+information in other areas.
+
+00:10:26.286 --> 00:10:28.776
+The tremendous benefits
+obtainable from this sort
+
+00:10:28.776 --> 00:10:31.536
+of two-dimensional approach
+to display screens is the
+
+00:10:31.536 --> 00:10:33.546
+main lesson we think we
+have learned from our
+
+00:10:33.546 --> 00:10:35.055
+work in display support.
+
+00:10:35.646 --> 00:10:38.436
+Before Spell was programmed
+to use the display as it does
+
+00:10:38.436 --> 00:10:42.156
+now, for example, the list of
+command options was typed once
+
+00:10:42.396 --> 00:10:45.906
+and not repeaded, repeated
+unless the user explicitly
+
+00:10:45.906 --> 00:10:47.069
+typed a question mark.
+
+00:10:48.036 --> 00:10:50.758
+There was no convenient way
+to examine the program's
+
+00:10:50.758 --> 00:10:52.116
+suggested corrections.
+
+00:10:52.596 --> 00:10:54.516
+The black and white
+display of the misspelled
+
+00:10:54.516 --> 00:10:55.936
+word was not used.
+
+00:10:56.676 --> 00:10:59.196
+None of these improvements
+is earth-shaking in itself,
+
+00:10:59.676 --> 00:11:02.316
+but a consistent awareness
+of display capabilities
+
+00:11:02.316 --> 00:11:06.036
+has, we think, given us a
+software system much more
+
+00:11:06.036 --> 00:11:09.306
+convenient for the user than
+it could otherwise have been.
+
+00:11:12.696 --> 00:11:14.826
+We see much room for
+further development in
+
+00:11:14.826 --> 00:11:17.046
+the area of two-dimensional
+software support.
+
+00:11:17.566 --> 00:11:20.256
+We would like to extend the
+concept of our line editor
+
+00:11:20.316 --> 00:11:23.856
+to a two-dimensional screen
+editor which would provide
+
+00:11:23.856 --> 00:11:26.916
+many of the interline
+functions available in E.
+
+00:11:27.546 --> 00:11:30.546
+The ability to control
+several areas of a display
+
+00:11:30.546 --> 00:11:33.525
+screen independently will
+become even more important
+
+00:11:33.876 --> 00:11:36.876
+as operating systems offer
+their users the power to
+
+00:11:36.876 --> 00:11:40.596
+control several jobs at once
+from a single terminal so that
+
+00:11:40.596 --> 00:11:44.106
+the information related to each
+process can be displayed in a
+
+00:11:44.106 --> 00:11:46.716
+way which does not interfere
+with other processes.
+
+00:11:47.406 --> 00:11:50.106
+We have begun to consider some
+of the problems for system
+
+00:11:50.106 --> 00:11:52.219
+design raised by these goals.
+
+00:11:52.219 --> 00:12:21.839
+(electronic humming)
+

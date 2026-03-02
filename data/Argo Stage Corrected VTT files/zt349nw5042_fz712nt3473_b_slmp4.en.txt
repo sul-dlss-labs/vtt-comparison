@@ -1,0 +1,1115 @@
+Which lets the furnace know or lets the
+
+system know when it's time to turn on the
+
+heat or turn on the air conditioning. So
+
+the first question you might ask in the
+
+system that's regulating your body
+
+temperature is, where is the basic
+
+information which is used to sense what
+
+body temperature actually is? Very
+
+conveniently, it's the temperature of the
+
+hypothalamus itself. So the thermostat is
+
+sensitive to its own temperature. So as
+
+the body temperature changes, that
+
+temperature change is conveyed to the
+
+hypothalamus through the flow of blood. It
+
+comes in equilibrium with the rest of the
+
+temperature of the body, and the
+
+hypothalamus is responding to its own
+
+temperature. Now how can we study that? We
+
+can devise means for manipulating this
+
+temperature of the body alone. So what we
+
+have done is we have devised what we call
+
+thermodes, which are devices that can
+
+be put into the brain, and they can be put
+
+into the brain permanently, and they allow
+
+us to circulate water through them in a
+
+closed system, and then by changing the
+
+temperature of the water, you can change
+
+the temperature of the tissue which sits
+
+between the thermos, and of course that's
+
+the hypothalamus. And you can measure the
+
+temperature of that tissue by putting a
+
+very fine thermocouple or thermistor or
+
+something for measuring temperature right
+
+into the tissue itself. So now,
+
+the attractiveness of this experimental
+
+situation is that you can study animals
+
+that are chronically prepared for very
+
+long periods of time. Here is one of my
+
+favorite colleagues. This was a dog by the
+
+name of Beauty, who began her career in
+
+science at Yale, where she received her
+
+thermos. And she then was a house pet for
+
+the next 13 years until she died of old
+
+age, and every day went to the lab with
+
+her master, a man I worked with, and
+
+days that she wasn't involved in experiments,
+
+she sulked around and was very
+
+disappointed, but as soon as it was her
+
+turn, up she went and she was ready to go.
+
+The point is that I want to make in a not
+
+so subtle way is that animal experiments
+
+are extremely important in scientific
+
+research, and I think the image that
+
+frequently comes out that animal
+
+experiments means dark caverns and
+
+chambers of horrors where poor animals are
+
+being tortured is absolutely not the case.
+
+I think scientists are just as sensitive
+
+about the natural world around them as are
+
+perhaps some of the people who are acting
+
+against the use of animals in research.
+
+But it's absolutely essential if we're
+
+going to further our basic physiological
+
+understanding. Well, let me give you an
+
+example now of some experiments, of how an
+
+experiment might go on an animal such as
+
+Beauty, which has thermodes chronically
+
+existing in the brain and can be heated
+
+and cooled. Here are results of an
+
+experiment in which an animal is sitting
+
+in a cold environment, the ambient
+
+temperature's ten degrees, and this is
+
+showing the animal's oxygen consumption,
+
+which is a function of its heat
+
+production, or shivering, if you will. So
+
+the animal's shivering at the beginning of
+
+the experiment, and what we do then is
+
+we cool the hypothalamus a little bit,
+
+just the hypothalamus, not the rest of the
+
+body, and as a result the metabolic rate
+
+goes way up and the whole body begins to
+
+heat up. The whole body goes out of
+
+thermal equilibrium. Then we heat the
+
+hypothalamus, metabolism goes way down,
+
+and it goes down below the level necessary
+
+to maintain body temperature in a cold
+
+environment. As a result, body temperature
+
+falls. So what you can do is you can
+
+explore the properties of the thermostat
+
+by manipulating the information the
+
+thermostat is receiving and then measuring
+
+the response of the system. So if you take
+
+these responses and compare them to these
+
+levels of stimulation, you can then
+
+graphically represent the properties of
+
+the body's thermostat. This now shows the
+
+temperature of the hypothalamus, the
+
+relevant information, and the response of
+
+the animal in terms of metabolic rate. And
+
+we see right away two important properties
+
+of this thermostat. Number one, it has a
+
+set point, or a threshold. And if we're
+
+above that threshold, by the time the
+
+temperature doesn't make any difference,
+
+as long as we're looking at metabolic
+
+rate. Once we go below that threshold, the
+
+metabolic heat production is turned on,
+
+and it's turned on in a proportional way,
+
+unlike your thermostat at home which is
+
+just on off. This one adjusts the amount
+
+of the response to the amount of the
+
+stimulus or the error signal as the
+
+engineer would say. So indeed we can see
+
+here two very important properties of the
+
+mammalian thermostat. Now the question we
+
+might ask is, is this all there is to it?
+
+Is this essentially the way it works? You
+
+go out into the cold, your brain
+
+temperature falls, that turns on your
+
+shivering and then the shivering returns
+
+your brain temperature to normal. Well,
+
+some simple reflection will tell you, no,
+
+that can't be the story. And the reason is
+
+that when you go out into the cold, you
+
+start to shiver immediately. Or when you
+
+go into a sauna bath, you begin to sweat
+
+immediately. You don't wait until your
+
+body temperature falls. The thermostat
+
+predicts the change which will occur
+
+unless you do something like sweat or
+
+shiver. So we have to understand what it
+
+is, what other information the system is
+
+using, so that the body temperature really
+
+never has to fall or rise in order to turn
+
+on the response. And the answer to this is
+
+that the thermostat is using information
+
+coming from the skin and other places in
+
+the body. So if we repeat our experiment
+
+and we put the animal at three different
+
+ambient temperatures and therefore three
+
+different skin temperatures, what we see
+
+is that the property of the thermostat
+
+shifts, that in the cold temperature, the
+
+squares here, the set point is very high
+
+so that the response is turned on even
+
+without a fall in body temperature. If the
+
+environment is very warm and there's
+
+information coming from warm sensors in
+
+the skin, then the set point is very low.
+
+And indeed, body temperature would have to
+
+fall in order to turn on shivering.
+
+An analogy I could give you to understand
+
+this, it's a little bit difficult to
+
+understand, but an analogy I could give
+
+you is let's say you had some rare African
+
+violet in your living room and you wanted
+
+to be absolutely certain that the
+
+temperature of your living room never
+
+fluctuated, what you could do is hire
+
+someone to sit at the window and look at a
+
+thermometer outside the room or outside
+
+the house. And whenever the thermometer
+
+started to fall down, then that person
+
+would run over and turn up the thermostat
+
+a little bit so that these two events
+
+would coincide, the increased heat loss
+
+from the house and the increased heat
+
+production of the heater. And that's
+
+essentially what's happening. The
+
+thermostat is predictive. It uses
+
+information from the skin to readjust its
+
+own sensitivity so that a change in body
+
+temperature doesn't have to actually
+
+occur.
+
+Well, we might ask the question then, are
+
+there situations in which body temperature
+
+does occur and can we understand how the
+
+neurons in the hypothalamus are causing
+
+that to happen? And one situation which we
+
+all experience when body temperature
+
+changes is when we go to sleep. How many
+
+of you have experienced the situation
+
+where you go to sleep on a chilly evening,
+
+you pull up the blankets and the
+
+comforters and feel just great, and you
+
+fall asleep, and then half an hour later
+
+you wake up in a pool of sweat? What has
+
+happened is that when you go to sleep,
+
+your thermostat is reset to a lower level.
+
+And because you have piled so many covers
+
+on yourself, the only way that the body
+
+has to lose that heat is to begin to
+
+sweat. Well, anyway, we wanted to study
+
+how the hypothalamic thermostat regulates
+
+body temperature during sleep. And once
+
+again, this is not something to do in
+
+humans and it's not even something you can
+
+very conveniently do in dogs because dogs
+
+don't sleep very soundly when you're
+
+working around them. So here is another
+
+animal we use called a kangaroo rat. A
+
+rather unusual animal, but its important
+
+property is that it sleeps extremely well.
+
+in the laboratory. You don't have to worry
+
+about disturbing it. So these are now the
+
+properties of the thermostat of a kangaroo
+
+rat when it goes to sleep, but we know now
+
+that this is true of other animals as
+
+well. That here you have the normal
+
+properties of the thermostat when the
+
+animal is awake, and when it goes to
+
+sleep, the whole thing is set to a lower
+
+level. This, however, is only one form of
+
+sleep called slow-wave sleep or non-REM
+
+sleep, which is the state of sleep during
+
+most of the time. But about 20% of the
+
+night, you and the kangaroo rat are in
+
+something called REM sleep. It's when you
+
+have your dreams and the really vivid
+
+dreams and the nightmares. And the
+
+interesting thing that we found in these
+
+experiments was that the thermostat is
+
+totally shut off during REM sleep because
+
+there's no sensitivity at all. We don't
+
+know why that's so. It's a very
+
+interesting observation and it may relate
+
+to several pathological conditions which
+
+do occur during sleep. For example, sudden
+
+infant death is one. Well, the
+
+physiologist always wants a more extreme
+
+example in order to study the basic
+
+mechanisms. So we wanted an animal which
+
+reduces its body temperature even more. So
+
+we picked animals that hibernate. And the
+
+question is, when the animal is
+
+hibernating, is it really regulating its
+
+body temperature? And if so, is this a
+
+normal mammal that can regulate its body
+
+temperature at five degrees, just above zero.
+
+This just shows the events of hibernation,
+
+which make this a subject of great
+
+interest. When an animal enters
+
+hibernation, its body temperature may fall
+
+from the normal 37 degrees down to very
+
+close to that of the freezing, which is
+
+the environment around it. So it will
+
+generally go to around one or two degrees
+
+centigrade. Metabolism falls at
+
+least 60-fold, and then the animal will
+
+stay down there for maybe several days or
+
+a couple weeks, and then spontaneously it
+
+will come right back up again. Body
+
+temperature back to 37, metabolism
+
+increasing several hundred-fold to bring
+
+it back to a normal level. So the question
+
+is, is this really an extreme extension of
+
+the thermostatic mechanism? And
+
+if so, it's a valuable system to study.
+
+And it shows indeed that we showed that
+
+indeed it was. Here we have a normal
+
+hibernator, which has a normal amount of
+
+mammalian body temperature and the
+
+properties of its thermostat. Now the
+
+animal's in hibernation. And now you see
+
+we have the same properties as the
+
+thermostat, but the set point now is two
+
+degrees, rather than up above, excuse me,
+
+the cold, 39 or so. And we have shown that
+
+indeed this thermostat has a continuous
+
+range of set points, all the way from 37
+
+degrees down to two degrees. So the animal
+
+becomes for us a very important model
+
+system for understanding how neurons can
+
+change their properties in order to adjust
+
+body temperature to different levels. The
+
+hibernator became an important model to us
+
+for another reason, and that is that we
+
+discovered that hibernation is really an
+
+extension of slow-wave sleep. So that the
+
+hibernator then becomes an extremely
+
+useful system for studying the brain
+
+mechanisms which control sleep. We spend
+
+one third of our lives sleeping and we
+
+don't know how and we don't know why. Now
+
+here we have a good model system in which
+
+to study what is happening in the brain in
+
+order to produce this phenomenon of
+
+inactivity. Now I haven't said a word
+
+about nerve cell activities or neurons.
+
+And indeed that's what we're interested in
+
+and that's what we're studying now. And
+
+the kinds of systems properties that I've
+
+showed you result in many predictions
+
+about how nerve cells must function in
+
+order to make a mammalian thermostat. And
+
+this just shows the results of
+
+investigating one prediction, and that is
+
+that the hypothalamic cells of a
+
+hibernator must be very different from
+
+those of a non-hibernator, and indeed they
+
+are. Here we have temperature sensitive
+
+cells in the hypothalamus of a hibernator
+
+and they're active over an extremely broad
+
+range of temperature whereas a non
+
+-hibernator has a very narrow range of
+
+temperature sensitivity. So indeed this
+
+gives us, as I said before, a real
+
+opportunity to understand how these nerve
+
+cells must interact in order to produce
+
+set points and generate commands to the
+
+effector organs. The same thing
+
+with sleep. We're looking at the changes
+
+in the properties of the hypothalamic
+
+cells as they relate to temperature when
+
+animals are asleep. So here we have a
+
+cell, for example, just to show you the
+
+kind of research that we're doing. Here's
+
+a cell that has this temperature
+
+sensitivity when the animal is awake, and
+
+then when the animal goes into non-REM
+
+sleep, the sensitivity is reduced, just as
+
+we saw the properties of the whole system.
+
+So the properties of the cells correspond
+
+to what is required to produce the kind of
+
+system that we've studied. And here's a
+
+cell that you can see its sensitivity
+
+changing from wakefulness to non-REM sleep
+
+to REM sleep, where there is no
+
+temperature sensitivity. The firing rate
+
+of the cell at normal body temperature
+
+hasn't changed at all. What has changed is
+
+the temperature sensitivity so that it
+
+becomes insignificant down here in REM
+
+sleep. So a major effort in our research
+
+right now is to investigate the properties
+
+of single cells in the hypothalamus. But
+
+that is a very limiting approach because
+
+it allows you only to look at one little
+
+region of the brain at a time. And we know
+
+so little about the brain, there are many
+
+structures that we don't even know what
+
+they do. We don't have a ghost of an idea
+
+what many structures in the brain are up
+
+to. So we do have to have some mechanisms
+
+or some techniques also to take a global
+
+view of the brain, to understand what's
+
+happening in all the different subsystems.
+
+And one technique that we're using was
+
+devised at the National Institutes of
+
+Health some years ago, and it's called 2
+
+-deoxyglucose technique. It's a very
+
+interesting one. I'm sure you're going to
+
+hear more about it in clinical situations
+
+as well. Brain cells require glucose.
+
+2-deoxyglucose is similar to
+
+normal glucose, and therefore the cells
+
+don't discriminate. They take up both. So
+
+if you put a little bit of deoxyglucose
+
+into the blood, the cell will take it up
+
+in proportion to its concentration in the
+
+blood, and in proportion to the rate at
+
+which it's taking up glucose for its own
+
+metabolism. Now once these forms of
+
+glucose, normal glucose and deoxyglucose,
+
+are in the cell, they both are
+
+phosphorylated, which which is the first
+
+step in the metabolism of glucose. And the
+
+normal glucose then goes on to produce ATP
+
+and energy, but the deoxyglucose is stuck.
+
+It can't go any farther. Now, if you put a
+
+radioactive label on the deoxyglucose, the
+
+accumulation of that label in the cell is
+
+a measure of the metabolism of the cell.
+
+It's a measure of the rate at which the
+
+cell is using glucose. So we can use this
+
+technique then to look at the brain during
+
+a particular event and say, which
+
+structures in the brain were metabolically
+
+active when the animal was doing that. And
+
+therefore understand a little bit better
+
+the kinds of pathways which are involved
+
+in the physiological events we're
+
+concerned with. Here's an example that I
+
+show you, just one example of this kind of
+
+approach. We're interested in, are there
+
+any structures in the brain which are
+
+active when an animal enters hibernation?
+
+Is there a structure which is responsible
+
+for putting the animal into hibernation?
+
+And indeed we show here an interesting
+
+change from a normal euthermic animal.
+
+This is a cross-section of the brain. The
+
+dark areas are areas of high uptake of
+
+deoxyglucose, and the light areas are
+
+areas where there's very little uptake.
+
+And you see down in this region here,
+
+there's a glow up over here, there's
+
+nothing rather remarkable. And now when
+
+the animal begins to enter hibernation,
+
+look at this. Whammo! This structure turns
+
+on and there's activity all up and down
+
+this area here, which interestingly enough
+
+is around the ventricle. We're back to our
+
+medieval concept that something's
+
+happening in the ventricle that's putting
+
+the animal into hibernation. When the
+
+animal arouses from hibernation, the
+
+activity goes away. So.
+
+With respect to brains, these young brains
+
+that we get at Stanford are perhaps our
+
+greatest resource. We think they deserve
+
+the very best that we can offer them, and
+
+with your continued enthusiastic support,
+
+we intend to do so. Thank you.
+
+[audience applause]
+
+Do we have time for a few questions?
+
+Or are we out of time?
+
+- Yes, about memory. 
+- Pardon? 
+- Memory. 
+- Memory.
+
+That's a very good question. Where is
+
+memory? We have one laboratory at Stanford
+
+that's very much involved with this,
+
+Richard Thompson's laboratory. And indeed
+
+they have some exciting new information of
+
+places in the brain where the kind of
+
+reflex memory that eye blinks and so forth
+
+is stored. We know that there are many
+
+parts of the brain involved in short-term
+
+and long-term memory. There are very
+
+interesting studies of people that had
+
+damage to the hippocampus, a structure, in
+
+which case they lose short-term memory. So
+
+they'll remember everything that happened
+
+before the injury, but they won't remember
+
+anything that happens right now. So that
+
+if you talk to them and you walk away and
+
+come back a half an hour later, you're a
+
+new person. They can't incorporate
+
+anything that's happening to them into
+
+their overall picture of the world. It's
+
+an important question, but once again,
+
+it's one of these extremely complex
+
+functions of the nervous system, of the
+
+brain. And we're just not anywhere near
+
+answering those kinds of questions except
+
+in very minor ways.
+
+[unintelligible question]
+
+Well science has learned a lot about
+
+mental illness the magic mushrooms I told
+
+you about are a very important chapter in
+
+understanding the basic organic causes of
+
+mental illness which frequently now we
+
+realize stem from imbalances of these
+
+chemicals which are used for neurons to
+
+communicate with each other. And attempts
+
+can be made, are being made, to correct
+
+such balances. For example, I always get
+
+them mixed up, schizophrenia is associated
+
+with, I guess, an increase of dopamine,
+
+availability of dopamine, or no, a
+
+decrease, no, an increase. I always
+
+forget. I don't have a mind for
+
+neuropharmacology. I can't remember the
+
+details. So that you can try to correct
+
+that, and there is success in that, but by
+
+correcting it, what you can do is also
+
+produce another neurological deficit, for
+
+example, Parkinson's disease, which is,
+
+that is a deficiency of dopamine. So we're
+
+learning an awful lot in terms of the
+
+organic causes of mental illness as it
+
+relates to neuropharmacology of the brain
+
+and also as it relates to congenital
+
+problems, differences in brain structure
+
+which result in abnormal behavior.
+
+- Are the optic nerves involved
+
+when your eyes close when you're dreaming?
+
+- Are the optic nerves involved in dreams?
+
+That's a good question and I don't know.
+
+One of the things which is a
+
+characteristic of dreaming sleep is, is as
+
+the name implies, rapid eye movements. The
+
+eyes dart back and forth under the eyelids
+
+during this stage of sleep. Now, if you
+
+take an animal and lesion, let's say a
+
+cat, and you lesion the part of its brain,
+
+We know the part of the brain that is
+
+responsible for keeping us immobilized
+
+during REM sleep. We have these vivid
+
+dreams, but yet we are absolutely
+
+paralyzed in our beds. We can't do
+
+anything about them. But you can damage
+
+the part of the brain which is responsible
+
+for that muscle paralysis. And then the
+
+animals act out their dreams. At least
+
+that's what they appear to be doing. And
+
+in those situations the eyes are focusing
+
+on imaginary objects which are not there.
+
+So you can go like that and the animal
+
+won't respond but yet the eyes are
+
+following something and then it will
+
+pounce and totally asleep.
+
+- There's no light coming. It's
+
+harder to see without any light, right?
+
+- Right well this could be in a light or a
+
+dark environment Oh, I'm saying I don't
+
+know if information is coming in through
+
+the visual system but definitely the
+
+process does involve the visual system and
+
+I don't know if it's if it's processing
+
+information or it's just a rudimentary
+
+effect. 
+- Is your department working at all
+
+with the artificial intelligence people?
+
+- No, our department is not working with the
+
+artificial intelligence people.
+
+I think it's just that our interests
+
+haven't coincided. We're working a great
+
+deal with people in electrical
+
+engineering, however, who have tremendous
+
+interests in designing integrated circuits
+
+which can be implanted in the body to
+
+correct neurological deficits or to record
+
+information from the body. So I would
+
+imagine that the interactions with the
+
+artificial intelligence people will be
+
+coming. Right now, the major interaction
+
+with artificial intelligence is with the
+
+people in linguistics. I mean, how do you
+
+understand language? How do you program a
+
+computer to understand language? Yes?
+
+- On the subject of memory
+
+I was struggling to
+
+talk to my brother on the phone
+
+last week
+
+[unintelligible]
+
+[laughter] Very frequently we have
+
+a very vivid memory
+
+of things that happened a long time
+
+ago and this is frequently what influences
+
+our dreams. And as a child and as an
+
+adult, very frequently things are
+
+imprinted very strongly in your memory if
+
+it's part of a traumatic situation or a
+
+very stimulating situation. Maybe the move
+
+was for a child was sufficiently
+
+stimulating that really put that indelibly
+
+in his memory. There are lots of puzzling
+
+things. Very frequently as people
+
+get older, they remember things that they
+
+hadn't thought about for years and
+
+remember them very very vividly We don't
+
+know the explanation for that Okay, our
+
+time has run out we're now going to hear
+
+about the Rodin structure.
+
+[audience applause]
+
+This concludes tape number nine.
+
+Thank you very much.

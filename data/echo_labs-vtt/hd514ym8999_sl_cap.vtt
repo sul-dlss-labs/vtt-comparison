@@ -1,0 +1,2831 @@
+WEBVTT
+
+00:00:49.915 --> 00:00:57.268
+(beep)
+
+00:01:00.351 --> 00:01:08.135
+(bright instrumental music)
+
+00:01:08.180 --> 00:01:21.491
+(upbeat electronic music)
+
+00:01:21.970 --> 00:01:25.660
+[NARRATOR] Micro Focus, creators
+of visual programming tools for
+
+00:01:25.660 --> 00:01:30.220
+software development is pleased
+to provide major funding for
+
+00:01:30.220 --> 00:01:31.630
+the Computer Chronicles.
+
+00:01:32.200 --> 00:01:34.930
+The story of this
+continuing evolution.
+
+00:01:44.230 --> 00:01:45.670
+[STEWART CHEIFET] Welcome
+to The Computer Chronicles.
+
+00:01:45.820 --> 00:01:48.220
+I'm Stewart Cheifet and
+this is Gary Kildall.
+
+00:01:48.760 --> 00:01:50.950
+Our subject today is
+The Fifth Generation,
+
+00:01:50.950 --> 00:01:52.300
+the computers of the future.
+
+00:01:52.600 --> 00:01:54.820
+These are sometimes
+known as expert systems
+
+00:01:54.820 --> 00:01:57.040
+or computers dealing with
+artificial intelligence.
+
+00:01:57.340 --> 00:01:59.800
+They're sometimes
+called KIPS, K-I-P-S,
+
+00:01:59.800 --> 00:02:02.110
+knowledge information
+processing systems,
+
+00:02:02.380 --> 00:02:05.110
+or sometimes for short
+just knowledge-based systems.
+
+00:02:05.680 --> 00:02:07.930
+And our guest today will
+be Edward Feigenbaum.
+
+00:02:07.930 --> 00:02:10.360
+He's one of the founding fathers
+of the field of artificial
+
+00:02:10.360 --> 00:02:12.640
+intelligence, and today,
+one of the world's leading
+
+00:02:12.640 --> 00:02:13.840
+experts in that field.
+
+00:02:14.350 --> 00:02:17.740
+Gary, Feigenbaum calls
+it The Fifth Generation.
+
+00:02:17.740 --> 00:02:20.800
+Is this just one more
+technological advance,
+
+00:02:20.800 --> 00:02:23.650
+or does The Fifth Generation
+really represent a kind
+
+00:02:23.650 --> 00:02:26.230
+of quantum leap into a
+different kind of computing?
+
+00:02:26.650 --> 00:02:27.610
+[GARY KILDALL] Well,
+it certainly does
+
+00:02:27.610 --> 00:02:28.510
+represent a quantum leap.
+
+00:02:29.095 --> 00:02:30.626
+The major evolutionary
+
+00:02:30.626 --> 00:02:31.780
+changes in hardware over the
+
+00:02:31.780 --> 00:02:34.596
+last 40 years in computers
+they've been referred to
+
+00:02:34.596 --> 00:02:35.590
+as generations.
+
+00:02:36.220 --> 00:02:38.718
+But The Fifth Generation
+is really a Japanese slogan
+
+00:02:38.718 --> 00:02:41.975
+that underlies their effort
+at a 10-year national program
+
+00:02:41.975 --> 00:02:44.558
+to produce what you call the,
+or what's been called the
+
+00:02:44.584 --> 00:02:46.960
+knowledge information
+processing systems, or KIPS.
+
+00:02:47.515 --> 00:02:49.686
+At the heart of
+these KIPS systems,
+
+00:02:49.686 --> 00:02:52.810
+or knowledge-based systems,
+knowledge-based software,
+
+00:02:52.810 --> 00:02:54.940
+and that's a technology
+that's really grown up in
+
+00:02:54.940 --> 00:02:57.370
+our own country as field
+of artificial intelligence.
+
+00:02:57.640 --> 00:03:00.850
+Today we're going to be looking
+at the knowledge-based systems
+
+00:03:00.850 --> 00:03:03.706
+or expert systems and also
+take a look at what threat
+
+00:03:03.706 --> 00:03:07.810
+The Fifth Generation poses
+to the U.S. computer industry.
+
+00:03:08.200 --> 00:03:11.890
+We have a short segment
+here that shows the use of
+
+00:03:11.890 --> 00:03:13.188
+computers in today's society.
+
+00:03:13.188 --> 00:03:16.240
+This is an example
+of actually robotics,
+
+00:03:16.540 --> 00:03:18.670
+and we'll see how more
+advanced applications as our
+
+00:03:18.670 --> 00:03:19.720
+session goes further today.
+
+00:03:21.728 --> 00:03:24.310
+[NARRATOR] This computer
+tape librarian is a robot.
+
+00:03:24.760 --> 00:03:27.190
+It responds to commands
+from departments all over
+
+00:03:27.190 --> 00:03:29.980
+Stanford University,
+loading and unloading
+
+00:03:29.980 --> 00:03:33.220
+tape reels, storing them
+in precise slots on a shelf.
+
+00:03:33.610 --> 00:03:36.100
+It performs what would be
+a dreary and repetitive
+
+00:03:36.100 --> 00:03:37.450
+task for a human being.
+
+00:03:37.990 --> 00:03:40.870
+It is computer-controlled
+and it follows instructions,
+
+00:03:41.110 --> 00:03:43.089
+but it does not make decisions.
+
+00:03:43.750 --> 00:03:46.240
+The robot can't advise
+the operator, for example,
+
+00:03:46.240 --> 00:03:49.120
+on the best way to store
+his tapes, or what to do if
+
+00:03:49.120 --> 00:03:50.740
+one is misplaced or damaged.
+
+00:03:51.160 --> 00:03:54.370
+It performs a simple task
+the same way every time.
+
+00:03:55.420 --> 00:03:58.060
+But suppose the machine
+could give advice, that
+
+00:03:58.060 --> 00:04:00.880
+instead of just processing
+data or answering a command,
+
+00:04:01.180 --> 00:04:03.730
+it had enough knowledge
+stored to manipulate
+
+00:04:03.730 --> 00:04:05.230
+facts and make a decision.
+
+00:04:06.010 --> 00:04:09.220
+This new kind of computer,
+one that can intelligently use
+
+00:04:09.220 --> 00:04:12.220
+the information stored inside
+it, is now being developed.
+
+00:04:12.640 --> 00:04:14.740
+Often referred to as
+The Fifth Generation,
+
+00:04:14.920 --> 00:04:17.290
+it is the next step in
+making the machine approach,
+
+00:04:17.470 --> 00:04:20.950
+and perhaps even duplicate,
+the way a human being thinks.
+
+00:04:22.000 --> 00:04:25.040
+A hint of what we may soon
+have exists today in what
+
+00:04:25.040 --> 00:04:26.770
+is called an expert system.
+
+00:04:27.190 --> 00:04:29.230
+It requires two
+kinds of knowledge.
+
+00:04:29.320 --> 00:04:33.070
+First, documented facts,
+and second, heuristic knowledge,
+
+00:04:33.340 --> 00:04:36.430
+or the same kind of ability
+that a human expert needs to
+
+00:04:36.430 --> 00:04:39.580
+make a good judgment based
+on experience and practice.
+
+00:04:40.450 --> 00:04:43.780
+Building this almost intangible
+talent into a computer's memory
+
+00:04:43.930 --> 00:04:47.353
+is called knowledge engineering,
+and the country that first
+
+00:04:47.353 --> 00:04:51.280
+masters that technique will
+be in a unique global position.
+
+00:04:51.730 --> 00:04:54.790
+The race to achieve that
+position has already begun.
+
+00:04:54.994 --> 00:05:03.166
+(upbeat electronic music)
+
+00:05:03.190 --> 00:05:05.170
+[STEWART CHEIFET] Our guest today
+is Edward Feigenbaum,
+
+00:05:05.170 --> 00:05:07.150
+Professor of Computer
+Science at Stanford
+
+00:05:07.150 --> 00:05:09.610
+University and author of the
+book, The Fifth Generation.
+
+00:05:09.910 --> 00:05:12.010
+Also joining us is
+Herb Lechner from
+
+00:05:12.010 --> 00:05:13.240
+SRI International.
+
+00:05:13.450 --> 00:05:16.025
+Herb appears frequently on
+this program to lend his
+
+00:05:16.025 --> 00:05:17.350
+expertise to the subject.
+
+00:05:17.660 --> 00:05:18.180
+Gary?
+
+00:05:18.970 --> 00:05:20.980
+[GARY KILDALL] Well, I think it's a real
+honor to have Ed here today to
+
+00:05:20.980 --> 00:05:22.180
+talk about expert systems.
+
+00:05:22.180 --> 00:05:24.250
+As if there's ever an expert
+in expert systems, it's gotta
+
+00:05:24.250 --> 00:05:25.060
+be he sitting here today.
+
+00:05:25.060 --> 00:05:25.780
+(Gary laughing)
+
+00:05:25.780 --> 00:05:27.100
+It's a, I think,
+very exciting
+
+00:05:27.580 --> 00:05:29.260
+topic for me,
+especially since it's
+
+00:05:29.260 --> 00:05:32.800
+probably one of the most
+promising new software
+
+00:05:32.800 --> 00:05:34.990
+areas that we were seeing
+coming up over the horizon.
+
+00:05:34.990 --> 00:05:36.880
+Artificial intelligence seems
+to be one of those areas that's
+
+00:05:36.880 --> 00:05:37.810
+kind of a moving target.
+
+00:05:37.810 --> 00:05:40.539
+Things that 10 years
+ago were topics of
+
+00:05:40.539 --> 00:05:43.659
+discussion now tend to be,
+become practical applications,
+
+00:05:43.668 --> 00:05:45.525
+and I, and I think
+knowledge-based systems tend
+
+00:05:45.525 --> 00:05:47.200
+to be in that category
+right now.
+
+00:05:47.500 --> 00:05:49.120
+Could you give us an
+idea of basically what
+
+00:05:49.120 --> 00:05:51.310
+knowledge-based systems,
+expert systems are all about?
+
+00:05:54.072 --> 00:05:57.250
+[EDWARD FEIGENBAUM] The
+computers, as you know,
+
+00:05:57.250 --> 00:06:01.719
+are general symbol processing
+devices capable of manipulating
+
+00:06:02.200 --> 00:06:05.191
+any kinds of symbols, of which
+numbers constitute one important
+
+00:06:05.191 --> 00:06:07.479
+class, but computers are much
+more general than that.
+
+00:06:09.355 --> 00:06:13.030
+We've known about the generality
+of computation since at least
+
+00:06:13.030 --> 00:06:16.621
+the time of Turing in the
+1930s, and actually,
+
+00:06:16.621 --> 00:06:20.440
+I've tracked it back to
+intuitions that Babbage
+
+00:06:20.860 --> 00:06:24.640
+had that were reported by Ada
+Lovelace, after whom the Ada
+
+00:06:24.670 --> 00:06:25.900
+programming language is named.
+
+00:06:26.440 --> 00:06:30.915
+In 1842, Ada Lovelace wrote
+that the analytical engine
+
+00:06:30.915 --> 00:06:35.500
+of Babbage's constituted the,
+the link between the mechanical
+
+00:06:35.500 --> 00:06:38.650
+world and the world of the
+most abstract concepts.
+
+00:06:39.580 --> 00:06:42.444
+That currently,
+in the modern terminology,
+
+00:06:42.444 --> 00:06:45.159
+is called the physical symbol
+system hypothesis and is
+
+00:06:45.159 --> 00:06:47.080
+the basis for artificial
+intelligence work.
+
+00:06:48.070 --> 00:06:52.870
+In artificial intelligence as
+a science, we talk about the
+
+00:06:52.870 --> 00:06:56.530
+use of computers to process
+symbolic knowledge using
+
+00:06:56.560 --> 00:06:59.469
+logical inference methods,
+symbolic inference methods.
+
+00:07:00.915 --> 00:07:02.882
+In other, in other words,
+we're talking about
+
+00:07:03.610 --> 00:07:06.099
+inference and not
+calculation in the
+
+00:07:06.099 --> 00:07:06.940
+traditional sense.
+
+00:07:06.940 --> 00:07:09.250
+We're talking about
+knowledge and not numbers
+
+00:07:09.340 --> 00:07:10.539
+in the traditional sense.
+
+00:07:11.800 --> 00:07:15.333
+When we talk about knowledge,
+we mean not only the factual
+
+00:07:15.333 --> 00:07:19.104
+knowledge of a field
+which is available in
+
+00:07:19.104 --> 00:07:21.173
+the open literature,
+it's published in textbooks,
+
+00:07:21.173 --> 00:07:23.488
+it's commonly agreed upon
+by experts in the field,
+
+00:07:23.488 --> 00:07:26.366
+it's delivered in lectures,
+but we're also talking about
+
+00:07:26.366 --> 00:07:28.539
+a much more subtle kind of
+knowledge which we call the
+
+00:07:28.539 --> 00:07:31.570
+heuristic knowledge of a field,
+the experiential knowledge,
+
+00:07:32.170 --> 00:07:33.520
+the non-rigorous knowledge.
+
+00:07:34.346 --> 00:07:35.560
+George Pólya, the great
+
+00:07:35.560 --> 00:07:38.942
+Stanford mathematician,
+in popularizing this in the
+
+00:07:38.942 --> 00:07:43.120
+'50s called heuristic reasoning
+"the art of good guessing," and
+
+00:07:43.120 --> 00:07:45.640
+we'd like to invest computers
+with the art of good guessing.
+
+00:07:46.780 --> 00:07:50.020
+And the people who do that
+for practical applications
+
+00:07:50.020 --> 00:07:55.270
+are called knowledge engineers,
+they build and test and revise
+
+00:07:55.270 --> 00:07:59.260
+programs, and these programs
+are called expert systems
+
+00:07:59.260 --> 00:08:00.610
+or knowledge systems.
+
+00:08:01.060 --> 00:08:04.738
+They, usually the goal of the
+expert system designer
+
+00:08:05.148 --> 00:08:10.656
+is to design a program whose
+behavior will match the behavior
+
+00:08:10.656 --> 00:08:15.969
+or exceed the quality of
+behavior of human professionals,
+
+00:08:16.030 --> 00:08:17.200
+experts in a field.
+
+00:08:17.620 --> 00:08:21.550
+Those are the programs which we
+normally call expert systems.
+
+00:08:22.879 --> 00:08:27.640
+The expert systems work has been
+going on since about 1965,
+
+00:08:28.424 --> 00:08:31.222
+the beginning of the second
+decade of artificial
+
+00:08:31.222 --> 00:08:34.090
+intelligence research
+in this country.
+
+00:08:34.840 --> 00:08:38.094
+At the time that the expert
+systems work developed, the
+
+00:08:38.094 --> 00:08:41.440
+artificial intelligence field
+was focusing on the concept
+
+00:08:41.442 --> 00:08:46.120
+of generality as signifying
+intelligence, not performance,
+
+00:08:46.120 --> 00:08:49.690
+but generality, the ability of
+a program to shift its attention
+
+00:08:49.690 --> 00:08:52.690
+from one area to the other
+easily and solve problems.
+
+00:08:53.740 --> 00:08:57.670
+The expert systems people
+initially at Stanford and
+
+00:08:57.670 --> 00:09:00.010
+then later at other places,
+took the other approach,
+
+00:09:00.520 --> 00:09:03.400
+that if you wanted to
+create programs which
+
+00:09:03.400 --> 00:09:07.240
+were very intelligent,
+which performed at the
+
+00:09:07.240 --> 00:09:10.210
+level of human experts,
+you had to encode a great
+
+00:09:10.210 --> 00:09:11.560
+deal of knowledge about a field.
+
+00:09:12.760 --> 00:09:16.870
+The key result of 17 or
+18 years of work in this
+
+00:09:17.230 --> 00:09:18.910
+area now is simply that
+
+00:09:21.070 --> 00:09:22.480
+knowledge is power.
+
+00:09:24.070 --> 00:09:27.880
+The primary source of power
+in expert systems is the
+
+00:09:27.883 --> 00:09:31.300
+knowledge that they contain,
+and of only secondary importance
+
+00:09:31.300 --> 00:09:34.240
+is the inference procedure
+that they use for drawing
+
+00:09:34.240 --> 00:09:35.950
+out the lines of reasoning.
+
+00:09:37.420 --> 00:09:40.060
+This turns out to be
+true of all areas of
+
+00:09:40.060 --> 00:09:42.340
+artificial intelligence,
+not just expert systems,
+
+00:09:42.340 --> 00:09:43.909
+and in fact,
+
+00:09:45.520 --> 00:09:48.250
+you can see it in the work
+that goes on in understanding
+
+00:09:48.250 --> 00:09:51.070
+natural language where a great
+deal of world knowledge
+
+00:09:51.070 --> 00:09:55.540
+needs to be present for
+the programs to disambiguate
+
+00:09:55.540 --> 00:09:56.740
+natural language utterances.
+
+00:09:56.740 --> 00:10:01.480
+We see it also in the AI vision
+programs, image understanding.
+
+00:10:01.780 --> 00:10:05.374
+It's very difficult to
+understand a picture unless you
+
+00:10:05.374 --> 00:10:09.010
+know something about the world
+represented in that picture,
+
+00:10:09.190 --> 00:10:11.200
+what a river looks like,
+what a railroad looks like,
+
+00:10:11.200 --> 00:10:13.150
+what a city looks like,
+what a cloud looks like.
+
+00:10:15.280 --> 00:10:17.470
+All of this focus on
+knowledge has really led to
+
+00:10:17.470 --> 00:10:21.520
+what is called the shift to a
+knowledge-based paradigm in AI,
+
+00:10:21.820 --> 00:10:24.550
+and that's probably the single
+biggest event that's happened
+
+00:10:24.550 --> 00:10:27.430
+in the second and third
+decades of AI work.
+
+00:10:27.790 --> 00:10:29.408
+[GARY KILDALL] So the
+context around the problem
+
+00:10:29.408 --> 00:10:31.568
+is really an important,
+or is a very important
+
+00:10:31.608 --> 00:10:32.848
+part of that solution.
+
+00:10:33.688 --> 00:10:34.601
+[EDWARD FEIGENBAUM] It's very
+difficult
+
+00:10:35.531 --> 00:10:38.710
+to understand problems,
+to achieve goals,
+
+00:10:38.710 --> 00:10:41.650
+to understand utterances
+and signals unless you have
+
+00:10:41.650 --> 00:10:42.640
+a great deal of knowledge.
+
+00:10:43.120 --> 00:10:46.330
+[GARY KILDALL] If we take
+expert systems in particular,
+
+00:10:46.330 --> 00:10:48.400
+is it fair to say that this is
+something now that's moving
+
+00:10:48.400 --> 00:10:50.525
+from the university environment
+into industry,
+
+00:10:51.100 --> 00:10:54.310
+it's becoming industrially
+acceptable now to use expert
+
+00:10:54.310 --> 00:10:56.320
+systems, and do you have
+any comments on that?
+
+00:10:56.320 --> 00:10:58.480
+[EDWARD FEIGENBAUM] Well, that's what all
+the excitement is about.
+
+00:10:58.920 --> 00:11:03.130
+We see a kind of frenetic
+pace going on newspaper
+
+00:11:03.130 --> 00:11:06.940
+articles and TV shows and
+all that on the subject of
+
+00:11:07.348 --> 00:11:09.820
+artificial intelligence is
+caused by that transition.
+
+00:11:10.605 --> 00:11:13.810
+We're beginning to see the
+industrialization of AI.
+
+00:11:13.810 --> 00:11:17.650
+We're beginning to see the kind
+of transition that took place
+
+00:11:17.693 --> 00:11:21.910
+in the late '40s and early '50s
+from laboratory to industry
+
+00:11:21.910 --> 00:11:22.930
+and computing in general.
+
+00:11:23.793 --> 00:11:25.367
+[PARTICIPANT TWO]
+Ed, what are some of the
+
+00:11:25.367 --> 00:11:27.451
+applications that have seen
+
+00:11:27.451 --> 00:11:31.360
+the light of day utilizing these
+knowledge base and artificial
+
+00:11:31.360 --> 00:11:32.620
+intelligence techniques?
+
+00:11:33.910 --> 00:11:35.350
+[EDWARD FEIGENBAUM] By now there
+are hundreds of them,
+
+00:11:35.350 --> 00:11:37.180
+so I can just skim the surface.
+
+00:11:38.080 --> 00:11:40.990
+The granddaddy of all these
+applications was started in
+
+00:11:40.990 --> 00:11:46.960
+1965 at Stanford by Professor
+Lederberg in the medical school
+
+00:11:46.960 --> 00:11:49.870
+and Professor Djerassi in
+chemistry, and myself.
+
+00:11:50.470 --> 00:11:55.570
+That was an application to
+chemical analysis where data
+
+00:11:55.570 --> 00:11:58.870
+from physical instruments
+were analyzed in terms of
+
+00:11:59.410 --> 00:12:02.080
+chemical structures that
+may have given rise to
+
+00:12:02.080 --> 00:12:05.200
+that data a program called
+the Dendral program.
+
+00:12:05.200 --> 00:12:09.580
+So there have been several
+follow-up applications in the
+
+00:12:09.580 --> 00:12:15.130
+area of programs to interpret
+instrument data intelligently.
+
+00:12:17.830 --> 00:12:20.020
+Subsequent to that,
+there were numerous
+
+00:12:20.020 --> 00:12:23.740
+applications to diagnostic
+processes and therapeutic
+
+00:12:23.980 --> 00:12:25.090
+advising in medicine.
+
+00:12:25.390 --> 00:12:27.182
+For
+example, at Stanford,
+
+00:12:27.520 --> 00:12:33.430
+the MYCIN program for
+consulting about infectious
+
+00:12:33.430 --> 00:12:38.643
+disease, diagnosis, and therapy,
+a more recent effort to advise
+
+00:12:38.643 --> 00:12:41.950
+clinicians, oncologists,
+about the prescription of
+
+00:12:41.950 --> 00:12:45.220
+cancer chemotherapy in the
+Stanford Cancer Outpatient
+
+00:12:45.640 --> 00:12:49.480
+Clinic programs at the
+University of Pittsburgh
+
+00:12:49.480 --> 00:12:52.300
+for differential diagnosis
+in internal medicine.
+
+00:12:52.750 --> 00:12:55.907
+In fact, that's a spectacular
+program that, that knows
+
+00:12:56.703 --> 00:13:00.190
+a couple hundred thousand things
+about internal medicine,
+
+00:13:00.190 --> 00:13:03.220
+knows about 500 different
+diseases, 3,500 different
+
+00:13:03.340 --> 00:13:06.700
+signs and symptoms of disease,
+and does an extremely good job
+
+00:13:06.700 --> 00:13:07.900
+at differential diagnosis.
+
+00:13:08.350 --> 00:13:11.230
+In addition to that,
+industries have used
+
+00:13:11.440 --> 00:13:13.330
+expert systems for
+engineering purposes,
+
+00:13:14.050 --> 00:13:17.470
+the configuration of
+computers from customer orders
+
+00:13:17.470 --> 00:13:22.180
+or business equipment systems,
+the use of expert systems for
+
+00:13:22.450 --> 00:13:28.030
+assisting in the design of
+integrated circuits, the use
+
+00:13:28.030 --> 00:13:31.870
+of expert systems for diagnosing
+equipment failures, for example,
+
+00:13:31.870 --> 00:13:33.070
+computer equipment failures.
+
+00:13:33.777 --> 00:13:35.650
+[STEWART CHEIFET] On, on that subject,
+Ed, let me interrupt a second.
+
+00:13:35.650 --> 00:13:38.800
+I think you have a program
+you worked on called Drilling
+
+00:13:38.800 --> 00:13:42.820
+Advisor which helps analyze for
+a geologist situation like that.
+
+00:13:43.000 --> 00:13:44.470
+We're gonna take a
+break for just a second,
+
+00:13:44.470 --> 00:13:46.540
+but when we come back,
+Ed is going to walk us
+
+00:13:46.540 --> 00:13:49.780
+through this particular expert
+system called Drilling Advisor.
+
+00:13:49.870 --> 00:13:50.890
+That's coming up next.
+
+00:13:50.890 --> 00:13:59.840
+(upbeat electronic music)
+
+00:13:59.980 --> 00:14:01.720
+Ed, we want to try
+to demonstrate how
+
+00:14:01.720 --> 00:14:03.760
+one of these expert
+systems would work.
+
+00:14:03.760 --> 00:14:05.552
+And I know one of your products
+is something I think you
+
+00:14:05.552 --> 00:14:06.670
+call Drilling Advisor.
+
+00:14:06.670 --> 00:14:09.520
+Maybe you could give us a brief
+introduction to this program.
+
+00:14:11.400 --> 00:14:13.147
+[EDWARD FEIGENBAUM]
+Stuart, expert systems
+
+00:14:13.147 --> 00:14:16.536
+are characterized by having
+extremely high value added.
+
+00:14:16.536 --> 00:14:18.498
+In the case of the
+Drilling Advisor,
+
+00:14:19.013 --> 00:14:22.459
+the value added is in terms
+of capturing, replicating,
+
+00:14:22.459 --> 00:14:24.250
+and distributing of expertise.
+
+00:14:24.970 --> 00:14:28.032
+The Elf Aquitaine oil company,
+the French national oil company,
+
+00:14:28.032 --> 00:14:31.300
+has a problem with regard
+to drilling of oil wells.
+
+00:14:32.200 --> 00:14:34.090
+Drilling problems can
+be very expensive.
+
+00:14:34.750 --> 00:14:37.595
+Elf Aquitaine has too few
+experts in the world in order
+
+00:14:37.595 --> 00:14:40.840
+to capture and diagnose all
+the problems encountered by
+
+00:14:40.840 --> 00:14:41.680
+the drilling teams.
+
+00:14:42.610 --> 00:14:45.130
+These drilling problems can
+occur on the other side of the
+
+00:14:45.130 --> 00:14:46.990
+world from France, for example.
+
+00:14:47.650 --> 00:14:50.140
+And they're after an expert
+system that can capture the
+
+00:14:50.140 --> 00:14:53.470
+expertise and sit it down
+there at the drill rig.
+
+00:14:54.010 --> 00:14:56.950
+The
+Elf Aquitaine Drilling
+
+00:14:56.950 --> 00:14:59.470
+Advisor was done in a
+collaboration with a
+
+00:14:59.470 --> 00:15:02.440
+Silicon Valley venture
+startup firm named Tech
+
+00:15:02.440 --> 00:15:06.730
+Knowledge that does knowledge
+engineering custom systems of
+
+00:15:06.730 --> 00:15:07.540
+the type that you'll see.
+
+00:15:07.630 --> 00:15:08.530
+[STEWART CHEIFET] Okay, maybe we can roll.
+
+00:15:08.530 --> 00:15:10.510
+We have a brief demonstration
+now for about a minute
+
+00:15:10.510 --> 00:15:12.370
+and a half of actually
+how this program works.
+
+00:15:12.370 --> 00:15:13.720
+We can take a look
+at that right now.
+
+00:15:15.250 --> 00:15:17.530
+[NARRATOR] One knowledge system
+currently under development at
+
+00:15:17.530 --> 00:15:20.530
+Tech Knowledge provides advice
+on problems encountered
+
+00:15:20.530 --> 00:15:21.880
+while drilling oil wells.
+
+00:15:22.600 --> 00:15:25.360
+The field version of this
+system will aid oil well
+
+00:15:25.360 --> 00:15:28.600
+drilling crews to avoid or
+correct accidents that occur
+
+00:15:28.600 --> 00:15:30.010
+during the drilling process.
+
+00:15:31.030 --> 00:15:33.490
+Since an offshore oil
+rig may cost more than
+
+00:15:33.490 --> 00:15:37.960
+$100,000 per day to operate,
+time and equipment lost due
+
+00:15:37.960 --> 00:15:41.470
+to accidents can account for
+as much as 2% of the total
+
+00:15:41.470 --> 00:15:42.790
+cost of drilling a well.
+
+00:15:43.510 --> 00:15:46.600
+Because few individuals possess
+the knowledge, experience,
+
+00:15:46.600 --> 00:15:49.600
+and judgment to properly
+handle drilling incidents,
+
+00:15:50.050 --> 00:15:53.260
+the availability of an advisor
+in the form of a knowledge-based
+
+00:15:53.320 --> 00:15:57.520
+expert system is expected to
+reduce lost time and equipment,
+
+00:15:57.970 --> 00:16:00.280
+help train drilling crews
+to handle problems,
+
+00:16:00.520 --> 00:16:02.650
+and significantly
+reduce the cost of
+
+00:16:02.650 --> 00:16:03.610
+drilling an oil well.
+
+00:16:04.810 --> 00:16:07.570
+The Tech Knowledge Drilling
+Advisor prototype is an
+
+00:16:07.570 --> 00:16:10.420
+expert in the diagnosis
+of sticking problems.
+
+00:16:10.900 --> 00:16:14.020
+Sticking occurs when the service
+crew is unable to move the
+
+00:16:14.020 --> 00:16:16.360
+current drill string up or down.
+
+00:16:17.560 --> 00:16:20.110
+The upper left of the
+screen is devoted to a
+
+00:16:20.110 --> 00:16:23.290
+typed dialogue between the
+user and the knowledge system.
+
+00:16:24.280 --> 00:16:26.800
+The entire right half of
+the screen serves in the
+
+00:16:26.800 --> 00:16:29.350
+prototype to display the
+internal operation of
+
+00:16:29.350 --> 00:16:30.250
+the knowledge system.
+
+00:16:31.000 --> 00:16:32.650
+This is mostly
+used for debugging.
+
+00:16:33.850 --> 00:16:36.580
+At the lower left of the screen,
+the current drilling
+
+00:16:36.580 --> 00:16:37.900
+environment is diagrammed.
+
+00:16:38.590 --> 00:16:42.130
+This includes representations
+of six major causes of sticking.
+
+00:16:43.330 --> 00:16:46.570
+Initiating a session with a
+drilling advisor, the user
+
+00:16:46.570 --> 00:16:48.100
+types the name of the well.
+
+00:16:49.090 --> 00:16:52.630
+The system then retrieves from
+its disc storage any information
+
+00:16:52.630 --> 00:16:55.780
+that had previously been entered
+about this well, including
+
+00:16:55.780 --> 00:16:57.100
+any problems encountered.
+
+00:16:58.780 --> 00:17:00.940
+After determining that
+this is a vertical well,
+
+00:17:01.570 --> 00:17:03.520
+the drilling advisor
+requests information
+
+00:17:03.520 --> 00:17:06.099
+about relevant strata
+and formations in the well.
+
+00:17:24.579 --> 00:17:25.930
+Using
+a similar format,
+
+00:17:26.200 --> 00:17:28.323
+the user informs the
+system that a sticking
+
+00:17:28.323 --> 00:17:31.030
+problem has occurred during
+an attempt to repair the
+
+00:17:31.030 --> 00:17:33.310
+drill string at 4,000 meters.
+
+00:17:34.870 --> 00:17:37.576
+The drilling advisor now
+focuses its attention on
+
+00:17:37.576 --> 00:17:40.686
+the immediate problem,
+designated Episode 1
+
+00:17:40.913 --> 00:17:41.608
+on the screen.
+
+00:17:42.820 --> 00:17:45.640
+First, the system requests
+information about the drilling
+
+00:17:45.640 --> 00:17:48.946
+fluid and learns that the
+drill has ceased to rotate.
+
+00:17:49.986 --> 00:17:52.060
+[STEWART CHEIFET] Okay, Ed,
+from that portion we saw,
+
+00:17:52.060 --> 00:17:54.760
+now how is that knowledge
+represented in the program
+
+00:17:54.760 --> 00:17:56.710
+and how does the program
+use that knowledge?
+
+00:17:57.100 --> 00:17:59.470
+[EDWARD FEIGENBAUM] The drilling advisor is
+what's called a rule-based
+
+00:17:59.470 --> 00:18:02.175
+system and the knowledge is
+represented in the form of
+
+00:18:02.731 --> 00:18:07.540
+rules which contain two sides,
+an if side and a then side.
+
+00:18:08.290 --> 00:18:11.650
+The if side contains a number of
+conditions which I like to think
+
+00:18:11.650 --> 00:18:14.980
+of as the relevancy conditions
+of this piece of knowledge.
+
+00:18:15.190 --> 00:18:16.960
+If those conditions
+are satisfied,
+
+00:18:17.410 --> 00:18:19.570
+then that rule
+will be evoked from
+
+00:18:19.570 --> 00:18:21.460
+the knowledge base
+and built into the
+
+00:18:21.460 --> 00:18:22.180
+line of reasoning.
+
+00:18:22.960 --> 00:18:25.810
+The then side contains the
+conclusion that can be drawn
+
+00:18:25.810 --> 00:18:28.030
+on the basis of the evidence
+that's in the if side.
+
+00:18:28.600 --> 00:18:32.680
+Now the way it's used is in
+a scheme called goal-directed
+
+00:18:33.010 --> 00:18:37.420
+backward chaining, in which the
+program works backwards through
+
+00:18:37.420 --> 00:18:40.870
+the rules from a goal to be
+achieved to some known facts
+
+00:18:40.870 --> 00:18:43.660
+such as were being accumulated
+from the user at the console.
+
+00:18:44.080 --> 00:18:44.950
+[STEWART CHEIFET] Okay,
+we have a little bit
+
+00:18:44.950 --> 00:18:45.700
+more of the dialogue.
+
+00:18:45.700 --> 00:18:47.650
+Let's take a look at it
+and see how it works.
+
+00:18:48.550 --> 00:18:51.179
+[NARRATOR] Returning to the
+dialogue, the drilling advisor
+
+00:18:51.179 --> 00:18:55.101
+is asking the user for the free
+point, the point below which
+
+00:18:55.101 --> 00:18:56.860
+the drill string is not stuck.
+
+00:18:57.700 --> 00:19:00.106
+In this case,
+the information is unknown.
+
+00:19:01.360 --> 00:19:04.990
+The user indicates that the
+sandstone strata is permeable
+
+00:19:05.500 --> 00:19:09.406
+and that the specific gravity
+of the drilling fluid is 1.24,
+
+00:19:10.810 --> 00:19:13.720
+but when the system requests
+the fluid's specific gravity
+
+00:19:13.720 --> 00:19:17.050
+of the sandstone strata,
+the user becomes confused.
+
+00:19:18.220 --> 00:19:21.040
+While the previous questions
+indicated a sensible line of
+
+00:19:21.040 --> 00:19:24.670
+reasoning, the user does not
+understand the relevance of this
+
+00:19:24.670 --> 00:19:26.446
+question to the overall problem.
+
+00:19:27.550 --> 00:19:31.120
+Rather than answering the
+question, the user types, "Why?"
+
+00:19:32.650 --> 00:19:35.200
+The drilling advisor then
+presents an explanation of
+
+00:19:35.200 --> 00:19:37.926
+the specific reason that the
+question is being asked,
+
+00:19:38.695 --> 00:19:40.780
+to help determine
+the sticking force.
+
+00:19:42.190 --> 00:19:44.380
+This is followed
+by a more detailed description
+
+00:19:44.380 --> 00:19:46.330
+of the current state of
+the system's reasoning,
+
+00:19:46.990 --> 00:19:49.900
+including the various factors
+that must be used to calculate
+
+00:19:49.900 --> 00:19:51.280
+the total sticking force.
+
+00:19:52.510 --> 00:19:54.550
+[STEWART CHEIFET] Okay, Ed,
+this part where
+
+00:19:54.550 --> 00:19:56.470
+the user can ask
+the computer why,
+
+00:19:56.470 --> 00:19:58.330
+that's, that's,
+how does that work?
+
+00:19:58.330 --> 00:20:01.420
+That's seems pretty significant
+part of an expert system.
+
+00:20:01.892 --> 00:20:03.370
+[EDWARD FEIGENBAUM] We
+regard these expert
+
+00:20:03.370 --> 00:20:07.000
+systems as assistants
+to human professionals
+
+00:20:07.000 --> 00:20:09.160
+and we believe that they
+will not be used unless
+
+00:20:09.160 --> 00:20:13.063
+they can explain to the human
+user how they are reasoning.
+
+00:20:13.545 --> 00:20:18.970
+So we have these explanation
+programs as pieces of knowledge
+
+00:20:18.970 --> 00:20:22.000
+engineering in the system
+that allow the system to
+
+00:20:22.000 --> 00:20:23.530
+be a transparent box.
+
+00:20:23.560 --> 00:20:25.060
+We shun black boxes.
+
+00:20:25.630 --> 00:20:27.670
+We like the user to be
+able to peer right through
+
+00:20:27.670 --> 00:20:29.830
+the box and understand how
+the system is working.
+
+00:20:29.830 --> 00:20:33.138
+Now in this particular case,
+the program looks back over
+
+00:20:33.138 --> 00:20:37.095
+the, the chain of rules that
+have been accumulating due to
+
+00:20:37.095 --> 00:20:41.860
+the backward chaining procedure,
+and then spins out the rules
+
+00:20:41.860 --> 00:20:44.080
+that have led the program
+down to a certain point
+
+00:20:44.080 --> 00:20:44.890
+in the consultation.
+
+00:20:45.910 --> 00:20:47.710
+[GARY KILDALL] You know,
+as we still have some time
+
+00:20:47.710 --> 00:20:49.750
+here, I think it's worthwhile
+discussing for a few minutes
+
+00:20:49.750 --> 00:20:52.443
+this threat that we see
+in the fifth generation
+
+00:20:52.930 --> 00:20:54.490
+Japanese computer systems.
+
+00:20:54.490 --> 00:20:56.140
+Can you give us some idea
+of what's going on there?
+
+00:20:58.510 --> 00:21:01.510
+[EDWARD FEIGENBAUM] The, the
+Japanese government working
+
+00:21:01.510 --> 00:21:05.110
+through the Japanese technology
+planning agency, MITI,
+
+00:21:05.110 --> 00:21:07.510
+the Ministry of International
+Trade and Industry, has
+
+00:21:07.510 --> 00:21:10.164
+established a major national
+project which they're f--
+
+00:21:11.170 --> 00:21:14.860
+funding at the level of $450
+million worth of government
+
+00:21:14.860 --> 00:21:17.110
+funding and an equivalent
+amount of industry funding
+
+00:21:17.110 --> 00:21:21.580
+over a 10-year period aimed at
+producing hardware and software
+
+00:21:21.580 --> 00:21:25.300
+and applications in what they
+call the knowledge industry,
+
+00:21:25.960 --> 00:21:28.450
+applications similar to the
+one that we've been seeing
+
+00:21:28.840 --> 00:21:31.300
+here, packaged expertise,
+knowledge-based systems
+
+00:21:31.300 --> 00:21:31.930
+of all kinds.
+
+00:21:32.590 --> 00:21:37.120
+The Japanese overall strategy
+is a very interesting one.
+
+00:21:37.988 --> 00:21:41.020
+They lack market share in
+the world computer market.
+
+00:21:41.020 --> 00:21:42.010
+They'd like to have more.
+
+00:21:42.610 --> 00:21:45.040
+It's very difficult to
+gain market share from
+
+00:21:45.040 --> 00:21:46.150
+the world's leader, IBM.
+
+00:21:46.990 --> 00:21:49.900
+What you have to do is to gain
+a position in an area in which
+
+00:21:49.900 --> 00:21:53.050
+IBM has not been active, and
+that's artificial intelligence.
+
+00:21:53.650 --> 00:21:57.520
+So the Japanese wanna get
+there first and fast so that
+
+00:21:57.520 --> 00:22:00.340
+they can gain a good chunk of
+the market before IBM wakes up.
+
+00:22:01.210 --> 00:22:02.770
+[GARY KILDALL] Are we
+ahead of the Japanese
+
+00:22:02.770 --> 00:22:04.150
+right now in expert systems?
+
+00:22:04.180 --> 00:22:04.803
+[STEWART CHEIFET] Real quickly, Ed.
+
+00:22:04.803 --> 00:22:05.680
+We have just a few seconds.
+
+00:22:05.680 --> 00:22:06.520
+[EDWARD FEIGENBAUM] Well,
+I think we are.
+
+00:22:06.520 --> 00:22:08.230
+We've been ahead for some time.
+
+00:22:08.260 --> 00:22:10.930
+I think with a dedicated effort
+on the part of the Japanese
+
+00:22:11.170 --> 00:22:13.180
+we'd better move pretty fast
+if we wanna stay ahead.
+
+00:22:13.420 --> 00:22:15.673
+[STEWART CHEIFET] And we are out of time,
+I'm sorry to say it.
+
+00:22:15.870 --> 00:22:17.170
+Thank you very much
+for being with us,
+
+00:22:17.170 --> 00:22:18.790
+Ed Feigenbaum and
+Herb Lechner,
+
+00:22:18.790 --> 00:22:20.110
+and I hope you'll
+join us again for
+
+00:22:20.110 --> 00:22:22.060
+another edition of
+the Computer Chronicles.
+
+00:22:26.020 --> 00:22:52.310
+(bright instrumental music)
+
+00:22:56.904 --> 00:22:59.022
+[PRESENTER]
+US could lose its lead unless
+
+00:22:59.022 --> 00:23:00.303
+a national effort is mounted.
+
+00:23:00.750 --> 00:23:03.000
+Some argue that computers
+could go the way of other
+
+00:23:03.000 --> 00:23:05.730
+industries the US once
+dominated, like cars.
+
+00:23:05.820 --> 00:23:09.030
+One prominent computer scientist
+says that if the United States
+
+00:23:09.030 --> 00:23:12.090
+loses this competition, the
+country could end up as the
+
+00:23:12.090 --> 00:23:15.360
+first great post-industrial
+agrarian society.
+
+00:23:15.960 --> 00:23:19.380
+One aspect of the international
+competition facing US computer
+
+00:23:19.380 --> 00:23:23.010
+developers is the race to build
+a new generation of so-called
+
+00:23:23.040 --> 00:23:24.360
+intelligent computers.
+
+00:23:24.720 --> 00:23:27.090
+Here's a report by Russ
+Froese of the Canadian
+
+00:23:27.090 --> 00:23:29.790
+Broadcasting Corporation's
+program, The Journal.
+
+00:23:31.380 --> 00:23:34.200
+[NARRATOR] It's taken 40
+years of computer science to
+
+00:23:34.200 --> 00:23:37.650
+give a machine the human-like
+judgment needed to do something
+
+00:23:37.650 --> 00:23:39.284
+as simple as light a match.
+
+00:23:40.019 --> 00:23:45.926
+[ROBOT] One, two, three,
+four, five,
+
+00:23:46.684 --> 00:23:48.850
+[NARRATOR] Futurists have long
+thought intelligent
+
+00:23:48.864 --> 00:23:52.140
+machines would be created
+in the image of themselves.
+
+00:23:52.380 --> 00:23:56.370
+Of course, this 1939 exhibit
+of a mechanical man and his
+
+00:23:56.370 --> 00:23:59.640
+dog worked with motors and
+recordings, but everyone
+
+00:23:59.640 --> 00:24:02.010
+thought fantasy would
+soon become reality.
+
+00:24:02.806 --> 00:24:06.778
+(bright orchestral music)
+
+00:24:06.840 --> 00:24:08.640
+Robot Brain,
+that's what the
+
+00:24:08.640 --> 00:24:10.590
+movie newsreels
+labeled ENIAC,
+
+00:24:10.830 --> 00:24:12.840
+the world's first
+real computer.
+
+00:24:13.110 --> 00:24:16.080
+Completed in 1945,
+ENIAC's computing
+
+00:24:16.080 --> 00:24:19.650
+power came from more
+than 17,000 vacuum tubes.
+
+00:24:20.880 --> 00:24:23.400
+By the early '60s,
+computer technology had
+
+00:24:23.400 --> 00:24:24.690
+advanced significantly.
+
+00:24:24.881 --> 00:24:27.510
+A tape could now be used
+to store vast amounts
+
+00:24:27.510 --> 00:24:28.680
+of data for the machine.
+
+00:24:29.100 --> 00:24:31.140
+It was smart,
+but was it intelligent?
+
+00:24:31.286 --> 00:24:32.760
+[PARTICIPANT ONE] And so
+now it's ready to play.
+
+00:24:32.785 --> 00:24:33.952
+You can make your move.
+
+00:24:33.975 --> 00:24:35.580
+[NARRATOR] In this
+much publicized test
+
+00:24:35.580 --> 00:24:38.554
+of man against machine,
+an IBM computer matches
+
+00:24:38.554 --> 00:24:41.360
+wits with a veteran champion
+of checkers from New York.
+
+00:24:41.450 --> 00:24:42.370
+[PARTICIPANT ONE] And I just
+push the start button,
+
+00:24:42.410 --> 00:24:43.030
+tell him to start.
+
+00:24:43.050 --> 00:24:44.550
+[PARTICIPANT TWO] I mean,
+it never played before, and
+
+00:24:44.550 --> 00:24:45.536
+I'm playing all these years.
+
+00:24:46.110 --> 00:24:47.030
+[PARTICIPANT ONE] That's right.
+
+00:24:48.058 --> 00:24:49.680
+So you wanna play 11-15.
+
+00:24:49.680 --> 00:24:52.800
+Well, I push key 11
+and 15, like that.
+
+00:24:52.800 --> 00:24:54.960
+[NARRATOR] There was no obvious
+winner in the early
+
+00:24:54.960 --> 00:24:56.190
+stages of the match.
+
+00:24:56.310 --> 00:24:59.850
+The computer played by the book,
+using the traditional moves
+
+00:24:59.880 --> 00:25:01.440
+it had been programmed with.
+
+00:25:01.590 --> 00:25:03.960
+The champion matched
+those moves, but he was
+
+00:25:03.960 --> 00:25:05.640
+not being seriously tested.
+
+00:25:05.970 --> 00:25:08.845
+Still, he made it sound like
+it was an interesting contest.
+
+00:25:09.311 --> 00:25:12.090
+[PARTICIPANT ONE] But I really
+am fighting hard to try
+
+00:25:12.090 --> 00:25:12.944
+to beat the machine.
+
+00:25:14.348 --> 00:25:16.419
+[NARRATOR] In the latter
+stages of the match, however,
+
+00:25:16.440 --> 00:25:19.260
+the champ was not playing by
+the book, and the computer
+
+00:25:19.260 --> 00:25:22.380
+had no way of understanding
+moves that were not programmed
+
+00:25:22.380 --> 00:25:23.750
+into its memory banks.
+
+00:25:23.770 --> 00:25:25.241
+It started making mistakes.
+
+00:25:27.830 --> 00:25:28.703
+[PARTICIPANT TWO] Is
+that a bad move?
+
+00:25:28.703 --> 00:25:29.850
+[PARTICIPANT ONE] I think
+it's very bad.
+
+00:25:29.870 --> 00:25:31.190
+The machine will lose now.
+
+00:25:31.210 --> 00:25:31.730
+[PARTICIPANT TWO] It will?
+
+00:25:31.779 --> 00:25:33.150
+[PARTICIPANT ONE]
+I think so, yeah.
+
+00:25:33.810 --> 00:25:34.970
+[PARTICIPANT TWO] It's
+printing, it's printing.
+
+00:25:35.010 --> 00:25:35.760
+It printed 7-9-3.
+
+00:25:35.770 --> 00:25:37.620
+[NARRATOR] The computer
+finally conceded.
+
+00:25:38.100 --> 00:25:41.040
+Experiments like this one
+convinced many scientists the
+
+00:25:41.040 --> 00:25:44.520
+computer would never be able to
+mimic the human thought process,
+
+00:25:44.760 --> 00:25:47.640
+but then came the discovery
+of the silicon chip.
+
+00:25:47.657 --> 00:25:51.049
+(electronic synthesizer music)
+
+00:25:51.300 --> 00:25:54.570
+It opened the door to an
+explosion of new applications.
+
+00:25:54.810 --> 00:25:57.210
+The chip brought about the
+miniaturization of data
+
+00:25:57.210 --> 00:25:58.500
+storage and circuitry.
+
+00:25:59.010 --> 00:26:02.130
+Today, large-scale integrated
+circuits a quarter of the
+
+00:26:02.130 --> 00:26:05.280
+size of a human thumbnail
+are the essential components
+
+00:26:05.310 --> 00:26:07.140
+in fourth generation computers.
+
+00:26:07.200 --> 00:26:11.160
+They are able to make up to 400
+million decisions every second.
+
+00:26:12.150 --> 00:26:14.790
+But scientists have hit
+a physical roadblock in
+
+00:26:14.790 --> 00:26:17.010
+their efforts to further
+advance computers.
+
+00:26:17.160 --> 00:26:20.370
+Despite their miniature size
+and massive storage ability,
+
+00:26:20.490 --> 00:26:23.250
+these processors compute
+data sequentially.
+
+00:26:23.850 --> 00:26:26.040
+Experts now have a
+theory they hope will
+
+00:26:26.040 --> 00:26:27.120
+provide the breakthrough.
+
+00:26:27.540 --> 00:26:30.450
+If they connect these
+super processors in series,
+
+00:26:30.690 --> 00:26:33.570
+add rules of human reasoning
+to their storage banks,
+
+00:26:33.900 --> 00:26:36.210
+and allow them to work
+on different aspects of
+
+00:26:36.210 --> 00:26:39.030
+the same problem at the
+same time, they would have
+
+00:26:39.030 --> 00:26:41.970
+the speed, the storage,
+and the human characteristics
+
+00:26:41.970 --> 00:26:45.210
+to create the fifth generation
+or thinking computer.
+
+00:26:47.070 --> 00:26:48.570
+[EDWARD FEIGENBAUM] The
+emergence on the scene
+
+00:26:48.690 --> 00:26:54.660
+of an artifact that can
+reason is truly one of
+
+00:26:54.660 --> 00:26:56.490
+the most significant
+events in human history.
+
+00:26:56.490 --> 00:26:59.760
+It will absolutely revolutionize
+the way we think about ourselves
+
+00:27:00.420 --> 00:27:02.010
+and the way we conduct our
+business in the world.
+
+00:27:03.300 --> 00:27:07.830
+I believe virtually every area
+of human life will be affected
+
+00:27:07.920 --> 00:27:09.330
+by the intelligent machine.
+
+00:27:09.900 --> 00:27:12.900
+[NARRATOR] All over the world,
+experts are racing to see who
+
+00:27:12.900 --> 00:27:16.020
+will be the first to develop
+the new hardware and software
+
+00:27:16.020 --> 00:27:19.650
+needed for these machines,
+for at stake is a market worth
+
+00:27:19.650 --> 00:27:21.600
+potentially billions of dollars.
+
+00:27:21.870 --> 00:27:23.760
+And the country
+that is focusing the most
+
+00:27:23.760 --> 00:27:27.909
+attention on fifth generation
+computers right now is Japan.
+
+00:27:28.310 --> 00:27:30.880
+[PARTICIPANT ONE] The computer
+started thinking about
+
+00:27:30.880 --> 00:27:31.435
+the possibility--
+
+00:27:31.451 --> 00:27:32.181
+[NARRATOR] The Japanese
+
+00:27:32.181 --> 00:27:35.100
+are trying to
+perfect artificial intelligence,
+
+00:27:35.100 --> 00:27:37.980
+giving computers the ability
+to reason and learn.
+
+00:27:38.550 --> 00:27:40.920
+They are experimenting
+with programs involving
+
+00:27:40.920 --> 00:27:42.360
+knowledge, not numbers.
+
+00:27:42.750 --> 00:27:45.240
+This medical system at
+the University of Tokyo
+
+00:27:45.240 --> 00:27:48.210
+has been programmed to
+diagnose children's diseases.
+
+00:27:48.660 --> 00:27:51.450
+A doctor merely answers the
+computer's questions about
+
+00:27:51.450 --> 00:27:53.880
+the patient's symptoms,
+and the machine will
+
+00:27:53.880 --> 00:27:56.340
+look for the knowledge
+and logic that applies.
+
+00:27:56.610 --> 00:27:59.610
+It will go through this
+operation again and again
+
+00:27:59.730 --> 00:28:01.500
+until it has a diagnosis.
+
+00:28:01.830 --> 00:28:05.370
+Its creator, Dr. Hayakawa,
+says the system has promise
+
+00:28:05.370 --> 00:28:07.440
+but it's still a long
+way from perfection.
+
+00:28:07.590 --> 00:28:09.270
+[DR. HAYAKAWA] If you
+compare with human being,
+
+00:28:09.270 --> 00:28:15.038
+I mean the human doctors, this
+is still very, very immature.
+
+00:28:15.646 --> 00:28:16.920
+I don't know what
+is a good word there.
+
+00:28:17.252 --> 00:28:19.500
+Still level is still low.
+
+00:28:20.015 --> 00:28:20.687
+[INTERVIEWER] It's very
+simple.
+
+00:28:20.687 --> 00:28:21.470
+[DR HAYAKAWA] Very simple.
+
+00:28:22.470 --> 00:28:25.230
+[NARRATOR] A Japanese system
+that uses much deeper reasoning
+
+00:28:25.260 --> 00:28:26.910
+has been developed by Hitachi
+
+00:28:27.180 --> 00:28:28.059
+called Athene.
+
+00:28:28.059 --> 00:28:28.707
+It's a program
+
+00:28:28.707 --> 00:28:31.080
+that can translate
+English to Japanese.
+
+00:28:31.440 --> 00:28:34.290
+But this is not a simple
+word-by-word translation.
+
+00:28:34.350 --> 00:28:38.325
+Athene can transpose entire
+sentences, complete with idioms.
+
+00:28:38.950 --> 00:28:40.850
+[PARTICIPANT TWO] Here we
+have the parse tree.
+
+00:28:41.130 --> 00:28:41.927
+The system--
+
+00:28:42.033 --> 00:28:43.544
+[NARRATOR]
+It does so by parsing,
+
+00:28:43.552 --> 00:28:46.428
+breaking sentences down into
+their component parts.
+
+00:28:46.560 --> 00:28:50.580
+It analyzes the nouns, verbs,
+adjectives and modifiers.
+
+00:28:50.910 --> 00:28:54.150
+Then using reasoning logic,
+it teaches itself what the
+
+00:28:54.150 --> 00:28:56.730
+same meaning should be
+in Japanese character.
+
+00:28:57.300 --> 00:28:59.670
+It's an extremely advanced
+state of software.
+
+00:29:00.304 --> 00:29:02.910
+This kind of programming
+is relatively new
+
+00:29:02.910 --> 00:29:03.930
+to the Japanese.
+
+00:29:03.990 --> 00:29:06.900
+The Americans have the clear
+lead in such artificial
+
+00:29:06.900 --> 00:29:09.930
+intelligence work right now,
+but Japanese scientists are
+
+00:29:09.930 --> 00:29:12.930
+making major advances in
+the field very quickly.
+
+00:29:13.590 --> 00:29:16.200
+[RUSS FROESE] This is what has
+the Americans worried, ICOT,
+
+00:29:16.380 --> 00:29:19.650
+the Institute for New Generation
+Computer Technology.
+
+00:29:20.190 --> 00:29:24.030
+The people in this one room in
+Tokyo represent Japan's best and
+
+00:29:24.030 --> 00:29:25.500
+brightest in the computer field.
+
+00:29:25.800 --> 00:29:28.800
+Their goal, to develop
+in the next 10 years a
+
+00:29:28.800 --> 00:29:32.010
+computer that thinks and
+reasons like a human being.
+
+00:29:33.210 --> 00:29:35.760
+[NARRATOR] The experts in this
+room do not have to think about
+
+00:29:35.760 --> 00:29:37.470
+creating products for export.
+
+00:29:37.590 --> 00:29:40.530
+Their task, clearly laid out
+by the Japanese government,
+
+00:29:40.770 --> 00:29:43.770
+is to revolutionize computer
+hardware and software,
+
+00:29:44.070 --> 00:29:46.410
+to create the essential
+elements of the fifth
+
+00:29:46.410 --> 00:29:47.520
+generation computer.
+
+00:29:48.270 --> 00:29:51.240
+They have been provided
+with 450 million dollars to
+
+00:29:51.240 --> 00:29:52.710
+help them achieve that goal.
+
+00:29:52.772 --> 00:29:55.440
+If Japan is
+the first to succeed in
+
+00:29:55.440 --> 00:29:58.450
+creating the thinking machine,
+it could dominate the world's
+
+00:29:58.450 --> 00:30:00.310
+computer industry in the '90s.
+
+00:30:01.006 --> 00:30:03.055
+[EDWARD FEIGENBAUM] The Japanese
+have picked the proper target.
+
+00:30:03.454 --> 00:30:05.325
+They have an excellent strategy.
+
+00:30:06.063 --> 00:30:10.317
+They've looked for a target
+that the American computer
+
+00:30:10.317 --> 00:30:13.350
+industry is sluggish about,
+
+00:30:15.480 --> 00:30:18.810
+which will have high
+economic payoff in the 1990s.
+
+00:30:20.130 --> 00:30:22.500
+They wanna move there
+rapidly, get out in front,
+
+00:30:22.500 --> 00:30:23.790
+and be there before anyone else.
+
+00:30:24.480 --> 00:30:28.740
+The target they've picked is
+knowledge systems, what they
+
+00:30:28.740 --> 00:30:29.850
+call the knowledge industry.
+
+00:30:30.420 --> 00:30:32.190
+It's a great economic insight.
+
+00:30:32.550 --> 00:30:34.050
+I believe it happens
+to be correct.
+
+00:30:34.110 --> 00:30:37.084
+Therefore, if the Americans
+don't respond to that, they'll
+
+00:30:37.084 --> 00:30:40.230
+be left with the residual
+data processing industry.
+
+00:30:41.910 --> 00:30:43.666
+[HOST] Which raises the
+obvious question, what
+
+00:30:43.666 --> 00:30:44.880
+is the US doing about it?
+
+00:30:44.880 --> 00:30:46.800
+Charlayne Hunter-Gault
+has more on that.
+
+00:30:46.960 --> 00:30:47.480
+Charlayne?
+
+00:30:48.360 --> 00:30:49.630
+[CHARLAYNE HUNTER GAULT] Some
+thoughts on that question
+
+00:30:49.630 --> 00:30:52.230
+now from someone who has
+chronicled the Japanese
+
+00:30:52.230 --> 00:30:53.550
+threat in a recent book.
+
+00:30:53.760 --> 00:30:56.280
+She is Pamela McCorduck,
+who co-authored The
+
+00:30:56.280 --> 00:30:58.860
+Fifth Generation with
+Professor Feigenbaum,
+
+00:30:59.010 --> 00:31:01.380
+one of the experts we
+just saw on the tape.
+
+00:31:01.590 --> 00:31:03.180
+Ms. McCorduck,
+a lecturer at
+
+00:31:03.180 --> 00:31:05.970
+Columbia University,
+has followed the history of
+
+00:31:06.030 --> 00:31:08.700
+thinking computers for 23 years.
+
+00:31:08.910 --> 00:31:10.320
+Ms. McCorduck,
+why should the
+
+00:31:10.320 --> 00:31:12.180
+United States be
+concerned about the
+
+00:31:12.180 --> 00:31:15.750
+Japanese threat to take
+over the computer industry?
+
+00:31:16.680 --> 00:31:18.720
+[PAMELA MCCORDUCK] We can't
+think of it as taking over
+
+00:31:18.720 --> 00:31:19.920
+the computer industry.
+
+00:31:20.430 --> 00:31:21.540
+That would be bad enough.
+
+00:31:21.540 --> 00:31:23.760
+Computing is an 88
+billion dollar a year
+
+00:31:23.760 --> 00:31:24.960
+industry in this country.
+
+00:31:25.710 --> 00:31:28.830
+But computing is the
+technology that drives
+
+00:31:28.889 --> 00:31:30.630
+all other technologies.
+
+00:31:30.960 --> 00:31:34.200
+Who has the best computers
+will have the best decision
+
+00:31:34.200 --> 00:31:37.830
+systems, the best design,
+the best manufacturing,
+
+00:31:38.100 --> 00:31:39.480
+and so on down the line.
+
+00:31:39.690 --> 00:31:40.560
+[CHARLAYNE HUNTER GAULT] But
+what difference does
+
+00:31:40.560 --> 00:31:41.550
+it make who's first?
+
+00:31:41.550 --> 00:31:42.600
+I mean, isn't,
+aren't there enough
+
+00:31:42.600 --> 00:31:44.490
+microchips to go around?
+
+00:31:45.000 --> 00:31:45.794
+[PAMELA MCCORDUCK] Oh,
+there's certainly enough
+
+00:31:45.794 --> 00:31:47.220
+microchips to go around.
+
+00:31:47.610 --> 00:31:53.040
+What matters about being first
+is the economic leg up one has
+
+00:31:53.760 --> 00:31:57.090
+and the defense implications,
+and those are very important.
+
+00:31:57.120 --> 00:31:58.350
+[CHARLAYNE HUNTER GAULT] Can
+you give me a couple
+
+00:31:58.350 --> 00:31:59.580
+of specifics on that?
+
+00:32:00.884 --> 00:32:03.570
+[PAMELA MCCORDUCK] We know
+with the primitive expert
+
+00:32:03.570 --> 00:32:07.320
+systems that we have now,
+expert systems being
+
+00:32:07.320 --> 00:32:10.230
+these thinking machines,
+as you saw in the film,
+
+00:32:10.440 --> 00:32:13.500
+that have expertise
+codified into them,
+
+00:32:13.800 --> 00:32:16.530
+we know that they
+can make big,
+
+00:32:16.650 --> 00:32:19.800
+big differences if
+they are applied in
+
+00:32:19.800 --> 00:32:23.159
+certain economic fields,
+such as helping to
+
+00:32:23.159 --> 00:32:24.090
+drill an oil well.
+
+00:32:24.360 --> 00:32:26.310
+Well,
+the company that has that is
+
+00:32:26.310 --> 00:32:29.280
+saving millions and millions
+of dollars over its competition.
+
+00:32:29.460 --> 00:32:31.110
+And pretty soon,
+that gap gets
+
+00:32:31.110 --> 00:32:32.159
+very, very large.
+
+00:32:32.159 --> 00:32:33.150
+[INTERVIEWER] And on defense?
+
+00:32:33.150 --> 00:32:34.080
+[PAMELA MCCORDUCK] And
+on defense?
+
+00:32:34.981 --> 00:32:36.570
+Defense is a little
+trickier matter.
+
+00:32:37.620 --> 00:32:40.980
+In defense, we simply cannot
+afford to let anybody else have
+
+00:32:40.980 --> 00:32:42.690
+better technology than we have.
+
+00:32:43.920 --> 00:32:44.580
+[INTERVIEWER] Simple as that?
+
+00:32:44.580 --> 00:32:45.120
+[PAMELA MCCORDUCK] Simple
+as that.
+
+00:32:46.080 --> 00:32:47.730
+[INTERVIEWER] How do you
+think the United States is
+
+00:32:47.730 --> 00:32:49.230
+responding to that challenge?
+
+00:32:49.230 --> 00:32:52.320
+I mean, we just heard that the
+Japanese government has given
+
+00:32:52.320 --> 00:32:55.680
+sort of a national directive
+and is putting monies into it.
+
+00:32:55.710 --> 00:32:59.159
+How does the United States
+match that kind of challenge?
+
+00:33:00.030 --> 00:33:01.560
+[PAMELA MCCORDUCK] If you'd
+asked me that a few months
+
+00:33:01.560 --> 00:33:03.839
+ago, I would have had to
+be very pessimistic.
+
+00:33:04.110 --> 00:33:07.350
+I think now I can be
+guardedly optimistic.
+
+00:33:07.560 --> 00:33:10.080
+There are two major
+responses and, and
+
+00:33:10.080 --> 00:33:12.960
+several other responses,
+but the two major responses are
+
+00:33:12.960 --> 00:33:17.820
+first, something called the MCC,
+which is the Microcomputer,
+
+00:33:18.630 --> 00:33:21.990
+Microelectronics and Computer
+Cons-- Corporation.
+
+00:33:22.260 --> 00:33:26.070
+It's a consortium of
+firms, computer firms,
+
+00:33:26.550 --> 00:33:28.598
+that have got together
+and decided they can do
+
+00:33:28.598 --> 00:33:30.810
+an ICOT-like venture.
+
+00:33:31.440 --> 00:33:34.380
+They have established
+headquarters in Austin, Texas,
+
+00:33:34.740 --> 00:33:38.820
+and they have a chief in
+Admiral Bobby Inman, who's
+
+00:33:38.820 --> 00:33:42.540
+former deputy director of the
+CIA, former head of the NSA.
+
+00:33:44.112 --> 00:33:47.550
+They are very much in the
+embryonic stage right now.
+
+00:33:47.730 --> 00:33:48.960
+They are hiring people.
+
+00:33:49.080 --> 00:33:51.750
+They have very ambitious plans,
+a 50 million dollar a
+
+00:33:51.750 --> 00:33:53.190
+year budget and so on.
+
+00:33:53.580 --> 00:33:54.870
+[INTERVIEWER] Well,
+do you think that, that
+
+00:33:54.870 --> 00:33:56.490
+more needs to be done?
+
+00:33:58.752 --> 00:34:00.150
+[PAMELA MCCORDUCK]
+I'm praising plans.
+
+00:34:00.990 --> 00:34:03.360
+You saw that ICOT
+is already at work.
+
+00:34:03.420 --> 00:34:04.440
+[INTERVIEWER] That's
+the Japanese.
+
+00:34:04.440 --> 00:34:05.370
+[PAMELA MCCORDUCK] The Japanese.
+
+00:34:05.670 --> 00:34:09.270
+The Japanese made their
+plans five years ago.
+
+00:34:09.540 --> 00:34:12.090
+They put them in
+place two years ago.
+
+00:34:12.090 --> 00:34:13.980
+They are now going
+into their third year.
+
+00:34:14.760 --> 00:34:16.920
+Everything is going
+along right on track.
+
+00:34:17.310 --> 00:34:20.100
+They have sent out an
+invitation to the world to
+
+00:34:20.100 --> 00:34:24.060
+come and see their prototype
+computer next November, 1984.
+
+00:34:24.107 --> 00:34:24.960
+[INTERVIEWER] Well,
+do you think our
+
+00:34:24.960 --> 00:34:28.020
+government needs to be
+more involved than it is?
+
+00:34:28.770 --> 00:34:30.150
+[PAMELA MCCORDUCK] As it
+happens, our government
+
+00:34:30.150 --> 00:34:31.529
+has become involved.
+
+00:34:31.800 --> 00:34:35.100
+W-- within the last few weeks,
+something called the Strategic
+
+00:34:35.100 --> 00:34:37.529
+Computing Program has been
+announced by the Advanced
+
+00:34:37.529 --> 00:34:40.080
+Research Projects Agency of
+the Department of Defense,
+
+00:34:40.260 --> 00:34:43.725
+and this is a very ambitious
+program to bring exactly
+
+00:34:43.725 --> 00:34:46.800
+these kinds of machines
+into the United States
+
+00:34:46.800 --> 00:34:47.909
+in a large scale way.
+
+00:34:48.870 --> 00:34:50.365
+[INTERVIEWER] Very
+briefly, can you,
+
+00:34:50.365 --> 00:34:52.739
+you've already indicated
+a little bit in the area
+
+00:34:52.739 --> 00:34:55.641
+of defense, but what are
+the real consequences of our
+
+00:34:55.641 --> 00:34:57.750
+falling behind, if we should?
+
+00:34:59.272 --> 00:35:01.240
+[MS. MCCORMICK] We
+have just come through,
+
+00:35:01.756 --> 00:35:03.240
+I hope
+we've just come through,
+
+00:35:03.990 --> 00:35:06.690
+a recession that was very
+painful for all of us.
+
+00:35:08.218 --> 00:35:13.134
+If we do not keep up with the
+Japanese on this, we will
+
+00:35:13.134 --> 00:35:16.529
+be in a permanent recession,
+vis-a-vis them and vis-a-vis
+
+00:35:16.529 --> 00:35:19.170
+any other country that takes
+it upon themselves to do that.
+
+00:35:19.320 --> 00:35:20.810
+[HOST] All right, Ms.
+McCormick, thank you very much.
+
+00:35:20.810 --> 00:35:21.330
+[MS. MCCORMICK] Thank you.
+
+00:35:21.330 --> 00:35:21.850
+[HOST] Jim?
+
+00:35:22.560 --> 00:35:25.230
+[JIM] Again, before we go,
+the major stories on this
+
+00:35:25.230 --> 00:35:26.940
+post-Thanksgiving Friday night.
+
+00:35:26.940 --> 00:35:28.770
+There was some fresh
+tough rhetoric from the
+
+00:35:28.800 --> 00:35:30.330
+Russians on nuclear war.
+
+00:35:30.330 --> 00:35:33.480
+The Soviet deputy ambassador
+to the UN saying in New York
+
+00:35:33.810 --> 00:35:36.300
+that the deployment of new
+US missiles in Europe had
+
+00:35:36.300 --> 00:35:38.880
+tremendously increased
+the risk of nuclear war.
+
+00:35:40.529 --> 00:35:41.670
+[PRESENTER] If
+you missed it, by the way,
+
+00:35:41.670 --> 00:35:44.640
+a major court decision on
+copyrighting software came out
+
+00:35:44.640 --> 00:35:47.190
+of the US Court of Appeals in
+Philadelphia a few weeks ago.
+
+00:35:47.520 --> 00:35:50.460
+Apple had sued Franklin
+Computers for copying its
+
+00:35:50.460 --> 00:35:51.870
+operating system program.
+
+00:35:52.230 --> 00:35:53.670
+The court ruled
+that the program,
+
+00:35:53.700 --> 00:35:55.590
+even as etched on
+a silicon chip,
+
+00:35:55.650 --> 00:35:57.750
+was copyrightable,
+and so could not
+
+00:35:57.750 --> 00:35:59.760
+be copied without
+compensation to
+
+00:35:59.760 --> 00:36:00.420
+its creator.
+
+00:36:01.980 --> 00:36:04.230
+What's the best-selling
+business program these days?
+
+00:36:04.590 --> 00:36:08.040
+Lotus 1-2-3 has jumped to the
+top of the software charts.
+
+00:36:08.250 --> 00:36:10.560
+In the first six months of
+this year, Lotus sold more
+
+00:36:10.560 --> 00:36:15.029
+than $12 million worth of 1-2-3,
+and success breeds competition.
+
+00:36:15.360 --> 00:36:18.150
+About 30 software companies
+have announced plans for
+
+00:36:18.210 --> 00:36:21.810
+what they say will be
+improved versions of 1-2-3.
+
+00:36:22.950 --> 00:36:24.720
+Finally, with
+computers and software
+
+00:36:24.720 --> 00:36:27.480
+multiplying like rabbits,
+the inevitable has happened.
+
+00:36:27.660 --> 00:36:30.150
+Some ad agencies are
+thinking about placing
+
+00:36:30.150 --> 00:36:33.660
+advertisements on software
+disks or on computer networks.
+
+00:36:33.900 --> 00:36:36.300
+The Dow Jones Information
+Service says it will start
+
+00:36:36.300 --> 00:36:37.560
+doing something like this.
+
+00:36:37.620 --> 00:36:40.440
+The best guess is that
+early ads will be text only,
+
+00:36:40.620 --> 00:36:43.110
+and will promote software,
+computer magazines,
+
+00:36:43.290 --> 00:36:44.820
+and financial services.
+
+00:36:45.630 --> 00:36:48.120
+That's it for this week's
+Random Access, a capsule
+
+00:36:48.120 --> 00:36:50.010
+look at what's happening
+in the world of computing.
+
+00:36:50.250 --> 00:36:52.770
+Be sure to watch for Random
+Access following each edition
+
+00:36:53.010 --> 00:36:54.420
+of the Computer Chronicles.
+
+00:36:55.950 --> 00:36:58.740
+[ANNOUNCER] Random Access is
+made possible by a grant from
+
+00:36:58.740 --> 00:37:02.730
+Byte, the small systems journal,
+publishers of a monthly magazine
+
+00:37:02.730 --> 00:37:06.270
+on microcomputer technology
+and innovative projects in
+
+00:37:06.270 --> 00:37:07.410
+the world of computing.
+

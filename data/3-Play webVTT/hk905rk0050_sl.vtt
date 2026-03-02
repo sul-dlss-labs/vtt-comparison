@@ -1,0 +1,891 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:13.730 align:middle line:90%
+
+
+00:00:13.730 --> 00:00:16.190 align:middle line:84%
+NARRATOR: This is a display
+terminal at the Stanford
+
+00:00:16.190 --> 00:00:17.940 align:middle line:90%
+Artificial Intelligence Lab.
+
+00:00:17.940 --> 00:00:20.510 align:middle line:84%
+It consists of an
+ordinary TV monitor
+
+00:00:20.510 --> 00:00:23.240 align:middle line:84%
+made by [INAUDIBLE] and
+a special keyboard made
+
+00:00:23.240 --> 00:00:25.250 align:middle line:90%
+for Stanford by Microswitch.
+
+00:00:25.250 --> 00:00:28.400 align:middle line:84%
+The monitor is controlled by a
+data disk. television display
+
+00:00:28.400 --> 00:00:31.940 align:middle line:84%
+system, which provides
+refresh storage and character
+
+00:00:31.940 --> 00:00:35.720 align:middle line:84%
+generation for up to 32
+video channels at a time.
+
+00:00:35.720 --> 00:00:37.940 align:middle line:84%
+A video switch
+built at Stanford is
+
+00:00:37.940 --> 00:00:41.060 align:middle line:84%
+used to associate any
+of the 32 video channels
+
+00:00:41.060 --> 00:00:43.640 align:middle line:90%
+with each of 58 such terminals.
+
+00:00:43.640 --> 00:00:46.470 align:middle line:84%
+The system allows extremely
+high transfer rates.
+
+00:00:46.470 --> 00:00:53.450 align:middle line:84%
+It can rewrite a 3,360-character
+screen in 1/30 of a second.
+
+00:00:53.450 --> 00:00:56.940 align:middle line:84%
+We use an extended version
+of the ASCII character set,
+
+00:00:56.940 --> 00:00:58.520 align:middle line:84%
+with additional
+graphic characters
+
+00:00:58.520 --> 00:01:02.630 align:middle line:84%
+substituted for most of the
+ASCII control codes below 40.
+
+00:01:02.630 --> 00:01:05.340 align:middle line:84%
+The keyboards produce
+9-bit characters.
+
+00:01:05.340 --> 00:01:09.350 align:middle line:84%
+Each 7-bit ASCII code can be
+modified by either or both
+
+00:01:09.350 --> 00:01:12.090 align:middle line:84%
+of two extra bits
+[INAUDIBLE] control,
+
+00:01:12.090 --> 00:01:17.030 align:middle line:84%
+not the same as the
+ASCII Control, and meta.
+
+00:01:17.030 --> 00:01:19.430 align:middle line:84%
+Most general purpose
+sharing systems
+
+00:01:19.430 --> 00:01:23.450 align:middle line:84%
+which support displays use them
+only as simulated hard copy
+
+00:01:23.450 --> 00:01:26.390 align:middle line:84%
+terminals, providing
+little or no power
+
+00:01:26.390 --> 00:01:30.080 align:middle line:84%
+beyond that available
+to the hard copy user.
+
+00:01:30.080 --> 00:01:32.900 align:middle line:84%
+This simulated hard
+copy service is
+
+00:01:32.900 --> 00:01:36.740 align:middle line:84%
+adequate for many applications,
+and is provided in our system
+
+00:01:36.740 --> 00:01:39.793 align:middle line:84%
+as the simplest way for a
+program to use the displays.
+
+00:01:39.793 --> 00:01:42.830 align:middle line:90%
+
+
+00:01:42.830 --> 00:01:45.480 align:middle line:84%
+Even in this simple
+hard copy simulation,
+
+00:01:45.480 --> 00:01:47.810 align:middle line:84%
+though, a few frills
+are made possible
+
+00:01:47.810 --> 00:01:50.450 align:middle line:84%
+by the display
+facility, a program
+
+00:01:50.450 --> 00:01:53.450 align:middle line:84%
+can create up to 16
+separate simulated hard copy
+
+00:01:53.450 --> 00:01:57.110 align:middle line:84%
+terminals called pieces of
+paper, which can be positioned
+
+00:01:57.110 --> 00:01:58.780 align:middle line:90%
+arbitrarily on the screen.
+
+00:01:58.780 --> 00:02:02.480 align:middle line:90%
+
+
+00:02:02.480 --> 00:02:07.090 align:middle line:84%
+The program uses a UUO to select
+the current piece of paper,
+
+00:02:07.090 --> 00:02:09.810 align:middle line:84%
+which is used for echoing
+its output until another
+
+00:02:09.810 --> 00:02:11.130 align:middle line:90%
+is selected.
+
+00:02:11.130 --> 00:02:13.680 align:middle line:84%
+The hot program
+displays news stories
+
+00:02:13.680 --> 00:02:18.060 align:middle line:84%
+from two news service wires
+connected to our PDP 10.
+
+00:02:18.060 --> 00:02:20.040 align:middle line:84%
+The program simply
+copies the stories
+
+00:02:20.040 --> 00:02:23.340 align:middle line:84%
+as they arrive to one
+of two pieces of paper.
+
+00:02:23.340 --> 00:02:25.200 align:middle line:84%
+The time-sharing
+monitor automatically
+
+00:02:25.200 --> 00:02:27.970 align:middle line:84%
+handles scrolling
+for both areas.
+
+00:02:27.970 --> 00:02:30.300 align:middle line:84%
+The fast transfer
+rate of our terminals
+
+00:02:30.300 --> 00:02:32.160 align:middle line:84%
+allows this scrolling
+technique to be
+
+00:02:32.160 --> 00:02:34.620 align:middle line:84%
+used instead of the
+wraparound technique
+
+00:02:34.620 --> 00:02:38.310 align:middle line:90%
+common with slower displays.
+
+00:02:38.310 --> 00:02:41.740 align:middle line:84%
+Since programs can type
+faster than users can read,
+
+00:02:41.740 --> 00:02:43.950 align:middle line:84%
+there is an escape
+character the user
+
+00:02:43.950 --> 00:02:46.440 align:middle line:90%
+can type to hold the type out.
+
+00:02:46.440 --> 00:02:48.880 align:middle line:84%
+When the program fills
+the output buffer,
+
+00:02:48.880 --> 00:02:52.450 align:middle line:84%
+it is blocked from running until
+the user releases the hold.
+
+00:02:52.450 --> 00:02:55.620 align:middle line:84%
+The word holding displayed
+near the top of the screen
+
+00:02:55.620 --> 00:02:59.050 align:middle line:84%
+is another example of the two
+dimensional display terminal,
+
+00:02:59.050 --> 00:03:02.940 align:middle line:84%
+providing information outside
+the flow of program output
+
+00:03:02.940 --> 00:03:05.310 align:middle line:90%
+without confusion.
+
+00:03:05.310 --> 00:03:07.380 align:middle line:84%
+Perhaps the most
+important special facility
+
+00:03:07.380 --> 00:03:12.390 align:middle line:84%
+offered in piece of paper mode
+is the system line editor.
+
+00:03:12.390 --> 00:03:14.700 align:middle line:84%
+The cursor you see at
+the end of the line
+
+00:03:14.700 --> 00:03:17.490 align:middle line:84%
+can be positioned
+anywhere in the line.
+
+00:03:17.490 --> 00:03:20.140 align:middle line:84%
+The user can search for
+a particular character,
+
+00:03:20.140 --> 00:03:24.600 align:middle line:84%
+replace it with another,
+or insert new characters
+
+00:03:24.600 --> 00:03:29.550 align:middle line:84%
+using the control and meta keys
+to indicate editing commands.
+
+00:03:29.550 --> 00:03:35.160 align:middle line:84%
+In case of an error, the user
+can retrieve the last line typed
+
+00:03:35.160 --> 00:03:37.980 align:middle line:90%
+and correct it.
+
+00:03:37.980 --> 00:03:41.130 align:middle line:84%
+The line editor is an extension
+of the simple correction
+
+00:03:41.130 --> 00:03:44.410 align:middle line:84%
+facility found in most
+systems, like the [INAUDIBLE]
+
+00:03:44.410 --> 00:03:48.990 align:middle line:84%
+use of rubout to delete
+the last character.
+
+00:03:48.990 --> 00:03:51.540 align:middle line:84%
+The line editor provides a
+correction facility, which
+
+00:03:51.540 --> 00:03:53.790 align:middle line:90%
+is both powerful and uniform.
+
+00:03:53.790 --> 00:03:56.790 align:middle line:84%
+That is, any program which
+accepts input from the terminal
+
+00:03:56.790 --> 00:03:59.280 align:middle line:84%
+has this facility
+provided by the monitor
+
+00:03:59.280 --> 00:04:02.010 align:middle line:84%
+without the need for
+programming it explicitly
+
+00:04:02.010 --> 00:04:04.380 align:middle line:90%
+into each user program.
+
+00:04:04.380 --> 00:04:07.570 align:middle line:84%
+Users have only one set of
+editing commands to learn.
+
+00:04:07.570 --> 00:04:09.750 align:middle line:84%
+Instead of having to
+know each program's
+
+00:04:09.750 --> 00:04:11.580 align:middle line:90%
+idiosyncratic conventions.
+
+00:04:11.580 --> 00:04:14.800 align:middle line:84%
+Response to editing
+commands is very fast,
+
+00:04:14.800 --> 00:04:19.470 align:middle line:84%
+since the line editor runs
+at monitor interrupt level.
+
+00:04:19.470 --> 00:04:22.270 align:middle line:84%
+Two special keys,
+Escape and Break,
+
+00:04:22.270 --> 00:04:25.140 align:middle line:84%
+are used to enter special
+commands, which are carried out
+
+00:04:25.140 --> 00:04:28.620 align:middle line:84%
+immediately by the display
+keyboard scanner service routine
+
+00:04:28.620 --> 00:04:30.360 align:middle line:90%
+at interrupt level.
+
+00:04:30.360 --> 00:04:34.110 align:middle line:84%
+For example, Escape
+followed by a number and S,
+
+00:04:34.110 --> 00:04:39.480 align:middle line:84%
+shows the selected data disk
+channel or other video source.
+
+00:04:39.480 --> 00:04:41.790 align:middle line:84%
+Escape S with no
+argument returns
+
+00:04:41.790 --> 00:04:44.340 align:middle line:90%
+to the user's own channel.
+
+00:04:44.340 --> 00:04:48.510 align:middle line:84%
+Typing Escape W starts a
+dynamic information display,
+
+00:04:48.510 --> 00:04:52.450 align:middle line:84%
+called the [INAUDIBLE] line, on
+the top two lines of the screen.
+
+00:04:52.450 --> 00:04:54.540 align:middle line:84%
+The information shown
+is automatically
+
+00:04:54.540 --> 00:04:57.990 align:middle line:84%
+updated by the monitor
+every few seconds.
+
+00:04:57.990 --> 00:05:00.610 align:middle line:84%
+One line displays
+system wide information,
+
+00:05:00.610 --> 00:05:02.860 align:middle line:84%
+such as the number
+of jobs logged in,
+
+00:05:02.860 --> 00:05:05.980 align:middle line:84%
+and the other shows
+information for a specific job,
+
+00:05:05.980 --> 00:05:07.325 align:middle line:90%
+such as the job name.
+
+00:05:07.325 --> 00:05:11.350 align:middle line:90%
+
+
+00:05:11.350 --> 00:05:15.050 align:middle line:84%
+By giving a numeric argument
+with the Escape W command,
+
+00:05:15.050 --> 00:05:17.980 align:middle line:84%
+the user can see the
+[INAUDIBLE] line for a job other
+
+00:05:17.980 --> 00:05:19.010 align:middle line:90%
+than his own.
+
+00:05:19.010 --> 00:05:22.720 align:middle line:84%
+This display has proven very
+useful in program debugging.
+
+00:05:22.720 --> 00:05:24.370 align:middle line:84%
+It shows the name
+of the queue, which
+
+00:05:24.370 --> 00:05:27.550 align:middle line:84%
+the job is in, run queue,
+I/O wait, et cetera,
+
+00:05:27.550 --> 00:05:31.060 align:middle line:84%
+the job's total runtime,
+its incremental runtime
+
+00:05:31.060 --> 00:05:34.240 align:middle line:84%
+since the last user interaction,
+and the incremental number
+
+00:05:34.240 --> 00:05:37.780 align:middle line:90%
+of disk transfers.
+
+00:05:37.780 --> 00:05:41.050 align:middle line:84%
+A user whose program types
+no output for a long time
+
+00:05:41.050 --> 00:05:43.420 align:middle line:84%
+can see at a glance
+whether the program is
+
+00:05:43.420 --> 00:05:47.560 align:middle line:84%
+running, waiting for input,
+doing disk, I/O, and so on.
+
+00:05:47.560 --> 00:05:50.660 align:middle line:84%
+You can also monitor the
+quality of system response,
+
+00:05:50.660 --> 00:05:53.740 align:middle line:84%
+since the display includes
+the ratio of his runtime
+
+00:05:53.740 --> 00:05:57.430 align:middle line:84%
+to the time spent
+waiting for the system.
+
+00:05:57.430 --> 00:05:59.780 align:middle line:84%
+The terminals have a
+graphics capability,
+
+00:05:59.780 --> 00:06:03.520 align:middle line:84%
+which is used for
+applications such as picture
+
+00:06:03.520 --> 00:06:08.560 align:middle line:84%
+processing and
+typesetting font design.
+
+00:06:08.560 --> 00:06:12.140 align:middle line:84%
+However, what we want to show
+here is the display of text.
+
+00:06:12.140 --> 00:06:15.430 align:middle line:84%
+The high transfer rate is very
+useful to programs written
+
+00:06:15.430 --> 00:06:19.040 align:middle line:84%
+to take full advantage of the
+system's display capability
+
+00:06:19.040 --> 00:06:23.890 align:middle line:84%
+than the hard copy simulation
+we have seen so far.
+
+00:06:23.890 --> 00:06:26.480 align:middle line:84%
+Our system status
+display program,
+
+00:06:26.480 --> 00:06:29.740 align:middle line:84%
+who can provide a great
+deal of information
+
+00:06:29.740 --> 00:06:33.400 align:middle line:84%
+without annoying delays
+in typing out the display.
+
+00:06:33.400 --> 00:06:35.710 align:middle line:84%
+On slower terminals,
+there is a conflict
+
+00:06:35.710 --> 00:06:38.500 align:middle line:84%
+between the user's desire
+for detailed information
+
+00:06:38.500 --> 00:06:41.380 align:middle line:84%
+and his desire to
+get it over with.
+
+00:06:41.380 --> 00:06:43.510 align:middle line:84%
+Status programs
+for such terminals
+
+00:06:43.510 --> 00:06:46.630 align:middle line:84%
+must therefore implement
+a complicated syntax
+
+00:06:46.630 --> 00:06:48.920 align:middle line:84%
+to let the user
+tailor their output,
+
+00:06:48.920 --> 00:06:50.830 align:middle line:84%
+showing only the
+exact information
+
+00:06:50.830 --> 00:06:52.840 align:middle line:90%
+the user wants to see.
+
+00:06:52.840 --> 00:06:55.810 align:middle line:84%
+We can display the full range
+of job status information
+
+00:06:55.810 --> 00:06:59.320 align:middle line:90%
+and update it dynamically.
+
+00:06:59.320 --> 00:07:01.780 align:middle line:84%
+The most commonly used
+program on our system
+
+00:07:01.780 --> 00:07:08.440 align:middle line:84%
+is the display text editor,
+E. This program combines
+
+00:07:08.440 --> 00:07:12.520 align:middle line:84%
+display and paper modes in its
+use of the terminal screen.
+
+00:07:12.520 --> 00:07:14.560 align:middle line:84%
+Most of the screen
+contains a window
+
+00:07:14.560 --> 00:07:16.850 align:middle line:84%
+into the text of the
+file being edited,
+
+00:07:16.850 --> 00:07:19.270 align:middle line:90%
+and is updated in display mode.
+
+00:07:19.270 --> 00:07:22.330 align:middle line:84%
+Two lines at the top are the
+[INAUDIBLE] line area, and three
+
+00:07:22.330 --> 00:07:25.120 align:middle line:84%
+lines at the bottom are
+used in piece of paper mode
+
+00:07:25.120 --> 00:07:27.400 align:middle line:90%
+to echo user commands.
+
+00:07:27.400 --> 00:07:29.800 align:middle line:84%
+Unlike [? TECO, ?]
+our editor does not
+
+00:07:29.800 --> 00:07:32.290 align:middle line:84%
+process a string of
+commands at once.
+
+00:07:32.290 --> 00:07:36.040 align:middle line:84%
+Each character typed by the user
+has an immediate effect, which
+
+00:07:36.040 --> 00:07:37.335 align:middle line:90%
+can be seen in the display.
+
+00:07:37.335 --> 00:07:40.210 align:middle line:90%
+
+
+00:07:40.210 --> 00:07:44.230 align:middle line:84%
+The general design goal of E
+was quick and easy operation
+
+00:07:44.230 --> 00:07:46.750 align:middle line:84%
+for simple editing
+tasks, rather than
+
+00:07:46.750 --> 00:07:51.760 align:middle line:84%
+the generality and
+programmability of [? TECO. ?]
+
+00:07:51.760 --> 00:07:55.960 align:middle line:84%
+Speed considerations led to the
+choice of random access edit
+
+00:07:55.960 --> 00:07:57.700 align:middle line:90%
+in place operation.
+
+00:07:57.700 --> 00:08:00.070 align:middle line:84%
+Small modifications
+to an existing file
+
+00:08:00.070 --> 00:08:05.530 align:middle line:84%
+can be made much faster with
+E than with [? TECO ?] or SOS.
+
+00:08:05.530 --> 00:08:08.710 align:middle line:84%
+Files to be edited with E
+contain a special directory
+
+00:08:08.710 --> 00:08:11.140 align:middle line:84%
+page, cleverly
+disguised as a comment
+
+00:08:11.140 --> 00:08:13.450 align:middle line:84%
+to most of our
+language processors.
+
+00:08:13.450 --> 00:08:15.650 align:middle line:84%
+The directory tells the
+editor the record number
+
+00:08:15.650 --> 00:08:18.720 align:middle line:84%
+in the file of the beginning
+of each page of text,
+
+00:08:18.720 --> 00:08:20.990 align:middle line:84%
+so the user can quickly
+position himself
+
+00:08:20.990 --> 00:08:24.380 align:middle line:84%
+at any page selected
+either by page number
+
+00:08:24.380 --> 00:08:27.860 align:middle line:84%
+or by a search of the first
+text line of each page,
+
+00:08:27.860 --> 00:08:31.190 align:middle line:90%
+replicated in the directory.
+
+00:08:31.190 --> 00:08:33.169 align:middle line:84%
+When the user types
+a character which
+
+00:08:33.169 --> 00:08:36.919 align:middle line:84%
+indicates that he wants to
+edit the current text line,
+
+00:08:36.919 --> 00:08:39.350 align:middle line:84%
+he simply loads the
+text of that line
+
+00:08:39.350 --> 00:08:43.580 align:middle line:84%
+into the same system line editor
+used for normal terminal input.
+
+00:08:43.580 --> 00:08:47.810 align:middle line:84%
+The line editor cursors appear
+under that line on the screen.
+
+00:08:47.810 --> 00:08:51.500 align:middle line:84%
+There are UUOs to load the text
+and to position the line editor
+
+00:08:51.500 --> 00:08:53.910 align:middle line:84%
+display on any
+line of the screen.
+
+00:08:53.910 --> 00:08:57.080 align:middle line:84%
+Thus, the user sees the line
+in the same place on the screen
+
+00:08:57.080 --> 00:08:59.500 align:middle line:84%
+as it was before he
+started editing the line.
+
+00:08:59.500 --> 00:09:03.590 align:middle line:90%
+
+
+00:09:03.590 --> 00:09:07.250 align:middle line:84%
+Again, the advantages of
+this cooperation between E
+
+00:09:07.250 --> 00:09:09.990 align:middle line:84%
+and the monitor's line
+editor are, first,
+
+00:09:09.990 --> 00:09:13.340 align:middle line:84%
+that the user need not learn
+a different set of editing
+
+00:09:13.340 --> 00:09:17.280 align:middle line:84%
+commands from the ones used
+for editing normal input lines.
+
+00:09:17.280 --> 00:09:20.000 align:middle line:84%
+And second, the results
+of the editing commands
+
+00:09:20.000 --> 00:09:22.430 align:middle line:84%
+are seen very quickly
+since they are carried out
+
+00:09:22.430 --> 00:09:25.010 align:middle line:84%
+by the monitor at
+interrupt level.
+
+00:09:25.010 --> 00:09:28.370 align:middle line:84%
+The user program need not
+be scheduled or even in core
+
+00:09:28.370 --> 00:09:30.590 align:middle line:90%
+while this editing is going on.
+
+00:09:30.590 --> 00:09:33.020 align:middle line:84%
+This is a best of both
+worlds combination
+
+00:09:33.020 --> 00:09:34.970 align:middle line:84%
+of the power of
+character at a time
+
+00:09:34.970 --> 00:09:40.010 align:middle line:84%
+transfers with the efficiency
+of line at a time transfers.
+
+00:09:40.010 --> 00:09:42.590 align:middle line:84%
+A recent addition to
+our program library
+
+00:09:42.590 --> 00:09:45.120 align:middle line:90%
+is dir ed, the directory editor.
+
+00:09:45.120 --> 00:09:48.590 align:middle line:84%
+This program displays the
+contents of a user's file
+
+00:09:48.590 --> 00:09:52.370 align:middle line:84%
+directory in a format which
+mimics ease text display
+
+00:09:52.370 --> 00:09:56.090 align:middle line:84%
+and allows the user to
+examine, edit, or delete files
+
+00:09:56.090 --> 00:09:59.570 align:middle line:90%
+with E-like commands.
+
+00:09:59.570 --> 00:10:02.390 align:middle line:84%
+An example of how a
+program originally designed
+
+00:10:02.390 --> 00:10:05.390 align:middle line:84%
+for a simple hard copy
+style terminal interaction
+
+00:10:05.390 --> 00:10:08.030 align:middle line:84%
+can be improved by
+display programming
+
+00:10:08.030 --> 00:10:11.660 align:middle line:84%
+is Spell, our a spelling
+correction program.
+
+00:10:11.660 --> 00:10:15.300 align:middle line:84%
+Using the two dimensional
+screen space effectively,
+
+00:10:15.300 --> 00:10:17.660 align:middle line:84%
+Spell can maintain some
+constant information
+
+00:10:17.660 --> 00:10:19.940 align:middle line:84%
+in one area, the
+list of commands,
+
+00:10:19.940 --> 00:10:23.305 align:middle line:84%
+and dynamically display variable
+information in other areas.
+
+00:10:23.305 --> 00:10:26.030 align:middle line:90%
+
+
+00:10:26.030 --> 00:10:28.010 align:middle line:84%
+The tremendous
+benefits obtainable
+
+00:10:28.010 --> 00:10:31.130 align:middle line:84%
+from this two-dimensional
+approach to display screens
+
+00:10:31.130 --> 00:10:32.810 align:middle line:84%
+is the main lesson
+we think we have
+
+00:10:32.810 --> 00:10:35.430 align:middle line:84%
+learned from our work
+in display support.
+
+00:10:35.430 --> 00:10:38.940 align:middle line:84%
+Before, Spell was programmed to
+use the display as it does now.
+
+00:10:38.940 --> 00:10:42.200 align:middle line:84%
+For example, the list of
+command options was typed once
+
+00:10:42.200 --> 00:10:46.250 align:middle line:84%
+and not repeated unless
+the user explicitly typed
+
+00:10:46.250 --> 00:10:47.960 align:middle line:90%
+a question mark.
+
+00:10:47.960 --> 00:10:51.410 align:middle line:84%
+There was no convenient way to
+examine the program's suggested
+
+00:10:51.410 --> 00:10:52.440 align:middle line:90%
+corrections.
+
+00:10:52.440 --> 00:10:54.950 align:middle line:84%
+The black on white display
+of the misspelled word
+
+00:10:54.950 --> 00:10:56.450 align:middle line:90%
+was not used.
+
+00:10:56.450 --> 00:10:59.520 align:middle line:84%
+None of these improvements
+is earth-shaking in itself,
+
+00:10:59.520 --> 00:11:02.270 align:middle line:84%
+but a consistent awareness
+of display capabilities
+
+00:11:02.270 --> 00:11:06.020 align:middle line:84%
+has, we think, given us a
+software system much more
+
+00:11:06.020 --> 00:11:09.190 align:middle line:84%
+convenient for the user than
+it could otherwise have been.
+
+00:11:09.190 --> 00:11:12.410 align:middle line:90%
+
+
+00:11:12.410 --> 00:11:14.660 align:middle line:84%
+We see much room for
+further development
+
+00:11:14.660 --> 00:11:17.370 align:middle line:84%
+in the area of two-dimensional
+software support.
+
+00:11:17.370 --> 00:11:20.220 align:middle line:84%
+We would like to extend the
+concept of our line editor
+
+00:11:20.220 --> 00:11:23.190 align:middle line:84%
+to a two-dimensional
+screen editor, which
+
+00:11:23.190 --> 00:11:25.860 align:middle line:84%
+would provide many of
+the interline functions
+
+00:11:25.860 --> 00:11:27.480 align:middle line:90%
+available in E.
+
+00:11:27.480 --> 00:11:30.840 align:middle line:84%
+The ability to control several
+areas of a display screen
+
+00:11:30.840 --> 00:11:33.730 align:middle line:84%
+independently will become
+even more important,
+
+00:11:33.730 --> 00:11:36.540 align:middle line:84%
+as operating systems offer
+their users the power
+
+00:11:36.540 --> 00:11:40.140 align:middle line:84%
+to control several jobs at
+once from a single terminal,
+
+00:11:40.140 --> 00:11:42.750 align:middle line:84%
+so that the information
+related to each process
+
+00:11:42.750 --> 00:11:44.910 align:middle line:84%
+can be displayed in
+a way which does not
+
+00:11:44.910 --> 00:11:47.310 align:middle line:90%
+interfere with other processes.
+
+00:11:47.310 --> 00:11:49.560 align:middle line:84%
+We have begun to consider
+some of the problems
+
+00:11:49.560 --> 00:11:53.270 align:middle line:84%
+for system design
+raised by these goals.
+
+00:11:53.270 --> 00:12:22.000 align:middle line:90%

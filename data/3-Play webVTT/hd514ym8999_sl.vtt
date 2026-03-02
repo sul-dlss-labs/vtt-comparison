@@ -1,0 +1,2918 @@
+WEBVTT
+
+00:00:00.000 --> 00:01:00.137 align:middle line:90%
+
+
+00:01:00.137 --> 00:01:02.622 align:middle line:90%
+[MUSIC PLAYING]
+
+00:01:02.622 --> 00:01:21.670 align:middle line:90%
+
+
+00:01:21.670 --> 00:01:24.970 align:middle line:84%
+ANNOUNCER: Micro Focus,
+creators of visual programming
+
+00:01:24.970 --> 00:01:27.640 align:middle line:84%
+tools for software
+development, is
+
+00:01:27.640 --> 00:01:31.970 align:middle line:84%
+pleased to provide major funding
+for the computer chronicles.
+
+00:01:31.970 --> 00:01:34.956 align:middle line:84%
+The story of this
+continuing evolution.
+
+00:01:34.956 --> 00:01:43.633 align:middle line:90%
+
+
+00:01:43.633 --> 00:01:45.800 align:middle line:84%
+STEWART CHEIFET: Welcome
+to The Computer Chronicles.
+
+00:01:45.800 --> 00:01:48.530 align:middle line:84%
+I'm Stuart Cheifet and
+this is Gary Kildall.
+
+00:01:48.530 --> 00:01:51.020 align:middle line:84%
+Our subject today is
+the fifth generation,
+
+00:01:51.020 --> 00:01:52.490 align:middle line:90%
+the computers of the future.
+
+00:01:52.490 --> 00:01:55.330 align:middle line:84%
+These are sometimes known as
+expert systems or computers
+
+00:01:55.330 --> 00:01:57.200 align:middle line:84%
+dealing with artificial
+intelligence.
+
+00:01:57.200 --> 00:01:58.730 align:middle line:90%
+They're sometimes called KIPS.
+
+00:01:58.730 --> 00:02:02.320 align:middle line:84%
+K-I-P-S Knowledge Information
+Processing Systems,
+
+00:02:02.320 --> 00:02:05.470 align:middle line:84%
+or sometimes for short, just
+knowledge-based systems.
+
+00:02:05.470 --> 00:02:07.815 align:middle line:84%
+And our guest today will
+be Edward Feigenbaum.
+
+00:02:07.815 --> 00:02:09.690 align:middle line:84%
+He's one of the founding
+fathers of the field
+
+00:02:09.690 --> 00:02:12.630 align:middle line:84%
+of artificial intelligence, and
+today one of the world's leading
+
+00:02:12.630 --> 00:02:14.110 align:middle line:90%
+experts in that field.
+
+00:02:14.110 --> 00:02:17.830 align:middle line:84%
+Gary Feigenbaum calls
+it the fifth generation.
+
+00:02:17.830 --> 00:02:20.860 align:middle line:84%
+Is this just one more
+technological advance,
+
+00:02:20.860 --> 00:02:22.800 align:middle line:84%
+or does the fifth
+generation really
+
+00:02:22.800 --> 00:02:26.295 align:middle line:84%
+represent a quantum leap into
+a different kind of computing?
+
+00:02:26.295 --> 00:02:28.920 align:middle line:84%
+GARY KILDALL: Well, it certainly
+does represent a quantum leap.
+
+00:02:28.920 --> 00:02:32.280 align:middle line:84%
+The major evolutionary changes
+in hardware over the last 40
+
+00:02:32.280 --> 00:02:36.060 align:middle line:84%
+years in computers is there have
+been referred to as generations.
+
+00:02:36.060 --> 00:02:38.880 align:middle line:84%
+But the fifth generation is
+really a Japanese slogan that
+
+00:02:38.880 --> 00:02:42.000 align:middle line:84%
+underlies their effort at
+a 10-year national program
+
+00:02:42.000 --> 00:02:45.450 align:middle line:84%
+to produce what's been called
+the Knowledge Information
+
+00:02:45.450 --> 00:02:47.640 align:middle line:90%
+Processing Systems, or KIPS.
+
+00:02:47.640 --> 00:02:49.740 align:middle line:84%
+At the heart of
+these KIPS systems
+
+00:02:49.740 --> 00:02:52.728 align:middle line:84%
+are knowledge-based systems,
+knowledge-based software.
+
+00:02:52.728 --> 00:02:54.270 align:middle line:84%
+And that's a technology
+that's really
+
+00:02:54.270 --> 00:02:56.130 align:middle line:84%
+grown up in our
+own country's field
+
+00:02:56.130 --> 00:02:57.550 align:middle line:90%
+of artificial intelligence.
+
+00:02:57.550 --> 00:03:00.770 align:middle line:84%
+Today we're going to be going to
+have the knowledge-based systems
+
+00:03:00.770 --> 00:03:03.740 align:middle line:84%
+or expert systems, and also
+take a look at what threat
+
+00:03:03.740 --> 00:03:08.040 align:middle line:84%
+the fifth generation poses
+to the US computer industry.
+
+00:03:08.040 --> 00:03:10.430 align:middle line:84%
+We have a short
+segment here that
+
+00:03:10.430 --> 00:03:13.350 align:middle line:84%
+shows the use of computers
+in today's society.
+
+00:03:13.350 --> 00:03:16.440 align:middle line:84%
+This is an example
+of actually robotics,
+
+00:03:16.440 --> 00:03:19.190 align:middle line:84%
+and we'll see more advanced
+applications as our session goes
+
+00:03:19.190 --> 00:03:21.133 align:middle line:90%
+further today.
+
+00:03:21.133 --> 00:03:21.800 align:middle line:90%
+[VIDEO PLAYBACK]
+
+00:03:21.800 --> 00:03:24.540 align:middle line:84%
+- This computer tape
+librarian is a robot.
+
+00:03:24.540 --> 00:03:26.690 align:middle line:84%
+It responds to commands
+from departments
+
+00:03:26.690 --> 00:03:28.520 align:middle line:90%
+all over Stanford University.
+
+00:03:28.520 --> 00:03:31.430 align:middle line:84%
+Loading and unloading
+tape reels, storing them
+
+00:03:31.430 --> 00:03:33.450 align:middle line:90%
+in precise slots on a shelf.
+
+00:03:33.450 --> 00:03:36.500 align:middle line:84%
+It performs what would be a
+dreary and repetitive task
+
+00:03:36.500 --> 00:03:37.830 align:middle line:90%
+for a human being.
+
+00:03:37.830 --> 00:03:41.040 align:middle line:84%
+It is computer-controlled
+and it follows instructions,
+
+00:03:41.040 --> 00:03:43.460 align:middle line:90%
+but it does not make decisions.
+
+00:03:43.460 --> 00:03:46.260 align:middle line:84%
+The robot can't advise
+the operator, for example,
+
+00:03:46.260 --> 00:03:47.990 align:middle line:84%
+on the best way
+to store his tapes
+
+00:03:47.990 --> 00:03:51.030 align:middle line:84%
+or what to do if one is
+misplaced or damaged.
+
+00:03:51.030 --> 00:03:55.070 align:middle line:84%
+It performs a simple task
+the same way every time.
+
+00:03:55.070 --> 00:03:57.760 align:middle line:84%
+But suppose the machine
+could give advice
+
+00:03:57.760 --> 00:04:01.070 align:middle line:84%
+that instead of just processing
+data or answering a command,
+
+00:04:01.070 --> 00:04:04.600 align:middle line:84%
+it had enough knowledge stored
+to manipulate facts and make
+
+00:04:04.600 --> 00:04:05.660 align:middle line:90%
+a decision.
+
+00:04:05.660 --> 00:04:08.890 align:middle line:84%
+This new kind of computer,
+one that can intelligently
+
+00:04:08.890 --> 00:04:11.000 align:middle line:84%
+use the information
+stored inside it,
+
+00:04:11.000 --> 00:04:12.500 align:middle line:90%
+is now being developed.
+
+00:04:12.500 --> 00:04:14.900 align:middle line:84%
+Often referred to as
+the fifth generation,
+
+00:04:14.900 --> 00:04:17.290 align:middle line:84%
+it is the next step in
+making the machine approach
+
+00:04:17.290 --> 00:04:21.970 align:middle line:84%
+and perhaps even duplicate
+the way a human being thinks.
+
+00:04:21.970 --> 00:04:24.250 align:middle line:84%
+A hint of what we
+may soon have exists
+
+00:04:24.250 --> 00:04:27.050 align:middle line:84%
+today in what is called
+an expert system.
+
+00:04:27.050 --> 00:04:29.300 align:middle line:84%
+It requires two
+kinds of knowledge.
+
+00:04:29.300 --> 00:04:33.260 align:middle line:84%
+First, documented facts and
+second, heuristic knowledge,
+
+00:04:33.260 --> 00:04:35.710 align:middle line:84%
+or the same ability
+that a human expert
+
+00:04:35.710 --> 00:04:37.780 align:middle line:84%
+needs to make a
+good judgment based
+
+00:04:37.780 --> 00:04:40.120 align:middle line:90%
+on experience and practice.
+
+00:04:40.120 --> 00:04:43.810 align:middle line:84%
+Building this almost intangible
+talent into a computer's memory
+
+00:04:43.810 --> 00:04:46.870 align:middle line:84%
+is called knowledge
+engineering, and the country
+
+00:04:46.870 --> 00:04:48.730 align:middle line:84%
+that first masters
+that technique
+
+00:04:48.730 --> 00:04:51.530 align:middle line:84%
+will be in a unique
+global position.
+
+00:04:51.530 --> 00:04:54.667 align:middle line:84%
+The race to achieve that
+position has already begun.
+
+00:04:54.667 --> 00:04:55.250 align:middle line:90%
+[END PLAYBACK]
+
+00:04:55.250 --> 00:05:02.913 align:middle line:90%
+[MUSIC PLAYING]
+
+00:05:02.913 --> 00:05:05.580 align:middle line:84%
+STEWART CHEIFET: Our guest today
+is Edward Feigenbaum, Professor
+
+00:05:05.580 --> 00:05:07.650 align:middle line:84%
+of Computer Science
+at Stanford University
+
+00:05:07.650 --> 00:05:09.790 align:middle line:84%
+and author of the book
+The Fifth Generation.
+
+00:05:09.790 --> 00:05:13.390 align:middle line:84%
+Also joining us is Herb
+Lechner from SRI International.
+
+00:05:13.390 --> 00:05:15.330 align:middle line:84%
+Herb appears frequently
+on this program
+
+00:05:15.330 --> 00:05:17.620 align:middle line:84%
+to lend his expertise
+to the subject.
+
+00:05:17.620 --> 00:05:18.120 align:middle line:90%
+Gary.
+
+00:05:18.120 --> 00:05:19.995 align:middle line:84%
+GARY KILDALL: Well, I
+think it's a real honor
+
+00:05:19.995 --> 00:05:22.237 align:middle line:84%
+to have Ed here today to
+talk about expert systems.
+
+00:05:22.237 --> 00:05:24.070 align:middle line:84%
+If there's ever an
+expert in expert systems,
+
+00:05:24.070 --> 00:05:25.800 align:middle line:84%
+he's got to be
+sitting here today.
+
+00:05:25.800 --> 00:05:28.373 align:middle line:84%
+I think, a very
+exciting topic for me,
+
+00:05:28.373 --> 00:05:29.790 align:middle line:84%
+especially since
+it's probably one
+
+00:05:29.790 --> 00:05:33.030 align:middle line:84%
+of the most promising
+new software areas
+
+00:05:33.030 --> 00:05:34.990 align:middle line:84%
+that we are seeing coming
+up over the horizon.
+
+00:05:34.990 --> 00:05:37.050 align:middle line:84%
+Artificial intelligence seems
+to be one of those areas that's
+
+00:05:37.050 --> 00:05:37.870 align:middle line:90%
+a moving target.
+
+00:05:37.870 --> 00:05:41.050 align:middle line:84%
+Things that 10 years ago
+were topics of discussion.
+
+00:05:41.050 --> 00:05:43.860 align:middle line:84%
+AI tend to become
+practical applications.
+
+00:05:43.860 --> 00:05:45.360 align:middle line:84%
+And I think
+knowledge-based systems
+
+00:05:45.360 --> 00:05:47.317 align:middle line:84%
+tend to be in that
+category right now.
+
+00:05:47.317 --> 00:05:48.900 align:middle line:84%
+Could you give us
+an idea of basically
+
+00:05:48.900 --> 00:05:53.780 align:middle line:84%
+what knowledge-based systems
+expert systems are all about?
+
+00:05:53.780 --> 00:05:56.790 align:middle line:84%
+EDWARD FEIGENBAUM:
+The computers,
+
+00:05:56.790 --> 00:05:59.300 align:middle line:84%
+as you know are general
+symbol processing
+
+00:05:59.300 --> 00:06:03.230 align:middle line:84%
+devices capable of manipulating
+any kinds of symbols
+
+00:06:03.230 --> 00:06:05.730 align:middle line:84%
+of which numbers constitute
+one important class.
+
+00:06:05.730 --> 00:06:09.110 align:middle line:84%
+But computers are much
+more general than that.
+
+00:06:09.110 --> 00:06:13.010 align:middle line:84%
+We've known about the generality
+of computation since at least
+
+00:06:13.010 --> 00:06:17.210 align:middle line:84%
+the time of Turing in the 1930s,
+and actually I've tracked it
+
+00:06:17.210 --> 00:06:22.910 align:middle line:84%
+back to intuitions that Babbage
+had that were reported by Ada
+
+00:06:22.910 --> 00:06:26.220 align:middle line:84%
+Lovelace, after whom the ADA
+programming language is named.
+
+00:06:26.220 --> 00:06:30.920 align:middle line:84%
+In 1842, Ada Lovelace wrote
+that the analytical engine
+
+00:06:30.920 --> 00:06:34.190 align:middle line:84%
+of Babbage's
+constituted the link
+
+00:06:34.190 --> 00:06:36.620 align:middle line:84%
+between the mechanical
+world and the world
+
+00:06:36.620 --> 00:06:39.260 align:middle line:90%
+of the most abstract concepts.
+
+00:06:39.260 --> 00:06:42.440 align:middle line:84%
+That currently in the
+modern terminology
+
+00:06:42.440 --> 00:06:44.940 align:middle line:84%
+is called the physical
+symbol system hypothesis,
+
+00:06:44.940 --> 00:06:47.720 align:middle line:84%
+and is the basis for
+artificial intelligence work.
+
+00:06:47.720 --> 00:06:51.230 align:middle line:84%
+In artificial
+intelligence as a science,
+
+00:06:51.230 --> 00:06:53.620 align:middle line:84%
+we talk about the
+use of computers
+
+00:06:53.620 --> 00:06:58.130 align:middle line:84%
+to process symbolic knowledge
+using logical inference methods.
+
+00:06:58.130 --> 00:07:01.300 align:middle line:90%
+Symbolic inference methods.
+
+00:07:01.300 --> 00:07:04.960 align:middle line:84%
+In other words, we're talking
+about inference and not
+
+00:07:04.960 --> 00:07:06.980 align:middle line:84%
+calculation in the
+traditional sense.
+
+00:07:06.980 --> 00:07:08.620 align:middle line:84%
+We're talking about
+knowledge and not
+
+00:07:08.620 --> 00:07:11.560 align:middle line:84%
+numbers in the
+traditional sense.
+
+00:07:11.560 --> 00:07:14.470 align:middle line:84%
+When we talk about
+knowledge, we mean not
+
+00:07:14.470 --> 00:07:16.630 align:middle line:84%
+only the factual
+knowledge of a field which
+
+00:07:16.630 --> 00:07:20.090 align:middle line:84%
+is available in the
+open literature,
+
+00:07:20.090 --> 00:07:21.260 align:middle line:90%
+it's published in textbooks.
+
+00:07:21.260 --> 00:07:23.570 align:middle line:84%
+It's commonly agreed upon
+by experts in the field.
+
+00:07:23.570 --> 00:07:25.010 align:middle line:90%
+It's delivered in lectures.
+
+00:07:25.010 --> 00:07:27.312 align:middle line:84%
+But we're also talking about
+a much more subtle kind
+
+00:07:27.312 --> 00:07:29.020 align:middle line:84%
+of knowledge, which
+we call the heuristic
+
+00:07:29.020 --> 00:07:31.910 align:middle line:84%
+knowledge of a field, the
+experiential knowledge,
+
+00:07:31.910 --> 00:07:34.060 align:middle line:90%
+the non-rigorous knowledge.
+
+00:07:34.060 --> 00:07:36.950 align:middle line:84%
+George poly, the great
+Stanford mathematician,
+
+00:07:36.950 --> 00:07:41.140 align:middle line:84%
+in popularizing this in the
+50s, called heuristic reasoning
+
+00:07:41.140 --> 00:07:42.830 align:middle line:90%
+the art of good guessing.
+
+00:07:42.830 --> 00:07:44.410 align:middle line:84%
+And we'd like to
+invest computers
+
+00:07:44.410 --> 00:07:46.660 align:middle line:90%
+with the art of good guessing.
+
+00:07:46.660 --> 00:07:49.960 align:middle line:84%
+And the people who do that
+for practical applications
+
+00:07:49.960 --> 00:07:53.190 align:middle line:90%
+are called knowledge engineers.
+
+00:07:53.190 --> 00:07:56.320 align:middle line:84%
+They build and test
+and revise programs,
+
+00:07:56.320 --> 00:08:00.090 align:middle line:84%
+and these programs are called
+expert systems or knowledge
+
+00:08:00.090 --> 00:08:01.860 align:middle line:90%
+systems.
+
+00:08:01.860 --> 00:08:04.890 align:middle line:84%
+Usually, the goal of the
+expert system designer
+
+00:08:04.890 --> 00:08:09.270 align:middle line:84%
+is to design a program
+whose behavior will
+
+00:08:09.270 --> 00:08:13.140 align:middle line:84%
+match the behavior, or exceed
+the quality of behavior
+
+00:08:13.140 --> 00:08:17.500 align:middle line:84%
+of human professionals
+experts in a field.
+
+00:08:17.500 --> 00:08:22.530 align:middle line:84%
+Those are the programs which we
+normally call expert systems.
+
+00:08:22.530 --> 00:08:28.090 align:middle line:84%
+The expert systems work has
+been going on since about 1965,
+
+00:08:28.090 --> 00:08:30.090 align:middle line:84%
+the beginning of
+the second decade
+
+00:08:30.090 --> 00:08:34.539 align:middle line:84%
+of artificial intelligence
+research in this country.
+
+00:08:34.539 --> 00:08:37.780 align:middle line:84%
+At the time that the expert
+systems work developed,
+
+00:08:37.780 --> 00:08:39.419 align:middle line:84%
+the artificial
+intelligence field
+
+00:08:39.419 --> 00:08:43.110 align:middle line:84%
+was focusing on the
+concept of generality
+
+00:08:43.110 --> 00:08:47.020 align:middle line:84%
+as signifying intelligence, not
+performance, but generality.
+
+00:08:47.020 --> 00:08:49.050 align:middle line:84%
+The ability of a
+program to shift
+
+00:08:49.050 --> 00:08:50.960 align:middle line:84%
+its attention from
+one area to the other
+
+00:08:50.960 --> 00:08:53.450 align:middle line:90%
+easily and solve problems.
+
+00:08:53.450 --> 00:08:57.800 align:middle line:84%
+The expert systems people,
+initially at Stanford and then
+
+00:08:57.800 --> 00:09:00.230 align:middle line:84%
+later at other places,
+took the other approach
+
+00:09:00.230 --> 00:09:03.380 align:middle line:84%
+that if you wanted to
+create programs which
+
+00:09:03.380 --> 00:09:06.883 align:middle line:84%
+were very intelligent,
+which performed
+
+00:09:06.883 --> 00:09:08.300 align:middle line:84%
+at the level of
+human experts, you
+
+00:09:08.300 --> 00:09:12.440 align:middle line:84%
+had to encode a great deal
+of knowledge about a field.
+
+00:09:12.440 --> 00:09:17.540 align:middle line:84%
+The key result of 17 or 18
+years of work in this area
+
+00:09:17.540 --> 00:09:23.930 align:middle line:84%
+now is simply that
+knowledge is power.
+
+00:09:23.930 --> 00:09:27.410 align:middle line:84%
+The primary source of
+power in expert systems
+
+00:09:27.410 --> 00:09:29.460 align:middle line:84%
+is the knowledge
+that they contain,
+
+00:09:29.460 --> 00:09:32.840 align:middle line:84%
+and of only secondary importance
+is the inference procedure
+
+00:09:32.840 --> 00:09:37.100 align:middle line:84%
+that they use for drawing
+out the lines of reasoning.
+
+00:09:37.100 --> 00:09:39.920 align:middle line:84%
+This turns out to
+be true of all areas
+
+00:09:39.920 --> 00:09:42.420 align:middle line:84%
+of artificial intelligence,
+not just expert systems.
+
+00:09:42.420 --> 00:09:47.420 align:middle line:84%
+And in fact, you can see
+it in the work that goes on
+
+00:09:47.420 --> 00:09:49.738 align:middle line:84%
+in understanding
+natural language where
+
+00:09:49.738 --> 00:09:51.280 align:middle line:84%
+a great deal of
+world knowledge needs
+
+00:09:51.280 --> 00:09:56.170 align:middle line:84%
+to be present for the programs
+to disambiguate natural language
+
+00:09:56.170 --> 00:10:00.500 align:middle line:84%
+utterances, we see it also
+in the AI vision programs.
+
+00:10:00.500 --> 00:10:01.730 align:middle line:90%
+Image understanding.
+
+00:10:01.730 --> 00:10:04.210 align:middle line:84%
+It's very difficult to
+understand a picture
+
+00:10:04.210 --> 00:10:08.320 align:middle line:84%
+unless you know something
+about the world represented
+
+00:10:08.320 --> 00:10:09.103 align:middle line:90%
+in that picture.
+
+00:10:09.103 --> 00:10:11.270 align:middle line:84%
+What a river looks like,
+what a railroad looks like,
+
+00:10:11.270 --> 00:10:15.040 align:middle line:84%
+what a city looks like,
+what a cloud looks like.
+
+00:10:15.040 --> 00:10:17.080 align:middle line:84%
+All of this focus on
+knowledge has really
+
+00:10:17.080 --> 00:10:20.560 align:middle line:84%
+led to what is called the shift
+to a knowledge based paradigm
+
+00:10:20.560 --> 00:10:23.380 align:middle line:84%
+in AI, and that's probably
+the single biggest
+
+00:10:23.380 --> 00:10:27.100 align:middle line:84%
+event that's happened in the
+second and third decades of AI
+
+00:10:27.100 --> 00:10:27.740 align:middle line:90%
+work.
+
+00:10:27.740 --> 00:10:29.698 align:middle line:84%
+GARY KILDALL: So the
+context around the problem
+
+00:10:29.698 --> 00:10:33.077 align:middle line:84%
+is really the important or is
+a very important part of that.
+
+00:10:33.077 --> 00:10:34.660 align:middle line:84%
+EDWARD FEIGENBAUM:
+It's very difficult
+
+00:10:34.660 --> 00:10:38.780 align:middle line:84%
+to understand problems,
+to achieve goals,
+
+00:10:38.780 --> 00:10:40.970 align:middle line:84%
+to understand
+utterances and signals,
+
+00:10:40.970 --> 00:10:43.010 align:middle line:84%
+unless you have a great
+deal of knowledge.
+
+00:10:43.010 --> 00:10:45.560 align:middle line:84%
+GARY KILDALL: Now, if we take
+expert systems in particular,
+
+00:10:45.560 --> 00:10:47.685 align:middle line:84%
+or is it fair to say that
+this is something now
+
+00:10:47.685 --> 00:10:49.560 align:middle line:84%
+that's moving from the
+university environment
+
+00:10:49.560 --> 00:10:52.770 align:middle line:84%
+into industry, that it's
+becoming industrially acceptable
+
+00:10:52.770 --> 00:10:54.838 align:middle line:90%
+now to use expert systems?
+
+00:10:54.838 --> 00:10:56.380 align:middle line:84%
+And do you have any
+comments on that?
+
+00:10:56.380 --> 00:10:56.850 align:middle line:84%
+EDWARD FEIGENBAUM:
+Well, that's what
+
+00:10:56.850 --> 00:10:58.660 align:middle line:90%
+all the excitement is about.
+
+00:10:58.660 --> 00:11:03.720 align:middle line:84%
+We see a kind of frenetic pace
+going on newspaper articles
+
+00:11:03.720 --> 00:11:06.570 align:middle line:84%
+and TV shows and all
+that on the subject
+
+00:11:06.570 --> 00:11:10.150 align:middle line:84%
+of artificial intelligence
+is caused by that transition.
+
+00:11:10.150 --> 00:11:13.840 align:middle line:84%
+We're beginning to see the
+industrialization of AI.
+
+00:11:13.840 --> 00:11:17.610 align:middle line:84%
+We're beginning to see the kind
+of transition that took place
+
+00:11:17.610 --> 00:11:21.870 align:middle line:84%
+in the late 40s and early 50s,
+from laboratory to industry
+
+00:11:21.870 --> 00:11:23.850 align:middle line:90%
+and computing in general.
+
+00:11:23.850 --> 00:11:26.670 align:middle line:84%
+HERB LECNER: Ed, what are
+some of the applications that
+
+00:11:26.670 --> 00:11:30.030 align:middle line:84%
+have seen the light of day
+utilizing these knowledge
+
+00:11:30.030 --> 00:11:33.262 align:middle line:84%
+base and artificial
+intelligence techniques?
+
+00:11:33.262 --> 00:11:35.470 align:middle line:84%
+EDWARD FEIGENBAUM: By now
+there are hundreds of them,
+
+00:11:35.470 --> 00:11:37.770 align:middle line:90%
+so I can just skim the surface.
+
+00:11:37.770 --> 00:11:40.290 align:middle line:84%
+The granddaddy of all
+these applications
+
+00:11:40.290 --> 00:11:45.900 align:middle line:84%
+was started in 1965 at
+Stanford by Professor Lederberg
+
+00:11:45.900 --> 00:11:48.860 align:middle line:84%
+in the medical school and
+Professor Djerassi in chemistry
+
+00:11:48.860 --> 00:11:50.150 align:middle line:90%
+and myself.
+
+00:11:50.150 --> 00:11:54.960 align:middle line:84%
+That was an application
+to chemical analysis,
+
+00:11:54.960 --> 00:11:56.600 align:middle line:84%
+where data from
+physical instruments
+
+00:11:56.600 --> 00:12:00.200 align:middle line:84%
+were analyzed in terms
+of chemical structures
+
+00:12:00.200 --> 00:12:03.560 align:middle line:84%
+that may have given
+rise to that data.
+
+00:12:03.560 --> 00:12:05.310 align:middle line:84%
+A program called
+the dendral program.
+
+00:12:05.310 --> 00:12:09.320 align:middle line:84%
+So there have been several
+follow-up applications
+
+00:12:09.320 --> 00:12:14.390 align:middle line:84%
+in the area of programs to
+interpret instrument data
+
+00:12:14.390 --> 00:12:17.540 align:middle line:90%
+intelligently.
+
+00:12:17.540 --> 00:12:21.110 align:middle line:84%
+Subsequent to that, there
+were numerous applications
+
+00:12:21.110 --> 00:12:23.840 align:middle line:84%
+to diagnostic processes
+and therapeutic
+
+00:12:23.840 --> 00:12:25.320 align:middle line:90%
+advising in medicine.
+
+00:12:25.320 --> 00:12:28.370 align:middle line:84%
+For example, at
+Stanford, the mycin
+
+00:12:28.370 --> 00:12:34.340 align:middle line:84%
+program for consulting
+about infectious disease
+
+00:12:34.340 --> 00:12:36.450 align:middle line:90%
+diagnosis and therapy.
+
+00:12:36.450 --> 00:12:39.320 align:middle line:84%
+A more recent effort
+to advise clinicians
+
+00:12:39.320 --> 00:12:41.780 align:middle line:84%
+oncologists about
+the prescription
+
+00:12:41.780 --> 00:12:45.400 align:middle line:84%
+of cancer chemotherapy in the
+Stanford cancer outpatient
+
+00:12:45.400 --> 00:12:46.900 align:middle line:90%
+clinic.
+
+00:12:46.900 --> 00:12:49.450 align:middle line:84%
+Programs at the
+University of Pittsburgh
+
+00:12:49.450 --> 00:12:52.640 align:middle line:84%
+for differential diagnosis
+in internal medicine.
+
+00:12:52.640 --> 00:12:57.010 align:middle line:84%
+In fact, that's a spectacular
+program that knows a couple
+
+00:12:57.010 --> 00:13:00.260 align:middle line:84%
+100,000 things about
+internal medicine,
+
+00:13:00.260 --> 00:13:02.180 align:middle line:84%
+knows about 500
+different diseases,
+
+00:13:02.180 --> 00:13:05.060 align:middle line:84%
+3,500 different signs
+and symptoms of disease,
+
+00:13:05.060 --> 00:13:08.150 align:middle line:84%
+and does an extremely good
+job at differential diagnosis.
+
+00:13:08.150 --> 00:13:10.690 align:middle line:84%
+In addition to that,
+industries have
+
+00:13:10.690 --> 00:13:13.730 align:middle line:84%
+used expert systems for
+engineering purposes,
+
+00:13:13.730 --> 00:13:17.440 align:middle line:84%
+the configuration of
+computers from customer orders
+
+00:13:17.440 --> 00:13:21.700 align:middle line:84%
+or business equipment systems,
+the use of expert systems
+
+00:13:21.700 --> 00:13:26.410 align:middle line:84%
+for assisting in the design
+of integrated circuits.
+
+00:13:26.410 --> 00:13:31.280 align:middle line:84%
+The use of expert systems for
+diagnosing equipment failures,
+
+00:13:31.280 --> 00:13:33.065 align:middle line:84%
+for example, computer
+equipment failures.
+
+00:13:33.065 --> 00:13:35.690 align:middle line:84%
+STEWART CHEIFET: On that subject
+Ed, let me interrupt a second.
+
+00:13:35.690 --> 00:13:38.770 align:middle line:84%
+I think you have a program
+you worked on called drilling
+
+00:13:38.770 --> 00:13:41.710 align:middle line:84%
+advisor, which helps
+analyze for a geologist
+
+00:13:41.710 --> 00:13:42.627 align:middle line:90%
+a situation like that.
+
+00:13:42.627 --> 00:13:44.543 align:middle line:84%
+We're going to take a
+break for just a second,
+
+00:13:44.543 --> 00:13:46.000 align:middle line:84%
+but when we come
+back, it is going
+
+00:13:46.000 --> 00:13:48.370 align:middle line:84%
+to walk us through
+this particular expert
+
+00:13:48.370 --> 00:13:49.888 align:middle line:90%
+system called drilling advisor.
+
+00:13:49.888 --> 00:13:50.805 align:middle line:90%
+That's coming up next.
+
+00:13:50.805 --> 00:13:53.126 align:middle line:90%
+[MUSIC PLAYING]
+
+00:13:53.126 --> 00:13:59.980 align:middle line:90%
+
+
+00:13:59.980 --> 00:14:01.510 align:middle line:84%
+Ed, we want to
+try to demonstrate
+
+00:14:01.510 --> 00:14:03.603 align:middle line:84%
+how one of these expert
+systems would work.
+
+00:14:03.603 --> 00:14:05.020 align:middle line:84%
+And I know one of
+your products is
+
+00:14:05.020 --> 00:14:06.853 align:middle line:84%
+something I think you
+call drilling advisor.
+
+00:14:06.853 --> 00:14:11.260 align:middle line:84%
+Maybe you could give us a brief
+introduction to this program.
+
+00:14:11.260 --> 00:14:13.240 align:middle line:84%
+EDWARD FEIGENBAUM:
+Stuart, expert systems
+
+00:14:13.240 --> 00:14:16.700 align:middle line:84%
+are characterized by having
+extremely high value added.
+
+00:14:16.700 --> 00:14:18.770 align:middle line:84%
+In the case of the
+drilling advisor,
+
+00:14:18.770 --> 00:14:22.510 align:middle line:84%
+the value added is in terms
+of capturing, replicating
+
+00:14:22.510 --> 00:14:24.650 align:middle line:90%
+and distributing of expertise.
+
+00:14:24.650 --> 00:14:28.160 align:middle line:84%
+The Elf Aquitaine oil company,
+the French National oil company,
+
+00:14:28.160 --> 00:14:31.930 align:middle line:84%
+has a problem with regard
+to drilling of oil wells.
+
+00:14:31.930 --> 00:14:34.580 align:middle line:84%
+Drilling problems can
+be very expensive.
+
+00:14:34.580 --> 00:14:37.330 align:middle line:84%
+Elf Aquitaine has too
+few experts in the world
+
+00:14:37.330 --> 00:14:40.660 align:middle line:84%
+in order to capture and diagnose
+all the problems encountered
+
+00:14:40.660 --> 00:14:42.280 align:middle line:90%
+by the drilling teams.
+
+00:14:42.280 --> 00:14:44.210 align:middle line:84%
+These drilling
+problems can occur
+
+00:14:44.210 --> 00:14:47.340 align:middle line:84%
+on the other side of the world
+from France, for example.
+
+00:14:47.340 --> 00:14:50.810 align:middle line:84%
+And thereafter, an expert system
+that can capture the expertise
+
+00:14:50.810 --> 00:14:53.790 align:middle line:84%
+and sit it down there
+at the drill rig.
+
+00:14:53.790 --> 00:14:57.350 align:middle line:84%
+The Elf Aquitaine
+drilling advisor
+
+00:14:57.350 --> 00:15:01.130 align:middle line:84%
+was done in a collaboration with
+a Silicon Valley venture startup
+
+00:15:01.130 --> 00:15:05.750 align:middle line:84%
+firm named tech knowledge,
+that does knowledge engineering
+
+00:15:05.750 --> 00:15:07.680 align:middle line:84%
+custom systems of the
+type that you'll see.
+
+00:15:07.680 --> 00:15:08.610 align:middle line:84%
+STEWART CHEIFET: OK,
+maybe we can roll.
+
+00:15:08.610 --> 00:15:09.920 align:middle line:84%
+We have a brief
+demonstration now
+
+00:15:09.920 --> 00:15:12.628 align:middle line:84%
+for about a minute and a half of
+actually how this program works.
+
+00:15:12.628 --> 00:15:14.473 align:middle line:84%
+We can take a look
+at that right now.
+
+00:15:14.473 --> 00:15:15.140 align:middle line:90%
+[VIDEO PLAYBACK]
+
+00:15:15.140 --> 00:15:17.390 align:middle line:84%
+- One knowledge system
+currently under development
+
+00:15:17.390 --> 00:15:19.400 align:middle line:84%
+at tech knowledge,
+provides advice
+
+00:15:19.400 --> 00:15:22.400 align:middle line:84%
+on problems encountered
+while drilling oil wells.
+
+00:15:22.400 --> 00:15:26.090 align:middle line:84%
+The field version of this system
+will aid oil well drilling crews
+
+00:15:26.090 --> 00:15:29.180 align:middle line:84%
+to avoid or correct accidents
+that occur during the drilling
+
+00:15:29.180 --> 00:15:30.980 align:middle line:90%
+process.
+
+00:15:30.980 --> 00:15:35.060 align:middle line:84%
+Since an offshore oil rig may
+cost more than $100,000 per day
+
+00:15:35.060 --> 00:15:39.230 align:middle line:84%
+to operate, time and equipment
+lost due to accidents can
+
+00:15:39.230 --> 00:15:43.360 align:middle line:84%
+account for as much as 2% of the
+total cost of drilling a well
+
+00:15:43.360 --> 00:15:46.640 align:middle line:84%
+because few individuals possess
+the knowledge, experience,
+
+00:15:46.640 --> 00:15:49.880 align:middle line:84%
+and judgment to properly
+handle drilling incidents.
+
+00:15:49.880 --> 00:15:52.300 align:middle line:84%
+The availability of
+an advisor in the form
+
+00:15:52.300 --> 00:15:54.550 align:middle line:84%
+of a knowledge-based
+expert system
+
+00:15:54.550 --> 00:15:57.800 align:middle line:84%
+is expected to reduce
+lost time and equipment,
+
+00:15:57.800 --> 00:16:00.410 align:middle line:84%
+help train drilling
+crews to handle problems,
+
+00:16:00.410 --> 00:16:04.780 align:middle line:84%
+and significantly reduce the
+cost of drilling an oil well.
+
+00:16:04.780 --> 00:16:07.090 align:middle line:84%
+The knowledge drilling
+advisor prototype
+
+00:16:07.090 --> 00:16:10.700 align:middle line:84%
+is an expert in the diagnosis
+of sticking problems.
+
+00:16:10.700 --> 00:16:12.850 align:middle line:84%
+Sticking occurs when
+the surface crew
+
+00:16:12.850 --> 00:16:17.500 align:middle line:84%
+is unable to move the current
+drill string up or down.
+
+00:16:17.500 --> 00:16:19.870 align:middle line:84%
+The upper left of
+the screen is devoted
+
+00:16:19.870 --> 00:16:24.070 align:middle line:84%
+to a typed dialogue between the
+user and the knowledge system.
+
+00:16:24.070 --> 00:16:26.050 align:middle line:84%
+The entire right
+half of the screen
+
+00:16:26.050 --> 00:16:29.200 align:middle line:84%
+serves in the prototype to
+display the internal operation
+
+00:16:29.200 --> 00:16:30.730 align:middle line:90%
+of the knowledge system.
+
+00:16:30.730 --> 00:16:33.790 align:middle line:84%
+This is mostly
+used for debugging.
+
+00:16:33.790 --> 00:16:37.060 align:middle line:84%
+At the lower left of the screen,
+the current drilling environment
+
+00:16:37.060 --> 00:16:38.500 align:middle line:90%
+is diagrammed.
+
+00:16:38.500 --> 00:16:43.290 align:middle line:84%
+This includes representations
+of six major causes of sticking.
+
+00:16:43.290 --> 00:16:45.850 align:middle line:84%
+Initiating a session
+with a drilling advisor.
+
+00:16:45.850 --> 00:16:49.050 align:middle line:84%
+The user types the
+name of the well.
+
+00:16:49.050 --> 00:16:51.660 align:middle line:84%
+The system then retrieves
+from its disk storage
+
+00:16:51.660 --> 00:16:53.370 align:middle line:84%
+any information
+that had previously
+
+00:16:53.370 --> 00:16:55.740 align:middle line:84%
+been entered about
+this well, including
+
+00:16:55.740 --> 00:16:58.740 align:middle line:90%
+any problems encountered.
+
+00:16:58.740 --> 00:17:01.300 align:middle line:84%
+After determining that
+this is a vertical well,
+
+00:17:01.300 --> 00:17:03.450 align:middle line:84%
+the drilling advisor
+requests information
+
+00:17:03.450 --> 00:17:06.110 align:middle line:84%
+about relevant strata and
+formations in the well.
+
+00:17:06.110 --> 00:17:24.329 align:middle line:90%
+
+
+00:17:24.329 --> 00:17:27.930 align:middle line:84%
+Using a similar format, the
+user informs the system that
+
+00:17:27.930 --> 00:17:30.870 align:middle line:84%
+a sticking problem has occurred
+during an attempt to repair
+
+00:17:30.870 --> 00:17:34.800 align:middle line:84%
+the drill string
+at 4,000 meters.
+
+00:17:34.800 --> 00:17:37.560 align:middle line:84%
+The drilling advisor now
+focuses its attention
+
+00:17:37.560 --> 00:17:40.860 align:middle line:84%
+on the immediate problem
+designated episode one
+
+00:17:40.860 --> 00:17:42.810 align:middle line:90%
+on the screen.
+
+00:17:42.810 --> 00:17:45.660 align:middle line:84%
+First, the system requests
+information about the drilling
+
+00:17:45.660 --> 00:17:49.800 align:middle line:84%
+fluid and learns that the
+drill has ceased to rotate.
+
+00:17:49.800 --> 00:17:52.150 align:middle line:84%
+STEWART CHEIFET: OK, Ed,
+from that portion we saw.
+
+00:17:52.150 --> 00:17:54.750 align:middle line:84%
+Now, how is that knowledge
+represented in the program
+
+00:17:54.750 --> 00:17:56.583 align:middle line:84%
+and how does the program
+use that knowledge?
+
+00:17:56.583 --> 00:17:58.208 align:middle line:84%
+EDWARD FEIGENBAUM:
+The drilling advisor
+
+00:17:58.208 --> 00:18:00.010 align:middle line:84%
+is what's called a
+rule-based system,
+
+00:18:00.010 --> 00:18:03.180 align:middle line:84%
+and the knowledge is
+represented in the form of rules
+
+00:18:03.180 --> 00:18:04.775 align:middle line:90%
+which contain two sides.
+
+00:18:04.775 --> 00:18:08.010 align:middle line:90%
+An if side and a then side.
+
+00:18:08.010 --> 00:18:10.840 align:middle line:84%
+The if side contains a
+number of conditions,
+
+00:18:10.840 --> 00:18:13.920 align:middle line:84%
+which I like to think of
+as the relevancy conditions
+
+00:18:13.920 --> 00:18:15.190 align:middle line:90%
+of this piece of knowledge.
+
+00:18:15.190 --> 00:18:17.230 align:middle line:84%
+If those conditions
+are satisfied,
+
+00:18:17.230 --> 00:18:20.340 align:middle line:84%
+then that rule will be invoked
+from the knowledge base
+
+00:18:20.340 --> 00:18:22.690 align:middle line:84%
+and built into the
+line of reasoning.
+
+00:18:22.690 --> 00:18:25.050 align:middle line:84%
+The then side contains
+the conclusion
+
+00:18:25.050 --> 00:18:27.390 align:middle line:84%
+that can be drawn on the
+basis of the evidence that's
+
+00:18:27.390 --> 00:18:28.390 align:middle line:90%
+in if side.
+
+00:18:28.390 --> 00:18:30.870 align:middle line:84%
+Now, the way it's
+used is in a scheme
+
+00:18:30.870 --> 00:18:35.970 align:middle line:84%
+called goal directed backward
+chaining, in which the program
+
+00:18:35.970 --> 00:18:38.070 align:middle line:84%
+works backwards
+through the rules
+
+00:18:38.070 --> 00:18:40.930 align:middle line:84%
+from a goal to be achieved
+to some known facts,
+
+00:18:40.930 --> 00:18:43.430 align:middle line:84%
+such as were being accumulated
+from the user at the console.
+
+00:18:43.430 --> 00:18:46.055 align:middle line:84%
+STEWART CHEIFET: OK, we have a
+little bit more of the dialogue.
+
+00:18:46.055 --> 00:18:47.950 align:middle line:84%
+Let's take a look at it
+and see how it works.
+
+00:18:47.950 --> 00:18:48.617 align:middle line:90%
+[VIDEO PLAYBACK]
+
+00:18:48.617 --> 00:18:51.210 align:middle line:84%
+- Returning to the dialogue,
+the drilling advisor
+
+00:18:51.210 --> 00:18:53.770 align:middle line:84%
+is asking the user
+for the free point.
+
+00:18:53.770 --> 00:18:57.630 align:middle line:84%
+The point below which the
+drill string is not stuck.
+
+00:18:57.630 --> 00:19:01.320 align:middle line:84%
+In this case, the
+information is unknown.
+
+00:19:01.320 --> 00:19:05.350 align:middle line:84%
+The user indicates that the
+sandstone strata is permeable,
+
+00:19:05.350 --> 00:19:10.710 align:middle line:84%
+and that the specific gravity
+of the drilling fluid is 1.24.
+
+00:19:10.710 --> 00:19:13.650 align:middle line:84%
+But when the system requests
+the fluid specific gravity
+
+00:19:13.650 --> 00:19:18.180 align:middle line:84%
+of the sandstone strata,
+the user becomes confused.
+
+00:19:18.180 --> 00:19:20.880 align:middle line:84%
+While the previous questions
+indicated a sensible line
+
+00:19:20.880 --> 00:19:23.730 align:middle line:84%
+of reasoning, the user
+does not understand
+
+00:19:23.730 --> 00:19:27.300 align:middle line:84%
+the relevance of this question
+to the overall problem.
+
+00:19:27.300 --> 00:19:32.610 align:middle line:84%
+Rather than answering the
+question, the user types, why.
+
+00:19:32.610 --> 00:19:35.040 align:middle line:84%
+The drilling advisor then
+presents an explanation
+
+00:19:35.040 --> 00:19:37.050 align:middle line:84%
+of the specific reason
+that the question
+
+00:19:37.050 --> 00:19:42.030 align:middle line:84%
+is being asked to help
+determine the sticking force.
+
+00:19:42.030 --> 00:19:44.310 align:middle line:84%
+This is followed by a
+more detailed description
+
+00:19:44.310 --> 00:19:46.920 align:middle line:84%
+of the current state of
+the system's reasoning,
+
+00:19:46.920 --> 00:19:48.510 align:middle line:84%
+including the
+various factors that
+
+00:19:48.510 --> 00:19:51.185 align:middle line:84%
+must be used to calculate
+the total sticking force.
+
+00:19:51.185 --> 00:19:52.350 align:middle line:90%
+[END PLAYBACK]
+
+00:19:52.350 --> 00:19:54.390 align:middle line:84%
+STEWART CHEIFET:
+OK, Ed, this part
+
+00:19:54.390 --> 00:19:56.490 align:middle line:84%
+where the user can
+ask the computer why
+
+00:19:56.490 --> 00:19:58.390 align:middle line:90%
+that's how does that work.
+
+00:19:58.390 --> 00:20:01.750 align:middle line:84%
+That seems pretty significant
+part of an expert system?
+
+00:20:01.750 --> 00:20:03.810 align:middle line:84%
+EDWARD FEIGENBAUM: We
+regard these expert systems
+
+00:20:03.810 --> 00:20:06.875 align:middle line:84%
+as assistants to
+human professionals,
+
+00:20:06.875 --> 00:20:08.250 align:middle line:84%
+and we believe
+that they will not
+
+00:20:08.250 --> 00:20:11.100 align:middle line:84%
+be used unless they can
+explain to the human user
+
+00:20:11.100 --> 00:20:13.420 align:middle line:90%
+how they are reasoning.
+
+00:20:13.420 --> 00:20:17.040 align:middle line:84%
+So we have these
+explanation programs
+
+00:20:17.040 --> 00:20:19.440 align:middle line:84%
+as pieces of
+knowledge engineering
+
+00:20:19.440 --> 00:20:23.590 align:middle line:84%
+in the system that allow the
+system to be a transparent box.
+
+00:20:23.590 --> 00:20:25.420 align:middle line:90%
+We shun black boxes.
+
+00:20:25.420 --> 00:20:28.110 align:middle line:84%
+We like the user to be able
+to peer right through the box
+
+00:20:28.110 --> 00:20:29.920 align:middle line:84%
+and understand how
+the system is working.
+
+00:20:29.920 --> 00:20:32.100 align:middle line:84%
+Now, in this particular
+case, the program
+
+00:20:32.100 --> 00:20:34.980 align:middle line:84%
+looks back over
+the chain of rules
+
+00:20:34.980 --> 00:20:37.930 align:middle line:84%
+that have been accumulating
+due to the backward
+
+00:20:37.930 --> 00:20:41.260 align:middle line:84%
+chaining procedure,
+and then spins out
+
+00:20:41.260 --> 00:20:44.020 align:middle line:84%
+the rules that have led the
+program down to a certain point
+
+00:20:44.020 --> 00:20:45.790 align:middle line:90%
+in the consultation.
+
+00:20:45.790 --> 00:20:47.930 align:middle line:84%
+GARY KILDALL: Now, as we
+still have some time here,
+
+00:20:47.930 --> 00:20:50.097 align:middle line:84%
+I think it's worthwhile
+discussing for a few minutes
+
+00:20:50.097 --> 00:20:52.690 align:middle line:84%
+this threat that you see
+in the fifth generation
+
+00:20:52.690 --> 00:20:54.530 align:middle line:90%
+Japanese computer systems.
+
+00:20:54.530 --> 00:20:58.240 align:middle line:84%
+Can you give us some idea
+of what's going on there?
+
+00:20:58.240 --> 00:21:01.220 align:middle line:84%
+EDWARD FEIGENBAUM: The
+Japanese government,
+
+00:21:01.220 --> 00:21:04.692 align:middle line:84%
+working through the Japanese
+technology planning agency,
+
+00:21:04.692 --> 00:21:06.400 align:middle line:84%
+MITI, the Ministry of
+International Trade
+
+00:21:06.400 --> 00:21:09.500 align:middle line:84%
+and Industry, has established
+a major national project,
+
+00:21:09.500 --> 00:21:14.083 align:middle line:84%
+which they're funding at
+the level of $450 million
+
+00:21:14.083 --> 00:21:16.750 align:middle line:84%
+worth of government funding and
+an equivalent amount of industry
+
+00:21:16.750 --> 00:21:20.560 align:middle line:84%
+funding over a 10 year period,
+aimed at producing hardware
+
+00:21:20.560 --> 00:21:24.730 align:middle line:84%
+and software and applications
+in what they call the knowledge
+
+00:21:24.730 --> 00:21:27.550 align:middle line:84%
+industry applications
+similar to the one
+
+00:21:27.550 --> 00:21:30.640 align:middle line:84%
+that we've been seeing here,
+packaged expertise, knowledge
+
+00:21:30.640 --> 00:21:32.300 align:middle line:90%
+based systems of all kinds.
+
+00:21:32.300 --> 00:21:37.650 align:middle line:84%
+The Japanese overall strategy
+is a very interesting one.
+
+00:21:37.650 --> 00:21:41.050 align:middle line:84%
+They lack market share in
+the world computer market.
+
+00:21:41.050 --> 00:21:42.400 align:middle line:90%
+They'd like to have more.
+
+00:21:42.400 --> 00:21:44.670 align:middle line:84%
+It's very difficult
+to gain market share
+
+00:21:44.670 --> 00:21:46.650 align:middle line:90%
+from the world's leader, IBM.
+
+00:21:46.650 --> 00:21:48.900 align:middle line:84%
+What you have to do
+is to gain a position
+
+00:21:48.900 --> 00:21:51.340 align:middle line:84%
+in an area in which IBM
+has not been active,
+
+00:21:51.340 --> 00:21:53.410 align:middle line:84%
+and that's artificial
+intelligence.
+
+00:21:53.410 --> 00:21:57.225 align:middle line:84%
+So the Japanese want to
+get there first and fast so
+
+00:21:57.225 --> 00:21:59.100 align:middle line:84%
+that they can gain a
+good chunk of the market
+
+00:21:59.100 --> 00:22:00.910 align:middle line:90%
+before IBM wakes up.
+
+00:22:00.910 --> 00:22:02.910 align:middle line:84%
+GARY KILDALL: Are we ahead
+of the Japanese right
+
+00:22:02.910 --> 00:22:04.210 align:middle line:90%
+now in expert systems?
+
+00:22:04.210 --> 00:22:05.740 align:middle line:84%
+STEWART CHEIFET: Real quickly,
+Ed, we have just a few seconds.
+
+00:22:05.740 --> 00:22:06.580 align:middle line:84%
+EDWARD FEIGENBAUM:
+Well, I think we are.
+
+00:22:06.580 --> 00:22:08.350 align:middle line:90%
+We've been ahead for some time.
+
+00:22:08.350 --> 00:22:11.070 align:middle line:84%
+I think with a dedicated effort
+on the part of the Japanese,
+
+00:22:11.070 --> 00:22:13.320 align:middle line:84%
+we'd better move pretty fast
+if we want to stay ahead.
+
+00:22:13.320 --> 00:22:14.680 align:middle line:84%
+STEWART CHEIFET: And
+we are out of time.
+
+00:22:14.680 --> 00:22:15.610 align:middle line:90%
+I'm sorry to say.
+
+00:22:15.610 --> 00:22:17.818 align:middle line:84%
+Thank you very much for
+being with us Ed Feigenbaum
+
+00:22:17.818 --> 00:22:19.860 align:middle line:84%
+and Herb Lechner, and I
+hope you'll join us again
+
+00:22:19.860 --> 00:22:22.886 align:middle line:84%
+for another edition of
+The Computer Chronicles.
+
+00:22:22.886 --> 00:22:25.862 align:middle line:90%
+
+
+00:22:25.862 --> 00:22:28.838 align:middle line:90%
+[MUSIC PLAYING]
+
+00:22:28.838 --> 00:22:52.993 align:middle line:90%
+
+
+00:22:52.993 --> 00:22:53.660 align:middle line:90%
+[VIDEO PLAYBACK]
+
+00:22:53.660 --> 00:22:59.450 align:middle line:84%
+- Pan [INAUDIBLE] here, US could
+lose its lead unless a national
+
+00:22:59.450 --> 00:23:00.600 align:middle line:90%
+effort is mounted.
+
+00:23:00.600 --> 00:23:03.530 align:middle line:84%
+Some argue that computers could
+go the way of other industries
+
+00:23:03.530 --> 00:23:05.850 align:middle line:84%
+the US once
+dominated, like cars.
+
+00:23:05.850 --> 00:23:07.850 align:middle line:84%
+One prominent computer
+scientist says
+
+00:23:07.850 --> 00:23:10.560 align:middle line:84%
+that if the United States
+loses this competition,
+
+00:23:10.560 --> 00:23:14.030 align:middle line:84%
+the country could end up as
+the first great post-industrial
+
+00:23:14.030 --> 00:23:15.750 align:middle line:90%
+agrarian society.
+
+00:23:15.750 --> 00:23:19.340 align:middle line:84%
+One aspect of the international
+competition facing US computer
+
+00:23:19.340 --> 00:23:22.310 align:middle line:84%
+developers is the race
+to build a new generation
+
+00:23:22.310 --> 00:23:24.630 align:middle line:84%
+of so-called
+intelligent computers.
+
+00:23:24.630 --> 00:23:27.680 align:middle line:84%
+Here's a report by Russ Froese
+of the Canadian Broadcasting
+
+00:23:27.680 --> 00:23:31.100 align:middle line:84%
+corporation's
+program, The Journal.
+
+00:23:31.100 --> 00:23:34.390 align:middle line:84%
+- It's taken 40 years of
+computer science to give
+
+00:23:34.390 --> 00:23:37.660 align:middle line:84%
+a machine the human-like
+judgment needed to do something
+
+00:23:37.660 --> 00:23:40.060 align:middle line:90%
+as simple as light a match.
+
+00:23:40.060 --> 00:23:46.480 align:middle line:90%
+- 1, 2, 3, 4, 5.
+
+00:23:46.480 --> 00:23:49.600 align:middle line:84%
+- Futurists have long
+thought intelligent machines
+
+00:23:49.600 --> 00:23:52.310 align:middle line:84%
+would be created in the
+image of themselves.
+
+00:23:52.310 --> 00:23:56.860 align:middle line:84%
+Of course, this 1939 exhibit
+of a mechanical man and his dog
+
+00:23:56.860 --> 00:23:58.790 align:middle line:84%
+worked with motors
+and recordings,
+
+00:23:58.790 --> 00:24:01.723 align:middle line:84%
+but everyone thought fantasy
+would soon become reality.
+
+00:24:01.723 --> 00:24:06.640 align:middle line:90%
+
+
+00:24:06.640 --> 00:24:09.580 align:middle line:84%
+Robot Brain, that's
+what the movie newsreels
+
+00:24:09.580 --> 00:24:13.070 align:middle line:84%
+labeled ENIAC, the world's
+first real computer.
+
+00:24:13.070 --> 00:24:17.230 align:middle line:84%
+Completed in 1945, ENIAC's
+computing power came from more
+
+00:24:17.230 --> 00:24:20.590 align:middle line:90%
+than 17,000 vacuum tubes.
+
+00:24:20.590 --> 00:24:23.800 align:middle line:84%
+By the early '60s, computer
+technology had advanced
+
+00:24:23.800 --> 00:24:24.606 align:middle line:90%
+significantly.
+
+00:24:24.606 --> 00:24:27.940 align:middle line:84%
+A tape could now be used to
+store vast amounts of data
+
+00:24:27.940 --> 00:24:29.000 align:middle line:90%
+for the machine.
+
+00:24:29.000 --> 00:24:31.450 align:middle line:84%
+It was smart but
+wasn't it intelligent.
+
+00:24:31.450 --> 00:24:32.900 align:middle line:90%
+- So now it's ready to play.
+
+00:24:32.900 --> 00:24:33.900 align:middle line:90%
+You can make your move--
+
+00:24:33.900 --> 00:24:36.970 align:middle line:84%
+- In this much publicized
+test of man against machine,
+
+00:24:36.970 --> 00:24:40.170 align:middle line:84%
+an IBM computer matches
+wits with a veteran champion
+
+00:24:40.170 --> 00:24:41.500 align:middle line:90%
+of checkers from New York.
+
+00:24:41.500 --> 00:24:43.150 align:middle line:84%
+- --I just push the Start
+button, tell it to start.
+
+00:24:43.150 --> 00:24:45.730 align:middle line:84%
+- We've never played before,
+and I'm playing all these years.
+
+00:24:45.730 --> 00:24:46.230 align:middle line:90%
+[LAUGHTER]
+
+00:24:46.230 --> 00:24:47.880 align:middle line:90%
+- That's right.
+
+00:24:47.880 --> 00:24:49.780 align:middle line:90%
+So you want to play 1115?
+
+00:24:49.780 --> 00:24:52.840 align:middle line:84%
+Well, I pushed the key
+11 and 15 like that--
+
+00:24:52.840 --> 00:24:56.320 align:middle line:84%
+- There was no obvious winner in
+the early stages of the match.
+
+00:24:56.320 --> 00:24:59.790 align:middle line:84%
+The computer played by the book
+using the traditional moves
+
+00:24:59.790 --> 00:25:01.450 align:middle line:90%
+it had been programmed with.
+
+00:25:01.450 --> 00:25:03.430 align:middle line:84%
+The champion
+matched those moves,
+
+00:25:03.430 --> 00:25:05.860 align:middle line:84%
+but he was not being
+seriously tested.
+
+00:25:05.860 --> 00:25:09.510 align:middle line:84%
+Still, he made it sound like
+it was an interesting contest.
+
+00:25:09.510 --> 00:25:14.100 align:middle line:84%
+- I really am fighting hard
+to try to hit the machine.
+
+00:25:14.100 --> 00:25:16.120 align:middle line:84%
+- In the latter
+stages of the match,
+
+00:25:16.120 --> 00:25:18.450 align:middle line:84%
+however, the champ was
+not playing by the book
+
+00:25:18.450 --> 00:25:21.180 align:middle line:84%
+and the computer had no
+way of understanding moves
+
+00:25:21.180 --> 00:25:23.650 align:middle line:84%
+that were not programmed
+into its memory banks.
+
+00:25:23.650 --> 00:25:24.933 align:middle line:90%
+It started making mistakes.
+
+00:25:24.933 --> 00:25:27.870 align:middle line:90%
+
+
+00:25:27.870 --> 00:25:28.780 align:middle line:90%
+- Is that a bad move?
+
+00:25:28.780 --> 00:25:29.920 align:middle line:90%
+- I think it's very bad.
+
+00:25:29.920 --> 00:25:31.240 align:middle line:90%
+The machine will lose now.
+
+00:25:31.240 --> 00:25:31.740 align:middle line:90%
+- It will?
+
+00:25:31.740 --> 00:25:33.672 align:middle line:90%
+- I think so, yeah.
+
+00:25:33.672 --> 00:25:34.380 align:middle line:90%
+- It's spreading.
+
+00:25:34.380 --> 00:25:35.010 align:middle line:90%
+It's spreading.
+
+00:25:35.010 --> 00:25:35.750 align:middle line:90%
+It printed 7-9-3.
+
+00:25:35.750 --> 00:25:37.950 align:middle line:90%
+- The computer finally conceded.
+
+00:25:37.950 --> 00:25:40.910 align:middle line:84%
+Experiments like this one
+convinced many scientists
+
+00:25:40.910 --> 00:25:43.820 align:middle line:84%
+the computer would never be
+able to mimic the human thought
+
+00:25:43.820 --> 00:25:44.670 align:middle line:90%
+process.
+
+00:25:44.670 --> 00:25:47.710 align:middle line:84%
+But then came the discovery
+of the silicon chip.
+
+00:25:47.710 --> 00:25:51.020 align:middle line:90%
+
+
+00:25:51.020 --> 00:25:54.750 align:middle line:84%
+It opened the door to an
+explosion of new applications.
+
+00:25:54.750 --> 00:25:56.720 align:middle line:84%
+The chip brought about
+the miniaturization
+
+00:25:56.720 --> 00:25:58.830 align:middle line:90%
+of data storage and circuitry.
+
+00:25:58.830 --> 00:26:01.430 align:middle line:84%
+Today, large scale
+integrated circuits,
+
+00:26:01.430 --> 00:26:03.840 align:middle line:84%
+a quarter the size
+of a human thumbnail,
+
+00:26:03.840 --> 00:26:07.230 align:middle line:84%
+are the essential components
+in fourth generation computers.
+
+00:26:07.230 --> 00:26:11.870 align:middle line:84%
+They are able to make up to 400
+million decisions every second.
+
+00:26:11.870 --> 00:26:14.630 align:middle line:84%
+But scientists have hit
+a physical roadblock
+
+00:26:14.630 --> 00:26:17.160 align:middle line:84%
+in their efforts to
+further advance computers.
+
+00:26:17.160 --> 00:26:20.460 align:middle line:84%
+Despite their miniature size
+and massive storage ability,
+
+00:26:20.460 --> 00:26:23.610 align:middle line:84%
+these processors compute
+data sequentially.
+
+00:26:23.610 --> 00:26:25.880 align:middle line:84%
+Experts now have
+a theory they hope
+
+00:26:25.880 --> 00:26:27.360 align:middle line:90%
+will provide the breakthrough.
+
+00:26:27.360 --> 00:26:30.660 align:middle line:84%
+If they connect these
+super processors in series,
+
+00:26:30.660 --> 00:26:33.650 align:middle line:84%
+add rules of human reasoning
+to their storage banks
+
+00:26:33.650 --> 00:26:36.050 align:middle line:84%
+and allow them to work
+on different aspects
+
+00:26:36.050 --> 00:26:38.520 align:middle line:84%
+of the same problem
+at the same time,
+
+00:26:38.520 --> 00:26:40.470 align:middle line:84%
+they would have the
+speed, the storage,
+
+00:26:40.470 --> 00:26:43.850 align:middle line:84%
+and the human characteristics
+to create the fifth generation
+
+00:26:43.850 --> 00:26:47.000 align:middle line:90%
+or thinking computer.
+
+00:26:47.000 --> 00:26:53.510 align:middle line:10%
+- The emergence on the scene
+of an artifact that can reason
+
+00:26:53.510 --> 00:26:55.760 align:middle line:10%
+is truly one of the
+most significant events
+
+00:26:55.760 --> 00:26:56.550 align:middle line:10%
+in human history.
+
+00:26:56.550 --> 00:26:58.550 align:middle line:84%
+It will absolutely
+revolutionize the way
+
+00:26:58.550 --> 00:27:00.680 align:middle line:84%
+we think about
+ourselves and the way
+
+00:27:00.680 --> 00:27:02.990 align:middle line:84%
+we conduct our
+business in the world.
+
+00:27:02.990 --> 00:27:07.010 align:middle line:84%
+I believe, virtually,
+every area of human life
+
+00:27:07.010 --> 00:27:09.590 align:middle line:84%
+will be affected by the
+intelligent machine.
+
+00:27:09.590 --> 00:27:11.840 align:middle line:84%
+- All over the
+world, experts are
+
+00:27:11.840 --> 00:27:14.450 align:middle line:84%
+racing to see who will
+be the first to develop
+
+00:27:14.450 --> 00:27:17.540 align:middle line:84%
+the new hardware and software
+needed for these machines
+
+00:27:17.540 --> 00:27:20.270 align:middle line:84%
+for at stake is a
+market worth potentially
+
+00:27:20.270 --> 00:27:23.210 align:middle line:84%
+billions of dollars, and
+the country that is focusing
+
+00:27:23.210 --> 00:27:26.780 align:middle line:84%
+the most attention on fifth
+generation computers right now
+
+00:27:26.780 --> 00:27:28.140 align:middle line:90%
+is Japan.
+
+00:27:28.140 --> 00:27:31.600 align:middle line:84%
+- The computer started thinking
+about the possibility--
+
+00:27:31.600 --> 00:27:35.110 align:middle line:84%
+- The Japanese are trying to
+perfect artificial intelligence,
+
+00:27:35.110 --> 00:27:38.320 align:middle line:84%
+giving computers the
+ability to reason and learn.
+
+00:27:38.320 --> 00:27:40.920 align:middle line:84%
+They are experimenting
+with programs involving
+
+00:27:40.920 --> 00:27:42.580 align:middle line:90%
+knowledge, not numbers.
+
+00:27:42.580 --> 00:27:45.180 align:middle line:84%
+This medical system at
+the University of Tokyo
+
+00:27:45.180 --> 00:27:48.460 align:middle line:84%
+has been programmed to
+diagnose children's diseases.
+
+00:27:48.460 --> 00:27:51.150 align:middle line:84%
+A doctor merely answers
+the computer's questions
+
+00:27:51.150 --> 00:27:53.700 align:middle line:84%
+about the patient's
+symptoms, and the machine
+
+00:27:53.700 --> 00:27:56.500 align:middle line:84%
+will look for the knowledge
+and logic that applies.
+
+00:27:56.500 --> 00:27:58.320 align:middle line:84%
+It will go through
+this operation
+
+00:27:58.320 --> 00:28:01.690 align:middle line:84%
+again and again until
+it has a diagnosis.
+
+00:28:01.690 --> 00:28:05.350 align:middle line:84%
+Its creator, Dr. Hayakawa,
+says the system has promise,
+
+00:28:05.350 --> 00:28:07.630 align:middle line:84%
+but it's still a long
+way from perfection.
+
+00:28:07.630 --> 00:28:11.370 align:middle line:84%
+- If you compare with human
+being, I mean human doctors,
+
+00:28:11.370 --> 00:28:15.450 align:middle line:84%
+this is still very,
+very immature.
+
+00:28:15.450 --> 00:28:17.340 align:middle line:84%
+I don't know what is
+the good word there.
+
+00:28:17.340 --> 00:28:19.920 align:middle line:90%
+Still level is still low.
+
+00:28:19.920 --> 00:28:20.740 align:middle line:90%
+- It's very simple.
+
+00:28:20.740 --> 00:28:22.140 align:middle line:90%
+- Very simple.
+
+00:28:22.140 --> 00:28:25.200 align:middle line:84%
+- A Japanese system that
+uses much deeper reasoning
+
+00:28:25.200 --> 00:28:28.050 align:middle line:84%
+has been developed by
+Hitachi, called Athene.
+
+00:28:28.050 --> 00:28:31.290 align:middle line:10%
+It's a program that can
+translate English to Japanese,
+
+00:28:31.290 --> 00:28:34.410 align:middle line:10%
+but this is not a simple
+word-by-word translation.
+
+00:28:34.410 --> 00:28:38.750 align:middle line:84%
+Athene can transpose entire
+sentences, complete with idioms.
+
+00:28:38.750 --> 00:28:40.970 align:middle line:90%
+- Here we have the parse tree.
+
+00:28:40.970 --> 00:28:42.050 align:middle line:10%
+The system--
+
+00:28:42.050 --> 00:28:44.930 align:middle line:10%
+- It does so by parsing,
+breaking sentences down
+
+00:28:44.930 --> 00:28:46.470 align:middle line:10%
+into their component parts.
+
+00:28:46.470 --> 00:28:50.760 align:middle line:10%
+It analyzes the nouns, verbs,
+adjectives, and modifiers.
+
+00:28:50.760 --> 00:28:53.840 align:middle line:84%
+Then using reasoning
+logic, it teaches itself
+
+00:28:53.840 --> 00:28:57.060 align:middle line:84%
+what the same meaning should
+be in Japanese character.
+
+00:28:57.060 --> 00:29:00.120 align:middle line:84%
+It's an extremely advanced
+state of software.
+
+00:29:00.120 --> 00:29:03.960 align:middle line:84%
+This kind of programming is
+relatively new to the Japanese.
+
+00:29:03.960 --> 00:29:05.810 align:middle line:84%
+The Americans have
+the clear lead
+
+00:29:05.810 --> 00:29:08.610 align:middle line:84%
+in such artificial
+intelligence work right now,
+
+00:29:08.610 --> 00:29:11.360 align:middle line:84%
+but Japanese scientists
+are making major advances
+
+00:29:11.360 --> 00:29:13.320 align:middle line:90%
+in the field very quickly.
+
+00:29:13.320 --> 00:29:15.600 align:middle line:84%
+- This is what has
+the Americans worried.
+
+00:29:15.600 --> 00:29:19.950 align:middle line:84%
+I caught the Institute for new
+generation computer technology.
+
+00:29:19.950 --> 00:29:22.310 align:middle line:84%
+The people in this
+one room in Tokyo
+
+00:29:22.310 --> 00:29:25.680 align:middle line:84%
+represent Japan's best and
+brightest in the computer field.
+
+00:29:25.680 --> 00:29:28.670 align:middle line:84%
+Their goal, to develop
+in the next 10 years.
+
+00:29:28.670 --> 00:29:32.890 align:middle line:84%
+A computer that thinks and
+reasons like a human being.
+
+00:29:32.890 --> 00:29:35.080 align:middle line:84%
+The experts in this
+room do not have
+
+00:29:35.080 --> 00:29:37.640 align:middle line:84%
+to think about creating
+products for export.
+
+00:29:37.640 --> 00:29:40.700 align:middle line:84%
+Their task, clearly laid out
+by the Japanese government,
+
+00:29:40.700 --> 00:29:43.900 align:middle line:84%
+is to revolutionize computer
+hardware and software
+
+00:29:43.900 --> 00:29:46.960 align:middle line:84%
+to create the essential
+elements of the fifth generation
+
+00:29:46.960 --> 00:29:47.960 align:middle line:90%
+computer.
+
+00:29:47.960 --> 00:29:51.070 align:middle line:84%
+They have been provided
+with $450 million
+
+00:29:51.070 --> 00:29:52.850 align:middle line:90%
+to help them achieve that goal.
+
+00:29:52.850 --> 00:29:56.290 align:middle line:84%
+If Japan is the first to
+succeed in creating the thinking
+
+00:29:56.290 --> 00:29:59.530 align:middle line:84%
+machine, it could dominate
+the world's computer industry
+
+00:29:59.530 --> 00:30:01.030 align:middle line:90%
+in the 90s.
+
+00:30:01.030 --> 00:30:03.290 align:middle line:84%
+- The Japanese have
+picked the proper target.
+
+00:30:03.290 --> 00:30:05.800 align:middle line:90%
+They have an excellent strategy.
+
+00:30:05.800 --> 00:30:10.780 align:middle line:84%
+They've looked for a target that
+the American computer industry
+
+00:30:10.780 --> 00:30:17.740 align:middle line:84%
+is sluggish about, which will
+have high economic payoff
+
+00:30:17.740 --> 00:30:20.080 align:middle line:90%
+in the 1990s.
+
+00:30:20.080 --> 00:30:22.450 align:middle line:84%
+They want to move there
+rapidly, get out in front
+
+00:30:22.450 --> 00:30:24.170 align:middle line:90%
+and be there before anyone else.
+
+00:30:24.170 --> 00:30:28.710 align:middle line:84%
+The target they've picked is
+knowledge systems, what they
+
+00:30:28.710 --> 00:30:30.190 align:middle line:90%
+call the knowledge industry.
+
+00:30:30.190 --> 00:30:32.440 align:middle line:90%
+It's a great economic insight.
+
+00:30:32.440 --> 00:30:34.180 align:middle line:84%
+I believe it happens
+to be correct.
+
+00:30:34.180 --> 00:30:36.700 align:middle line:84%
+Therefore, if the Americans
+don't respond to that,
+
+00:30:36.700 --> 00:30:39.750 align:middle line:84%
+they'll be left with the
+residual data processing
+
+00:30:39.750 --> 00:30:41.610 align:middle line:90%
+industry.
+
+00:30:41.610 --> 00:30:43.410 align:middle line:84%
+- Which raises the
+obvious question
+
+00:30:43.410 --> 00:30:45.040 align:middle line:90%
+what is the US doing about it?
+
+00:30:45.040 --> 00:30:46.990 align:middle line:84%
+Charlayne Hunter-Gault
+has more on that.
+
+00:30:46.990 --> 00:30:48.000 align:middle line:90%
+Charlayne.
+
+00:30:48.000 --> 00:30:49.920 align:middle line:84%
+- Some thoughts on
+that question now
+
+00:30:49.920 --> 00:30:52.500 align:middle line:84%
+from someone who has
+chronicled the Japanese threat
+
+00:30:52.500 --> 00:30:53.650 align:middle line:90%
+in a recent book.
+
+00:30:53.650 --> 00:30:57.300 align:middle line:84%
+She is Pamela McCORDUCK who
+co-authored The Fifth Generation
+
+00:30:57.300 --> 00:31:00.360 align:middle line:84%
+with Professor Feigenbaum,
+one of the experts we just
+
+00:31:00.360 --> 00:31:01.440 align:middle line:90%
+saw on the tape.
+
+00:31:01.440 --> 00:31:04.450 align:middle line:84%
+Ms. McCORDUCK a lecturer
+at Columbia University,
+
+00:31:04.450 --> 00:31:08.820 align:middle line:84%
+has followed the history of
+thinking computers for 23 years.
+
+00:31:08.820 --> 00:31:11.100 align:middle line:84%
+Ms. McCORDUCK, why
+should the United States
+
+00:31:11.100 --> 00:31:13.290 align:middle line:84%
+be concerned about
+the Japanese threat
+
+00:31:13.290 --> 00:31:16.320 align:middle line:84%
+to take over the
+computer industry?
+
+00:31:16.320 --> 00:31:20.260 align:middle line:84%
+- We can't think of it as taking
+over the computer industry.
+
+00:31:20.260 --> 00:31:21.610 align:middle line:90%
+That would be bad enough.
+
+00:31:21.610 --> 00:31:25.440 align:middle line:84%
+Computing is an $88 billion
+a-year-industry in this country.
+
+00:31:25.440 --> 00:31:28.190 align:middle line:84%
+But computing is
+the technology that
+
+00:31:28.190 --> 00:31:30.810 align:middle line:90%
+drives all other technologies.
+
+00:31:30.810 --> 00:31:34.190 align:middle line:84%
+Who has the best computers,
+will have the best decision
+
+00:31:34.190 --> 00:31:37.980 align:middle line:84%
+systems, the best design,
+the best manufacturing,
+
+00:31:37.980 --> 00:31:39.592 align:middle line:90%
+and so on down the line.
+
+00:31:39.592 --> 00:31:41.550 align:middle line:84%
+- But what difference
+does it make who's first.
+
+00:31:41.550 --> 00:31:44.850 align:middle line:84%
+I mean, aren't there enough
+microchips to go around?
+
+00:31:44.850 --> 00:31:47.430 align:middle line:84%
+- Oh, there's certainly enough
+microchips to go around.
+
+00:31:47.430 --> 00:31:52.190 align:middle line:84%
+What matters about being
+first is the economic leg-up
+
+00:31:52.190 --> 00:31:55.680 align:middle line:84%
+one has and the
+defense implications.
+
+00:31:55.680 --> 00:31:57.210 align:middle line:90%
+And those are very important.
+
+00:31:57.210 --> 00:32:00.650 align:middle line:84%
+- Can you give me a couple
+of specifics on that?
+
+00:32:00.650 --> 00:32:05.610 align:middle line:84%
+- We know with the primitive
+expert systems that we have now,
+
+00:32:05.610 --> 00:32:09.030 align:middle line:84%
+expert systems being
+these thinking machines,
+
+00:32:09.030 --> 00:32:12.890 align:middle line:84%
+as you saw in the film,
+that have expertise codified
+
+00:32:12.890 --> 00:32:18.020 align:middle line:84%
+into them, we know that they
+can make big, big differences
+
+00:32:18.020 --> 00:32:23.050 align:middle line:84%
+if they are applied in certain
+economic fields, such as helping
+
+00:32:23.050 --> 00:32:24.350 align:middle line:90%
+to drill an oil well.
+
+00:32:24.350 --> 00:32:28.030 align:middle line:84%
+Well, the company that is saving
+millions and millions of dollars
+
+00:32:28.030 --> 00:32:29.390 align:middle line:90%
+over its competition.
+
+00:32:29.390 --> 00:32:32.210 align:middle line:84%
+And pretty soon that gap
+gets very, very large.
+
+00:32:32.210 --> 00:32:33.130 align:middle line:90%
+- And on defense.
+
+00:32:33.130 --> 00:32:34.690 align:middle line:90%
+- And on defense.
+
+00:32:34.690 --> 00:32:37.300 align:middle line:84%
+Defense is a little
+trickier matter.
+
+00:32:37.300 --> 00:32:40.930 align:middle line:84%
+In defense, we simply cannot
+afford to let anybody else have
+
+00:32:40.930 --> 00:32:43.922 align:middle line:90%
+better technology than we have.
+
+00:32:43.922 --> 00:32:44.630 align:middle line:90%
+- Simple as that.
+
+00:32:44.630 --> 00:32:45.820 align:middle line:90%
+- Simple as that.
+
+00:32:45.820 --> 00:32:47.710 align:middle line:84%
+- How do you think
+the United States is
+
+00:32:47.710 --> 00:32:49.227 align:middle line:90%
+responding to that challenge.
+
+00:32:49.227 --> 00:32:51.310 align:middle line:84%
+I mean, we just heard that
+the Japanese government
+
+00:32:51.310 --> 00:32:55.760 align:middle line:84%
+has given a national directive
+and is putting monies into it.
+
+00:32:55.760 --> 00:32:59.770 align:middle line:84%
+How is the United States
+matched that challenge?
+
+00:32:59.770 --> 00:33:01.910 align:middle line:84%
+- If you'd asked me
+that a few months ago,
+
+00:33:01.910 --> 00:33:04.040 align:middle line:84%
+I would have had to
+be very pessimistic.
+
+00:33:04.040 --> 00:33:07.490 align:middle line:84%
+I think now I can be
+guardedly optimistic.
+
+00:33:07.490 --> 00:33:11.300 align:middle line:84%
+There are two major responses
+and several other responses,
+
+00:33:11.300 --> 00:33:13.910 align:middle line:84%
+but the two major
+responses are first,
+
+00:33:13.910 --> 00:33:19.600 align:middle line:84%
+something called the MCC,
+which is the Microelectronics
+
+00:33:19.600 --> 00:33:22.180 align:middle line:90%
+and Computer Corporation.
+
+00:33:22.180 --> 00:33:26.280 align:middle line:84%
+It's a consortium of
+firms, computer firms,
+
+00:33:26.280 --> 00:33:28.620 align:middle line:84%
+that have got together
+and decided they can do
+
+00:33:28.620 --> 00:33:31.210 align:middle line:90%
+an [? ICOT-like ?] venture.
+
+00:33:31.210 --> 00:33:34.510 align:middle line:84%
+They have established
+headquarters in Austin, Texas,
+
+00:33:34.510 --> 00:33:38.790 align:middle line:84%
+and they have a chief in
+Admiral Bobby Inman, who's
+
+00:33:38.790 --> 00:33:43.860 align:middle line:84%
+a former deputy director of the
+CIA, former head of the NSA.
+
+00:33:43.860 --> 00:33:47.680 align:middle line:84%
+They are very much in the
+embryonic stage right now.
+
+00:33:47.680 --> 00:33:49.060 align:middle line:90%
+They're hiring people.
+
+00:33:49.060 --> 00:33:52.470 align:middle line:84%
+They have very ambitious plans,
+a $50 million a-year-budget
+
+00:33:52.470 --> 00:33:53.410 align:middle line:90%
+and so on.
+
+00:33:53.410 --> 00:33:58.500 align:middle line:84%
+- Well, do you think that
+more needs to be done?
+
+00:33:58.500 --> 00:34:00.660 align:middle line:90%
+- I'm praising plans.
+
+00:34:00.660 --> 00:34:03.490 align:middle line:84%
+You saw that [? ICOT ?]
+is already at work.
+
+00:34:03.490 --> 00:34:04.480 align:middle line:90%
+- That's the Japanese.
+
+00:34:04.480 --> 00:34:05.500 align:middle line:90%
+- The Japanese.
+
+00:34:05.500 --> 00:34:09.429 align:middle line:84%
+The Japanese made their
+plans five years ago.
+
+00:34:09.429 --> 00:34:12.159 align:middle line:84%
+They put them in
+place two years ago.
+
+00:34:12.159 --> 00:34:14.409 align:middle line:84%
+They are now going
+into their third year.
+
+00:34:14.409 --> 00:34:17.139 align:middle line:84%
+Everything is going
+along right on track.
+
+00:34:17.139 --> 00:34:19.889 align:middle line:84%
+They have sent out an
+invitation to the world
+
+00:34:19.889 --> 00:34:24.179 align:middle line:84%
+to come and see their prototype
+computer next November 1984.
+
+00:34:24.179 --> 00:34:26.210 align:middle line:84%
+- Well, do you think
+our government needs
+
+00:34:26.210 --> 00:34:28.460 align:middle line:90%
+to be more involved than it is?
+
+00:34:28.460 --> 00:34:31.940 align:middle line:84%
+- As it happens, our
+government has become involved.
+
+00:34:31.940 --> 00:34:34.190 align:middle line:84%
+Within the last few
+weeks, something
+
+00:34:34.190 --> 00:34:36.770 align:middle line:84%
+called the strategic computing
+program has been announced
+
+00:34:36.770 --> 00:34:38.300 align:middle line:84%
+by the Advanced
+Research Projects
+
+00:34:38.300 --> 00:34:40.170 align:middle line:84%
+Agency of the
+Department of Defense,
+
+00:34:40.170 --> 00:34:42.080 align:middle line:84%
+and this is a very
+ambitious program
+
+00:34:42.080 --> 00:34:46.699 align:middle line:84%
+to bring exactly these kinds of
+machines into the United States
+
+00:34:46.699 --> 00:34:48.560 align:middle line:90%
+in a large scale way.
+
+00:34:48.560 --> 00:34:52.070 align:middle line:84%
+- Very briefly, can you-- you've
+already indicated a little bit
+
+00:34:52.070 --> 00:34:55.340 align:middle line:84%
+in the area of defense, but
+what are the real consequences
+
+00:34:55.340 --> 00:34:59.030 align:middle line:84%
+of our falling
+behind, if we should?
+
+00:34:59.030 --> 00:35:01.620 align:middle line:90%
+- We have just come through.
+
+00:35:01.620 --> 00:35:05.040 align:middle line:84%
+I hope we've just come
+through a recession.
+
+00:35:05.040 --> 00:35:08.000 align:middle line:84%
+That was very painful
+for all of us.
+
+00:35:08.000 --> 00:35:12.810 align:middle line:84%
+If we do not keep up with
+the Japanese on this,
+
+00:35:12.810 --> 00:35:15.890 align:middle line:84%
+we will be in a permanent
+recession vis a vis them
+
+00:35:15.890 --> 00:35:18.680 align:middle line:84%
+and vis a vis any other country
+that takes it upon themselves
+
+00:35:18.680 --> 00:35:19.320 align:middle line:90%
+to do that.
+
+00:35:19.320 --> 00:35:20.960 align:middle line:84%
+- All right, Ms. McCORDUCK
+thank you very much.
+
+00:35:20.960 --> 00:35:21.460 align:middle line:90%
+- Thank you.
+
+00:35:21.460 --> 00:35:22.330 align:middle line:90%
+- Jim.
+
+00:35:22.330 --> 00:35:23.930 align:middle line:90%
+- Again, before we go.
+
+00:35:23.930 --> 00:35:26.530 align:middle line:84%
+The major stories on this
+post-thanksgiving Friday
+
+00:35:26.530 --> 00:35:29.200 align:middle line:84%
+night, there was some fresh,
+tough rhetoric from the Russians
+
+00:35:29.200 --> 00:35:30.410 align:middle line:90%
+on nuclear war.
+
+00:35:30.410 --> 00:35:33.580 align:middle line:84%
+The Soviet deputy ambassador
+to the UN saying in New York
+
+00:35:33.580 --> 00:35:36.100 align:middle line:84%
+that the deployment of
+new US missiles in Europe
+
+00:35:36.100 --> 00:35:40.180 align:middle line:84%
+had tremendously increased
+the risk of nuclear war.
+
+00:35:40.180 --> 00:35:42.820 align:middle line:84%
+- If you missed it, by the
+way, a major court decision
+
+00:35:42.820 --> 00:35:45.700 align:middle line:84%
+on copyrighting software came
+out of the US court of Appeals
+
+00:35:45.700 --> 00:35:47.390 align:middle line:90%
+in Philadelphia a few weeks ago.
+
+00:35:47.390 --> 00:35:49.330 align:middle line:84%
+Apple had sued
+Franklin computers
+
+00:35:49.330 --> 00:35:52.130 align:middle line:84%
+for copying its
+operating system program.
+
+00:35:52.130 --> 00:35:54.580 align:middle line:84%
+The court ruled that the
+program, even as etched
+
+00:35:54.580 --> 00:35:56.800 align:middle line:84%
+on a silicon chip,
+was copyrightable
+
+00:35:56.800 --> 00:35:59.530 align:middle line:84%
+and so could not be copied
+without compensation
+
+00:35:59.530 --> 00:36:01.720 align:middle line:90%
+to its creator.
+
+00:36:01.720 --> 00:36:04.460 align:middle line:84%
+What's the best selling
+business program these days?
+
+00:36:04.460 --> 00:36:08.080 align:middle line:84%
+Lotus 1 2, 3 has jumped to the
+top of the software charts.
+
+00:36:08.080 --> 00:36:09.860 align:middle line:84%
+In the first six
+months of this year,
+
+00:36:09.860 --> 00:36:13.190 align:middle line:84%
+Lotus sold more than $12
+million worth of 1, 2, 3,
+
+00:36:13.190 --> 00:36:15.260 align:middle line:90%
+and success breeds competition.
+
+00:36:15.260 --> 00:36:17.860 align:middle line:84%
+About 30 software companies
+have announced plans
+
+00:36:17.860 --> 00:36:22.620 align:middle line:84%
+for what they say will be
+improved versions of 1, 2, 3.
+
+00:36:22.620 --> 00:36:24.690 align:middle line:84%
+Finally, with
+computers and software
+
+00:36:24.690 --> 00:36:27.580 align:middle line:84%
+multiplying like rabbits,
+the inevitable has happened.
+
+00:36:27.580 --> 00:36:30.810 align:middle line:84%
+Some ad agencies are thinking
+about placing advertisements
+
+00:36:30.810 --> 00:36:33.820 align:middle line:84%
+on software disks or
+on computer networks.
+
+00:36:33.820 --> 00:36:35.400 align:middle line:84%
+The Dow Jones
+Information Service
+
+00:36:35.400 --> 00:36:37.600 align:middle line:84%
+says it will start doing
+something like this.
+
+00:36:37.600 --> 00:36:40.440 align:middle line:84%
+The best guess is that
+early ads will be text only
+
+00:36:40.440 --> 00:36:43.080 align:middle line:84%
+and will promote software,
+computer magazines
+
+00:36:43.080 --> 00:36:45.270 align:middle line:90%
+and financial services.
+
+00:36:45.270 --> 00:36:47.483 align:middle line:84%
+That's it for this
+week's random access.
+
+00:36:47.483 --> 00:36:48.900 align:middle line:84%
+A capsule look at
+what's happening
+
+00:36:48.900 --> 00:36:49.983 align:middle line:90%
+in the world of computing.
+
+00:36:49.983 --> 00:36:52.830 align:middle line:84%
+Be sure to watch for random
+access following each edition
+
+00:36:52.830 --> 00:36:55.897 align:middle line:90%
+of The Computer Chronicles.
+
+00:36:55.897 --> 00:36:59.130 align:middle line:84%
+- Random access is made
+possible by a grant from Byte,
+
+00:36:59.130 --> 00:37:02.670 align:middle line:84%
+the small systems journal,
+publishers of a monthly magazine
+
+00:37:02.670 --> 00:37:05.940 align:middle line:84%
+on microcomputer technology
+and innovative projects
+
+00:37:05.940 --> 00:37:07.170 align:middle line:90%
+in the world of computing.
+
+00:37:07.170 --> 00:37:09.920 align:middle line:90%
+[END PLAYBACK]
+
+00:37:09.920 --> 00:37:18.000 align:middle line:90%

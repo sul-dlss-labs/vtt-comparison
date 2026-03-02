@@ -1,0 +1,761 @@
+WEBVTT
+
+00:13.280 --> 00:15.980
+This is a display terminal at the Stanford
+
+00:15.980 --> 00:18.500
+Artificial Intelligence Lab. It consists
+
+00:18.500 --> 00:21.340
+of an ordinary TV monitor made by Miratel
+
+00:21.340 --> 00:23.660
+and a special keyboard made for Stanford
+
+00:23.660 --> 00:26.220
+by MicroSwitch. The monitor is controlled
+
+00:26.220 --> 00:28.620
+by a data disk television display system,
+
+00:28.820 --> 00:31.400
+which provides refresh storage and
+
+00:31.400 --> 00:33.760
+character generation for up to 32 video
+
+00:33.760 --> 00:36.620
+channels at a time. A video switch built
+
+00:36.620 --> 00:39.380
+at Stanford is used to associate any of
+
+00:39.380 --> 00:42.400
+the 32 video channels with each of 58 such
+
+00:42.400 --> 00:44.900
+terminals. The system allows extremely
+
+00:44.900 --> 00:47.420
+high transfer rates. It can rewrite a 3
+
+00:47.420 --> 00:50.940
+,360 character screen in 1 40th of a
+
+00:50.940 --> 00:55.400
+second. We use an extended version of the
+
+00:55.400 --> 00:57.440
+ASCII character set with additional
+
+00:57.440 --> 00:59.740
+graphic characters substituted for most of
+
+00:59.740 --> 01:03.020
+the ASCII control codes below 40. The
+
+01:03.020 --> 01:05.820
+keyboards produce 9-bit characters. Each 7
+
+01:05.820 --> 01:08.540
+-bit ASCII code can be modified by either
+
+01:08.540 --> 01:11.520
+or both of two extra bits, called control
+
+01:11.520 --> 01:14.500
+and meta.
+
+01:16.300 --> 01:19.000
+Most general purpose time sharing systems
+
+01:19.000 --> 01:22.200
+which support displays use them only as
+
+01:22.200 --> 01:24.760
+simulated hard copy terminals, providing
+
+01:24.760 --> 01:27.400
+little or no power beyond that available
+
+01:27.400 --> 01:31.360
+to the hard copy user. This simulated hard
+
+01:31.360 --> 01:33.560
+copy service is adequate for many
+
+01:33.560 --> 01:36.520
+applications and is provided in our system
+
+01:36.520 --> 01:39.200
+as the simplest way for a program to use
+
+01:39.200 --> 01:43.660
+the displays. displays. Even in this
+
+01:43.660 --> 01:46.540
+simple hard copy simulation though, a few
+
+01:46.540 --> 01:48.320
+frills are made possible by the display
+
+01:48.320 --> 01:51.560
+facility. A program can create up to 16
+
+01:51.560 --> 01:53.780
+separate simulated hard copy terminals
+
+01:54.280 --> 01:56.580
+called pieces of paper which can be
+
+01:56.580 --> 01:58.560
+positioned arbitrarily on the screen.
+
+02:02.200 --> 02:05.700
+The program uses a UUO to select the
+
+02:05.700 --> 02:07.820
+current piece of paper which is used for
+
+02:07.820 --> 02:09.840
+echoing at output until until another is
+
+02:09.840 --> 02:13.020
+selected. The HOT program displays news
+
+02:13.020 --> 02:15.320
+stories from two news service wires
+
+02:15.320 --> 02:18.520
+connected to our PDP-10. The program
+
+02:18.520 --> 02:20.680
+simply copies the stories as they arrive
+
+02:20.680 --> 02:23.720
+to one of two pieces of paper. The time
+
+02:23.720 --> 02:25.540
+sharing monitor automatically handles
+
+02:25.540 --> 02:28.520
+scrolling for both areas. The fast
+
+02:28.520 --> 02:30.940
+transfer rate of our terminals allows this
+
+02:30.940 --> 02:33.380
+scrolling technique to be used instead of
+
+02:33.380 --> 02:35.400
+the wrap-around technique common with
+
+02:35.400 --> 02:39.000
+slower displays. displays. Since programs
+
+02:39.000 --> 02:42.060
+can type faster than users can read, there
+
+02:42.060 --> 02:44.360
+is an escape character the user can type
+
+02:44.360 --> 02:47.220
+to hold the type out. When the program
+
+02:47.220 --> 02:49.440
+fills the output buffer, it is blocked
+
+02:49.440 --> 02:51.620
+from running until the user releases the
+
+02:51.620 --> 02:54.460
+hold. The word holding, displayed near the
+
+02:54.460 --> 02:56.920
+top of the screen, is another example of
+
+02:56.920 --> 02:58.500
+the two-dimensional display terminal
+
+02:58.500 --> 03:00.560
+providing providing information outside
+
+03:00.560 --> 03:03.320
+the flow of program output without
+
+03:03.320 --> 03:06.340
+confusion. Perhaps the most important
+
+03:06.340 --> 03:08.460
+special facility offered in piece-of-paper
+
+03:08.460 --> 03:12.900
+mode is the system line editor. The cursor
+
+03:12.900 --> 03:15.100
+you see at the end of the line can be
+
+03:15.100 --> 03:17.760
+positioned anywhere in the line. The user
+
+03:17.760 --> 03:19.480
+can search for a particular character,
+
+03:19.780 --> 03:22.780
+replace it with another, or insert new
+
+03:22.780 --> 03:25.960
+characters, using the control and meta
+
+03:25.960 --> 03:29.800
+keys to indicate editing commands. In case
+
+03:29.800 --> 03:34.060
+of an error, the user can retrieve the
+
+03:34.060 --> 03:38.600
+last line typed and correct it. The line
+
+03:38.600 --> 03:40.520
+editor is an extension of the simple
+
+03:40.520 --> 03:42.720
+correction facility found in most systems,
+
+03:42.920 --> 03:45.840
+like the Topps 10 use of rubout to delete
+
+03:45.840 --> 03:49.560
+the last character. The line editor
+
+03:49.560 --> 03:51.580
+provides a correction facility which is
+
+03:51.580 --> 03:54.420
+both powerful and uniform. That is, any
+
+03:54.420 --> 03:56.260
+program which accepts input from the
+
+03:56.260 --> 03:58.540
+terminal has this facility provided by the
+
+03:58.540 --> 04:00.680
+monitor, without the need for programming
+
+04:00.680 --> 04:03.160
+it explicitly into each user program.
+
+04:03.840 --> 04:05.920
+Users have only one set of editing
+
+04:05.920 --> 04:08.420
+commands to learn, instead of having to
+
+04:08.420 --> 04:10.440
+know each program's idiosyncratic
+
+04:10.440 --> 04:13.280
+conventions. Response to editing commands
+
+04:13.280 --> 04:16.060
+is very fast, since the line editor runs
+
+04:16.060 --> 04:19.920
+at monitor interrupt level. Two special
+
+04:19.920 --> 04:23.320
+keys, escape and break, are used to enter
+
+04:23.320 --> 04:25.020
+special commands which are carried out
+
+04:25.020 --> 04:26.980
+immediately by the display keyboard
+
+04:26.980 --> 04:29.160
+scanner service routine at interrupt
+
+04:29.160 --> 04:32.920
+level. For example, ESC, followed by a
+
+04:32.920 --> 04:35.700
+number and S, shows the selected data disk
+
+04:35.700 --> 04:40.180
+channel, or other video source. ESC with
+
+04:40.180 --> 04:42.480
+no argument returns to the user's own
+
+04:42.480 --> 04:47.020
+channel. Typing ESC starts a dynamic
+
+04:47.020 --> 04:49.400
+information display, called the Who Line,
+
+04:49.700 --> 04:52.620
+on the top two lines of the screen. The
+
+04:52.620 --> 04:54.760
+information shown is automatically updated
+
+04:54.760 --> 04:58.380
+by the monitor every few seconds. One line
+
+04:58.380 --> 05:01.040
+displays system-wide information, such as
+
+05:01.040 --> 05:03.200
+the number of jobs logged in, and the
+
+05:03.200 --> 05:05.000
+other shows information for a specific
+
+05:05.000 --> 05:07.080
+job, such as the job name.
+
+05:11.040 --> 05:13.380
+By giving a numeric argument with the
+
+05:13.380 --> 05:16.260
+ESCAPE W command, the user can see the WHO
+
+05:16.260 --> 05:19.200
+line for a job other than his own. This
+
+05:19.200 --> 05:21.460
+display has proven very useful in program
+
+05:21.460 --> 05:23.900
+debugging. It shows the name of the queue
+
+05:23.900 --> 05:26.300
+which the job is in, run queue, I-O
+
+05:26.300 --> 05:29.080
+-weight, etc. The job's total run time,
+
+05:29.320 --> 05:31.620
+its incremental run time since the last
+
+05:31.620 --> 05:33.700
+user interaction, and the incremental
+
+05:33.700 --> 05:36.620
+number of disk transfers. A user whose
+
+05:36.620 --> 05:40.580
+program types no output for a long time
+
+05:40.580 --> 05:43.360
+can see at a glance whether the program is
+
+05:43.360 --> 05:45.960
+running, waiting for input, doing disk I
+
+05:45.960 --> 05:48.760
+-O, and so on. He can also monitor the
+
+05:48.760 --> 05:51.080
+quality of system response since the
+
+05:51.080 --> 05:53.140
+display includes the ratio of his runtime
+
+05:53.140 --> 05:55.600
+to the time spent waiting for the system.
+
+05:57.000 --> 05:59.120
+The terminals have a graphics capability
+
+05:59.120 --> 06:03.140
+which is used for applications such as
+
+06:03.140 --> 06:06.200
+picture processing and typesetting font
+
+06:06.200 --> 06:10.300
+design. However, what we want to show here
+
+06:10.300 --> 06:12.980
+is the display of text. The high transfer
+
+06:12.980 --> 06:15.560
+rate is very useful to programs written to
+
+06:15.560 --> 06:17.320
+take fuller advantage of the system's
+
+06:17.320 --> 06:19.900
+display capability than the hard copy
+
+06:19.900 --> 06:24.460
+simulation we have seen so far. Our system
+
+06:24.460 --> 06:28.220
+status display program, Who, can provide a
+
+06:28.220 --> 06:30.460
+great deal of information without annoying
+
+06:30.460 --> 06:33.440
+delays in typing out the display. On
+
+06:33.440 --> 06:35.500
+slower terminals, there is a conflict
+
+06:35.500 --> 06:37.460
+between the user's desire for detailed
+
+06:37.460 --> 06:40.000
+information and his desire to get it over
+
+06:40.000 --> 06:43.060
+with. Status programs for such terminals
+
+06:43.060 --> 06:45.480
+must therefore implement a complicated
+
+06:45.480 --> 06:48.080
+syntax to let the user tailor their
+
+06:48.080 --> 06:50.520
+output, showing only the exact information
+
+06:50.520 --> 06:53.640
+the user wants to see. We can display the
+
+06:53.640 --> 06:56.120
+full range of job status information and
+
+06:56.120 --> 06:59.940
+update it dynamically. The most commonly
+
+06:59.940 --> 07:02.520
+used program on our system is the Display
+
+07:02.520 --> 07:03.980
+Text Editor .
+
+07:06.660 --> 07:09.340
+This program combines display and paper
+
+07:09.340 --> 07:11.680
+modes in its use of the terminal screen.
+
+07:12.280 --> 07:14.660
+Most of the screen contains a window into
+
+07:14.660 --> 07:17.240
+the text of the file being edited and is
+
+07:17.240 --> 07:20.020
+updated in display mode. Two lines at the
+
+07:20.020 --> 07:22.500
+top are the who line area and three lines
+
+07:22.500 --> 07:24.460
+at the bottom are used in piece of paper
+
+07:24.460 --> 07:28.120
+mode to echo user commands. Unlike TECO,
+
+07:28.300 --> 07:30.680
+our editor does not process a string of
+
+07:30.680 --> 07:33.520
+commands at once. Each character typed by
+
+07:33.520 --> 07:36.120
+the user has an immediate effect which can
+
+07:36.120 --> 07:41.160
+be seen in the display. The general design
+
+07:41.160 --> 07:44.320
+goal of E was quick and easy operation for
+
+07:44.320 --> 07:46.840
+simple editing tasks, rather than the
+
+07:46.840 --> 07:49.280
+generality and programmability of TICO.
+
+07:51.480 --> 07:54.360
+Speed considerations led to the choice of
+
+07:54.360 --> 07:56.640
+random access, edit in place operation.
+
+07:56.640 --> 07:59.860
+small modifications to an existing file
+
+07:59.860 --> 08:02.400
+can be made much faster with E than with
+
+08:02.400 --> 08:06.960
+TICO or SOS. Files to be edited with E
+
+08:06.960 --> 08:10.000
+contain a special directory page, cleverly
+
+08:10.000 --> 08:11.640
+disguised as a comment to most of our
+
+08:11.640 --> 08:14.160
+language processors. The directory tells
+
+08:14.160 --> 08:16.140
+the editor the record number in the file
+
+08:16.140 --> 08:18.900
+of the beginning of each page of text, so
+
+08:18.900 --> 08:21.140
+the user can quickly position himself at
+
+08:21.140 --> 08:23.920
+any page, selected either by page number
+
+08:23.920 --> 08:26.820
+or by a search of the first text line of
+
+08:26.820 --> 08:29.200
+each page, replicated in the directory.
+
+08:30.920 --> 08:32.960
+When the user types a character which
+
+08:32.960 --> 08:35.020
+indicates that he wants to edit the
+
+08:35.020 --> 08:38.120
+current text line, he simply loads the
+
+08:38.120 --> 08:40.440
+text of that line into the same system
+
+08:40.440 --> 08:42.380
+line editor used for normal terminal
+
+08:42.380 --> 08:45.420
+input. The line editor cursors appear
+
+08:45.420 --> 08:48.060
+under that line on the screen. There are
+
+08:48.060 --> 08:50.800
+UUOs to load the text and to position the
+
+08:50.800 --> 08:53.100
+line editor display on any line of the
+
+08:53.100 --> 08:55.540
+screen. Thus, the user sees the line in
+
+08:55.540 --> 08:57.600
+the same place on the screen as it was
+
+08:57.600 --> 08:59.340
+before he started editing the line.
+
+09:03.440 --> 09:05.940
+Again, the advantages of this cooperation
+
+09:05.940 --> 09:08.640
+between E and the monitor's line editor
+
+09:08.640 --> 09:12.260
+are, first, that the user need not learn a
+
+09:12.260 --> 09:14.520
+different set of editing commands from the
+
+09:14.520 --> 09:16.620
+ones used for editing normal input lines,
+
+09:16.620 --> 09:19.360
+And second, the results of the editing
+
+09:19.360 --> 09:21.700
+commands are seen very quickly since they
+
+09:21.700 --> 09:23.360
+are carried out by the monitor at
+
+09:23.360 --> 09:26.300
+interrupt level. The user program need not
+
+09:26.300 --> 09:28.840
+be scheduled or even in core while this
+
+09:28.840 --> 09:31.520
+editing is going on. This is a best of
+
+09:31.520 --> 09:33.900
+both worlds combination of the power of
+
+09:33.900 --> 09:36.140
+character at a time transfers with the
+
+09:36.140 --> 09:40.160
+efficiency of line at a time transfers. A
+
+09:40.160 --> 09:42.840
+recent addition to our program library is
+
+09:42.840 --> 09:45.720
+DERED, the directory editor. This program
+
+09:45.720 --> 09:48.440
+displays the contents of a user's file
+
+09:48.440 --> 09:51.200
+directory in a format which mimics E's
+
+09:51.200 --> 09:53.600
+text display and allows the user to
+
+09:53.600 --> 09:56.820
+examine, edit, or delete files with E-like
+
+09:56.820 --> 10:01.120
+commands. An example of how a program
+
+10:01.120 --> 10:03.400
+originally designed for simple hard copy
+
+10:03.400 --> 10:06.280
+style terminal interaction can be improved
+
+10:06.280 --> 10:09.340
+by display programming is Spell, our
+
+10:09.340 --> 10:12.700
+spelling correction program. Using the two
+
+10:12.700 --> 10:14.580
+-dimensional screen space effectively,
+
+10:15.020 --> 10:16.920
+SPEL can maintain some constant
+
+10:16.920 --> 10:19.100
+information in one area, a list of
+
+10:19.100 --> 10:21.580
+commands, and dynamically display variable
+
+10:21.580 --> 10:26.680
+information in other areas. The tremendous
+
+10:26.680 --> 10:29.000
+benefits obtainable from this sort of two
+
+10:29.000 --> 10:30.820
+-dimensional approach to display screens
+
+10:30.820 --> 10:32.740
+is the main lesson we think we have
+
+10:32.740 --> 10:34.660
+learned from our work in display support.
+
+10:34.660 --> 10:37.420
+Before SPELL was programmed to use the
+
+10:37.420 --> 10:39.960
+display as it does now, for example, the
+
+10:39.960 --> 10:42.420
+list of command options was typed once and
+
+10:42.420 --> 10:45.540
+not repeated unless the user explicitly
+
+10:45.540 --> 10:48.440
+typed a question mark. There was no
+
+10:48.440 --> 10:50.660
+convenient way to examine the program's
+
+10:50.660 --> 10:53.240
+suggested corrections. The black-on-white
+
+10:53.240 --> 10:55.360
+display of the misspelled word was not
+
+10:55.360 --> 10:58.200
+used. None of these improvements is earth
+
+10:58.200 --> 11:00.260
+-shaking in itself, but a consistent
+
+11:00.260 --> 11:02.820
+awareness of display capabilities has, we
+
+11:02.820 --> 11:05.720
+think, given us a software system much
+
+11:05.720 --> 11:07.840
+more convenient for the user than it could
+
+11:07.840 --> 11:08.980
+otherwise have been.
+
+11:12.180 --> 11:14.460
+We see much room for further development
+
+11:14.460 --> 11:16.300
+in the area of two-dimensional software
+
+11:16.300 --> 11:18.660
+support. We would like to extend the
+
+11:18.660 --> 11:20.700
+concept of our line editor to a two
+
+11:20.700 --> 11:23.260
+-dimensional screen editor, which would
+
+11:23.260 --> 11:25.480
+provide many of the interline functions
+
+11:25.480 --> 11:28.560
+available in E. The ability to control
+
+11:28.560 --> 11:30.600
+several areas of a display screen
+
+11:30.600 --> 11:32.800
+independently will become even more
+
+11:32.800 --> 11:35.360
+important as operating systems offer their
+
+11:35.360 --> 11:37.980
+users the power to control several jobs at
+
+11:37.980 --> 11:40.600
+once from a single terminal, so that the
+
+11:40.600 --> 11:43.220
+information related to each process can be
+
+11:43.220 --> 11:44.820
+displayed in a way which does not
+
+11:44.820 --> 11:47.620
+interfere with other processes. We have
+
+11:47.620 --> 11:49.660
+begun to consider some of the problems for
+
+11:49.660 --> 11:51.860
+system design raised by these goals.
+
+12:19.160 --> 12:21.820
+Thank you.
+
