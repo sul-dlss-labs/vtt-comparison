@@ -105,7 +105,7 @@ def analyze(csv_output, ref_vtt, target_vtt):
     csv_output.writerow({
         "reference": ref_vtt.name,
         "target": target_vtt.relative_to("data").as_posix(),
-        "diff": diff_file.relative_to("docs").as_posix(),
+        "diff": f"https://sul-dlss-labs.github.io/vtt-comparison/{diff_file.relative_to("docs").as_posix()}",
         **stats
     })
 
