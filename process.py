@@ -141,6 +141,7 @@ def write_html() -> str:
                 <th>Subs</th>
                 <th>Ins</th>
                 <th>Del</th>
+                <th>Diff</th>
               </thead>
             </table>
           </body>
